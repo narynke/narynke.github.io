@@ -50,6 +50,11 @@
     ADD_SUPPLIER_URL: '',       // ссылка на форму «Добавить поставщика» (Google Форма); пусто — кнопка скрыта
     FUSE_CDN: 'https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js',
     FUSE_LOCAL: 'vendor/fuse.min.js',
-    FUSE_CDN_TIMEOUT_MS: 3000
+    FUSE_CDN_TIMEOUT_MS: 3000,
+
+    /* ---- лента свежих постов ---- */
+    FEED_URL: 'data/feed.json',
+    FEED_DAYS: 8,
+    PAGE_FEED: 16
   };
 });

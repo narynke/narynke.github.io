@@ -65,11 +65,48 @@
       return { catalog: c, info: { kind: 'catalog', fallback: !!fallback } };
     });
   }
+  function loadFeed() {
+    var url = CFG.FEED_URL || 'data/feed.json';
+    return fetchText(url).then(function (t) {
+      try { return JSON.parse(t); } catch (e) { return { items: [] }; }
+    }).catch(function () { return { items: [] }; });
+  }
+  function attachFeed(feed) {
+    feed = feed || { items: [] };
+    Data.feedMeta = feed;
+    Data.feedUpdatedAt = feed.updated_at || '';
+    var items = (feed.items || []).slice();
+    var bySup = {}, cats = {};
+    items.forEach(function (it) {
+      it.supplier = Data.supMap[it.supplierId] || null;
+      if (it.category) cats[it.category] = (cats[it.category] || 0) + 1;
+      (bySup[it.supplierId] = bySup[it.supplierId] || []).push(it);
+      var s = Data.supMap[it.supplierId];
+      if (s) {
+        if (!s.lastPostAt || it.date > s.lastPostAt) s.lastPostAt = it.date;
+        s.feedCount = (s.feedCount || 0) + 1;
+      }
+    });
+    Data.feed = items;
+    Data.feedBySupplier = bySup;
+    Data.feedCategories = Object.keys(cats).sort(function (a, b) { return a.localeCompare(b, 'ru'); });
+    if (Data.feedCategories.length) {
+      var seen = {};
+      Data.categories.forEach(function (c) { seen[c] = 1; });
+      Data.feedCategories.forEach(function (c) { if (!seen[c]) Data.categories.push(c); });
+      Data.categories.sort(function (a, b) { return a.localeCompare(b, 'ru'); });
+    }
+  }
   Data.load = function () {
     var useCsv = CFG.SUPPLIERS_CSV_URL || CFG.PRODUCTS_CSV_URL;
     var p = useCsv ? loadFromCsv().catch(function (e) { console.warn('CSV не загрузился, берём каталог:', e.message); return loadFromCatalog(true); })
       : loadFromCatalog(false);
-    return p.then(function (r) { build(r.catalog); Data.sourceInfo = r.info; Data.ready = true; mark('data-ready'); return Data; });
+    return Promise.all([p, loadFeed()]).then(function (pair) {
+      var r = pair[0], feed = pair[1];
+      build(r.catalog);
+      attachFeed(feed);
+      Data.sourceInfo = r.info; Data.ready = true; mark('data-ready'); return Data;
+    });
   };
 
   /* ---------- модель ---------- */

@@ -7,8 +7,11 @@
   <meta name="theme-color" content="#0e1116">
   <meta name="color-scheme" content="dark">
   <title>НаРынке — поставщики Садовод, ТЯК, Южные ворота</title>
-  <meta name="description" content="Поиск поставщиков и сравнение цен на рынках Садовод, ТЯК и Южные ворота.">
+  <meta name="description" content="Лента свежих постов поставщиков Садовода, ТЯК и Южных ворот — для закупщиков и перекупов.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <!-- Fuse.js: сначала CDN (с проверкой SRI), при сбое или таймауте — локальная копия vendor/fuse.min.js (см. js/data.js) -->
@@ -45,6 +48,7 @@
 
   <nav class="tabbar" id="tabbar" aria-label="Разделы">
     <a href="#/" id="tab-products" class="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4-8 4-8-4zM4 8v8l8 4 8-4V8M12 12v8"/></svg><span></span></a>
+    <a href="#/fav" id="tab-fav" class="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20l-1.5-1.35C6 15 3 12.3 3 8.9 3 6.2 5.2 4 7.9 4c1.5 0 3 .7 4.1 1.8C13.1 4.7 14.6 4 16.1 4 18.8 4 21 6.2 21 8.9c0 3.4-3 6.1-7.5 9.75L12 20z"/></svg><span></span></a>
     <a href="#/suppliers" id="tab-suppliers" class="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg><span></span></a>
   </nav>
 
@@ -63,6 +67,8 @@
   <script src="js/strings.js"></script>
   <script src="js/core.js"></script>
   <script src="js/data.js"></script>
+  <script src="js/feed.js"></script>
   <script src="js/app.js"></script>
+  <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
 </body>
 </html>

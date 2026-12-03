@@ -24,7 +24,7 @@
   function toast(msg) { var el = $('toast'); el.textContent = msg; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(function () { el.hidden = true; }, 3500); }
 
   /* ---------- состояние в URL ---------- */
-  var PKEYS = ['q', 'market', 'cat', 'min', 'max', 'sup', 'group', 'alive', 'sort', 'view', 'kind'];
+  var PKEYS = ['q', 'market', 'cat', 'min', 'max', 'sup', 'group', 'alive', 'sort', 'view', 'kind', 'period', 'opt'];
   var SKEYS = ['q', 'market', 'cat', 'kind'];
   function parseHash() {
     var h = location.hash.replace(/^#/, '') || '/';
@@ -36,9 +36,13 @@
     else if (/^\/suppliers\/?$/.test(path)) st.route = 'suppliers';
     else if (/^\/channels\/?$/.test(path)) st.route = 'channels';
     else if (/^\/data\/?$/.test(path)) st.route = 'data';
+    else if (/^\/fav\/?$/.test(path)) st.route = 'fav';
+    else if (/^\/route\/?$/.test(path)) st.route = 'route';
     else if (!/^\/?$/.test(path)) st.route = 'notfound';
     if (st.view !== 'offers') st.view = '';
     if (st.alive !== '1') st.alive = '';
+    if (st.opt !== '1') st.opt = '';
+    if (st.period !== 'today' && st.period !== '3d' && st.period !== '7d' && st.period !== 'all') st.period = st.period || '7d';
     if (st.kind !== 'telegram' && st.kind !== 'catalog' && st.kind !== 'showcase') st.kind = '';
     return st;
   }
@@ -46,8 +50,10 @@
     if (st.route === 'supplier') return '#/supplier/' + encodeURIComponent(st.id);
     if (st.route === 'channels') return '#/channels';
     if (st.route === 'data') return '#/data';
+    if (st.route === 'fav') return '#/fav';
+    if (st.route === 'route') return '#/route';
     var keys = st.route === 'suppliers' ? SKEYS : PKEYS, p = new URLSearchParams();
-    keys.forEach(function (k) { if (st[k]) p.set(k, st[k]); });
+    keys.forEach(function (k) { if (st[k] && !(k === 'period' && st[k] === '7d')) p.set(k, st[k]); });
     var qs = p.toString().replace(/\+/g, '%20');
     return (st.route === 'suppliers' ? '#/suppliers' : '#/') + (qs ? '?' + qs : '');
   }
@@ -237,7 +243,9 @@
       '<div class="tags">' + kindBadge(s) + verifiedBadge(s.verified) + demoBadge(s.demo) + placeBadges(s) + merged + '</div>' +
       '<div class="meta meta--loc">' + marketBadge(s.markets) + '<span>' + esc(s.pavilion || S.card.noPavilion) + '</span></div>' +
       (cats ? '<div class="chips chips--wrap">' + cats + '</div>' : '') +
-      '<div class="scard__foot"><span>' + esc(s.count ? plural(s.count, S.supplier.productsCount) : S.supplier.noProducts) + '</span>' +
+      (s.lastPostAt ? '<div class="meta">' + esc(FeedUI.activeAgo(s.lastPostAt, S)) + '</div>' : '') +
+      '<div class="scard__foot"><span>' + esc(s.feedCount ? (s.feedCount + ' в ленте') : (s.count ? plural(s.count, S.supplier.productsCount) : S.supplier.noProducts)) + '</span>' +
+      '<button type="button" class="favbtn favbtn--txt' + (FeedUI.hasSup(s.id) ? ' on' : '') + '" data-fav-sup="' + esc(s.id) + '">♡</button>' +
       (chBtns ? '<div class="scard__chans">' + chBtns + '</div>' : '') + '</div></article>';
   }
   // Текст → HTML со ссылками: URL, @ники (t.me), телефоны (tel:). Один проход по уже экранированному тексту.
@@ -292,31 +300,115 @@
   function activeFilterCount(st) {
     return ['market', 'cat', 'sup', 'alive', 'kind'].reduce(function (n, k) { return n + (st[k] ? 1 : 0); }, 0) + ((st.min || st.max) ? 1 : 0);
   }
+
+  function feedCard(it) {
+    var Sfeed = S.feed, badge = FeedUI.timeBadge(it.date, S);
+    var price = (it.priceMin != null) ? esc(priceText(it.priceMin, it.priceMax)) : esc(Sfeed.noPrice);
+    var favOn = FeedUI.hasPost(it.id);
+    var photo = it.photo
+      ? '<img class="js-photo" src="' + esc(it.photo) + '" alt="' + esc(it.title || '') + '" loading="lazy" decoding="async" width="390" height="390">'
+      : '<span class="ph-initials" aria-hidden="true">' + esc(FeedUI.initials(it.supplierName || it.channel)) + '</span>';
+    var flags = (it.wholesaleFlags || []).map(function (f) { return '<span class="tag tag--opt">' + esc(f) + '</span>'; }).join('');
+    var loc = (it.pavilion && !it.placeUnclear) ? esc(it.pavilion) : esc(S.card.noPavilion);
+    return '<article class="feed-card" data-post="' + esc(it.id) + '">' +
+      '<div class="feed-card__photo' + (it.photo ? '' : ' nophoto') + '">' + photo +
+      '<span class="time-badge time-badge--' + badge.key + '">' + esc(badge.label) + '</span>' +
+      '<button type="button" class="favbtn' + (favOn ? ' on' : '') + '" data-fav-post="' + esc(it.id) + '" aria-pressed="' + favOn + '" aria-label="' + esc(favOn ? Sfeed.favOff : Sfeed.favAdd) + '">♡</button>' +
+      '</div>' +
+      '<div class="feed-card__body">' +
+      '<div class="feed-card__price">' + price + flags + '</div>' +
+      '<h3 class="feed-card__title">' + esc(it.title || 'Товар') + '</h3>' +
+      (it.category ? '<div class="feed-card__cat">' + esc(it.category) + '</div>' : '') +
+      '<div class="meta"><a class="supplier" href="#/supplier/' + encodeURIComponent(it.supplierId) + '">' + esc(it.supplierName || it.channel) + '</a></div>' +
+      '<div class="meta meta--loc">' + marketBadge(it.markets) + '<span>' + loc + '</span></div>' +
+      '<div class="feed-card__actions">' +
+        (it.post ? '<a class="btn btn--primary" href="' + esc(it.post) + '" target="_blank" rel="noopener noreferrer">' + esc(Sfeed.openPost) + '</a>' : '') +
+        '<button type="button" class="btn btn--ghost" data-write="' + esc(it.id) + '">' + esc(Sfeed.write) + '</button>' +
+        '<a class="btn btn--ghost" href="#/supplier/' + encodeURIComponent(it.supplierId) + '">' + esc(Sfeed.where) + '</a>' +
+      '</div></div></article>';
+  }
+  function periodChips(st) {
+    var items = [['today', S.feed.periodToday], ['3d', S.feed.period3], ['7d', S.feed.period7], ['all', S.feed.periodAll]];
+    var cur = st.period || '7d';
+    return '<div class="chips chips--period" role="group" aria-label="Период">' + items.map(function (x) {
+      var on = cur === x[0];
+      return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-period="' + x[0] + '" aria-pressed="' + on + '">' + esc(x[1]) + '</button>';
+    }).join('') + '</div>';
+  }
+  function catChips(st, cats) {
+    if (!cats || !cats.length) return '';
+    var top = cats.slice(0, 10);
+    return '<div class="chips chips--cats" role="group" aria-label="Категория">' +
+      '<button type="button" class="chip' + (!st.cat ? ' on' : '') + '" data-patch=\'{"cat":""}\'>Все</button>' +
+      top.map(function (c) {
+        var on = st.cat === c;
+        return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-patch=\'' + esc(JSON.stringify({ cat: on ? '' : c })) + '\'>' + esc(c) + '</button>';
+      }).join('') + '</div>';
+  }
+
   function renderHome(st, restore) {
-    var app = $('app'), r = view = queryProducts(st);
-    var found = fmt(S.counts.found, { 'товаров': plural(r.nOffers, S.counts.items), 'поставщиков': plural(r.nSuppliers, S.counts.suppliers) });
+    var app = $('app');
+    var list = FeedUI.queryFeed(Data.feed || [], st);
+    view = { nOffers: list.length, nSuppliers: 0, groups: [], flat: list };
+    var upd = FeedUI.updatedLabel(Data.feedUpdatedAt, S);
+    var found = fmt(S.feed.found, { N: list.length.toLocaleString('ru-RU') });
+    var head = '<div class="feed-head">' +
+      '<p class="feed-lead">' + esc(S.feed.lead) + '</p>' +
+      (upd ? '<p class="feed-updated" id="feed-updated">' + esc(fmt(S.feed.updated, { 'время': upd })) + '</p>' : '') +
+      periodChips(st) + catChips(st, Data.feedCategories) +
+      '<div class="resbar"><p class="resbar__count" id="count">' + esc(found) + '</p></div></div>';
     var chips = '';
     function chip(label, patch) { return '<button class="chip chip--rm" type="button" data-patch=\'' + esc(JSON.stringify(patch)) + '\'>' + esc(label) + ' <span aria-hidden="true">×</span></button>'; }
-    if (st.group) { var gg = Data.groups.get(st.group); chips += chip(fmt(S.filters.group, { 'название': gg ? gg.title : st.group }), { group: '' }); }
     if (st.cat) chips += chip(st.cat, { cat: '' });
-    if (st.sup && Data.supMap[st.sup]) chips += chip(Data.supMap[st.sup].name, { sup: '' });
     if (st.min || st.max) chips += chip((st.min ? S.filters.priceFrom + ' ' + st.min : '') + (st.max ? ' ' + S.filters.priceTo + ' ' + st.max : '') + ' ₽', { min: '', max: '' });
-    if (st.alive) chips += chip(S.filters.aliveOnly, { alive: '' });
-    if (st.kind) chips += chip(kindLabel(st.kind), { kind: '' });
-    var head = '<div class="resbar"><p class="resbar__count" id="count">' + esc(found) + '</p>' +
-      '<div class="seg" role="group" aria-label="' + esc(S.nav.viewLabel) + '"><button type="button" data-view="" class="' + (st.view ? '' : 'on') + '" aria-pressed="' + !st.view + '">' + esc(S.nav.viewGroups) + '</button>' +
-      '<button type="button" data-view="offers" class="' + (st.view ? 'on' : '') + '" aria-pressed="' + !!st.view + '">' + esc(S.nav.viewOffers) + '</button></div></div>' +
-      (chips ? '<div class="chips chips--wrap activebar">' + chips + '</div>' : '');
-    if (!r.nOffers) {
-      var t = st.q ? fmt(S.empty.title, { 'запрос': esc(st.q) }) : (Data.offers.length ? esc(S.empty.titleNoQuery) : esc(S.empty.noData));
-      app.innerHTML = head + '<div class="empty"><h2>' + t + '</h2>' + (Data.offers.length ? '<p>' + esc(S.empty.text) + '</p><button class="btn btn--primary" type="button" data-reset>' + esc(S.empty.reset) + '</button>' : '') + '</div>';
+    if (st.opt) chips += chip(S.feed.optOnly, { opt: '' });
+    if (chips) head += '<div class="chips chips--wrap activebar">' + chips + '</div>';
+    if (!list.length) {
+      var msg = st.q ? fmt(S.feed.emptyQuery, { 'запрос': st.q }) : S.feed.empty;
+      app.innerHTML = head + '<div class="empty"><h2>' + esc(msg) + '</h2><button class="btn btn--primary" type="button" data-reset>' + esc(S.empty.reset) + '</button></div>';
       lazyStop(); return;
     }
-    app.innerHTML = head + '<div id="list" class="list"></div>';
-    var items = st.view ? r.flat : r.groups;
-    lazyStart($('list'), items,
-      st.view ? function (x) { return offerCard(x.o, { g: x.g, compare: true }); } : groupBlock,
-      st.view ? CFG.PAGE_OFFERS : CFG.PAGE_GROUPS, restore && restore.n);
+    app.innerHTML = head + '<div id="list" class="feed"></div>';
+    lazyStart($('list'), list, feedCard, CFG.PAGE_FEED || 16, restore && restore.n);
+  }
+  function renderFav() {
+    var app = $('app');
+    var posts = FeedUI.favPosts().map(function (id) {
+      return (Data.feed || []).find(function (x) { return x.id === id; });
+    }).filter(Boolean);
+    var sups = FeedUI.favSups().map(function (id) { return Data.supMap[id]; }).filter(Boolean);
+    var h = '<div class="page-head"><h1>' + esc(S.fav.title) + '</h1></div>';
+    if (!posts.length && !sups.length) {
+      app.innerHTML = h + '<div class="empty"><h2>' + esc(S.fav.empty) + '</h2></div>'; lazyStop(); return;
+    }
+    if (posts.length) {
+      h += '<h2 class="section-title">' + esc(S.fav.posts) + '</h2><div class="feed">' + posts.map(feedCard).join('') + '</div>';
+    }
+    if (sups.length) {
+      h += '<h2 class="section-title">' + esc(S.fav.suppliers) + '</h2><div class="list list--suppliers">' + sups.map(supplierCard).join('') + '</div>';
+      h += '<p><a class="btn btn--primary" href="#/route">' + esc(S.fav.route) + '</a></p>';
+    }
+    app.innerHTML = h; lazyStop();
+  }
+  function renderRoute() {
+    var app = $('app');
+    var ids = FeedUI.favSups();
+    var hashIds = (state && state.id) || '';
+    var list = FeedUI.sortRoute(ids.map(function (id) { return Data.supMap[id]; }).filter(Boolean));
+    var h = '<div class="page-head"><h1>' + esc(S.fav.route) + '</h1><p class="feed-lead">' + esc(S.fav.routeLead) + '</p></div>';
+    if (!list.length) { app.innerHTML = h + '<div class="empty"><h2>' + esc(S.fav.routeEmpty) + '</h2></div>'; lazyStop(); return; }
+    var curM = '';
+    h += '<ol class="route">';
+    list.forEach(function (s, i) {
+      var m = (s.markets && s.markets[0]) || '';
+      if (m !== curM) { h += '<li class="route__market">' + esc(m || 'Рынок') + '</li>'; curM = m; }
+      var active = s.lastPostAt ? '<div class="meta">' + esc(FeedUI.activeAgo(s.lastPostAt, S)) + '</div>' : '';
+      h += '<li class="route__item"><span class="route__n">' + (i + 1) + '</span>' +
+        '<div><a href="#/supplier/' + encodeURIComponent(s.id) + '">' + esc(s.name) + '</a>' +
+        '<div class="meta meta--loc">' + marketBadge(s.markets) + '<span>' + esc(s.pavilion || S.card.noPavilion) + '</span></div>' + active + '</div></li>';
+    });
+    h += '</ol><p><button type="button" class="btn btn--primary" data-share-route>' + esc(S.fav.share) + '</button></p>';
+    app.innerHTML = h; lazyStop();
   }
   function renderSuppliers(st, restore) {
     var app = $('app'), list = querySuppliers(st);
@@ -355,11 +447,14 @@
       '<dl class="kvs">' + row(S.supplier.categories, cats) + row(S.supplier.channels, s.channels && s.channels.length > 1 ? channelButtons(s, 'chip') : '') +
       row(S.supplier.contacts, s.contacts ? linkify(s.contacts, true) : '') + row(S.supplier.links, links) +
       row(S.supplier.source, src) + row(S.supplier.notes, s.notes ? linkify(s.notes) : '') + '</dl></section>' +
-      '<h2 class="h2">' + esc(fmt(S.supplier.products, { N: offers.length })) + '</h2>' +
-      (offers.length ? '<div id="list" class="list"></div>' : '<div class="empty"><p>' + esc(S.supplier.empty) + '</p></div>') +
+      (s.lastPostAt ? '<p class="meta">' + esc(FeedUI.activeAgo(s.lastPostAt, S)) + '</p>' : '') +
+      '<p><button type="button" class="btn btn--ghost' + (FeedUI.hasSup(s.id) ? ' on' : '') + '" data-fav-sup="' + esc(s.id) + '">' + (FeedUI.hasSup(s.id) ? '♡ в избранном' : '♡ в маршрут') + '</button></p>' +
+      '<h2 class="h2">' + esc(S.feed.title) + ((Data.feedBySupplier[s.id] || []).length ? ' · ' + (Data.feedBySupplier[s.id] || []).length : '') + '</h2>' +
+      ((Data.feedBySupplier[s.id] || []).length ? '<div id="list" class="feed"></div>' : (offers.length ? '<div id="list" class="list"></div>' : '<div class="empty"><p>' + esc(S.supplier.empty) + '</p></div>')) +
       '<p class="note">' + esc(S.supplier.disclaimer) + '</p>';
-    if (offers.length) {
-      // для бейджей «дешевле/дороже» сравниваем с другими поставщиками той же группы
+    var feedItems = (Data.feedBySupplier && Data.feedBySupplier[s.id]) || [];
+    if (feedItems.length) lazyStart($('list'), feedItems, feedCard, CFG.PAGE_FEED || 16, restore && restore.n);
+    else if (offers.length) {
       lazyStart($('list'), offers, function (o) {
         var gg = Data.groups.get(o.group), pr = gg.offers.filter(function (x) { return x.priceMin != null; }).sort(sortOffers);
         var g = pr.length > 1 ? { offers: gg.offers, min: pr[0].priceMin, lastMin: pr[pr.length - 1].priceMin } : null;
@@ -436,10 +531,12 @@
       html += '<button type="button" class="chip' + (on ? ' on' : '') + '" data-market="' + esc(m) + '" aria-pressed="' + on + '">' + (m ? '<i class="dot ' + marketClass(m) + '"></i>' : '') + esc(m || S.filters.allMarkets) + '</button>';
     });
     $('market-chips').innerHTML = html;
-    $('tab-products').classList.toggle('on', st.route === 'home' || st.route === 'supplier');
+    $('tab-products').classList.toggle('on', st.route === 'home');
     $('tab-suppliers').classList.toggle('on', st.route === 'suppliers');
+    if ($('tab-fav')) $('tab-fav').classList.toggle('on', st.route === 'fav' || st.route === 'route');
     $('tab-products').firstElementChild.nextElementSibling.textContent = S.nav.products;
     $('tab-suppliers').firstElementChild.nextElementSibling.textContent = S.nav.suppliers;
+    if ($('tab-fav') && $('tab-fav').querySelector('span')) $('tab-fav').querySelector('span').textContent = S.nav.fav;
     document.title = (st.route === 'supplier' && Data.supMap[st.id] ? Data.supMap[st.id].name + ' — ' : '') + S.siteTitle;
   }
   var prevPath = null, prevHash = null;
@@ -457,6 +554,8 @@
     else if (st.route === 'supplier') renderSupplier(st, restore);
     else if (st.route === 'channels') renderChannels();
     else if (st.route === 'data') renderData();
+    else if (st.route === 'fav') renderFav();
+    else if (st.route === 'route') renderRoute();
     else renderNotFound();
     var ms = Math.round(performance.now() - t0);
     if (st.route === 'home') { perf.searches.push({ q: st.q, ms: ms, queryMs: view && view.ms, results: view && view.nOffers }); if (perf.searches.length > 50) perf.searches.shift(); }
@@ -484,11 +583,9 @@
       }).join('') + '</div></div>';
     if (st.route === 'home') {
       h += '<div class="field"><span>' + esc(S.filters.price) + '</span><div class="range2"><input id="sh-min" type="number" inputmode="numeric" min="0" placeholder="' + esc(S.filters.priceFrom) + '" value="' + esc(st.min) + '" aria-label="' + esc(S.filters.priceFrom) + '"><b>—</b><input id="sh-max" type="number" inputmode="numeric" min="0" placeholder="' + esc(S.filters.priceTo) + '" value="' + esc(st.max) + '" aria-label="' + esc(S.filters.priceTo) + '"></div></div>';
-      var cur = st.sup && Data.supMap[st.sup] ? Data.supMap[st.sup].name : '';
-      h += '<label class="field"><span>' + esc(S.filters.supplier) + '</span><input id="sh-sup" list="sup-list" type="text" autocomplete="off" placeholder="' + esc(S.filters.supplierPlaceholder) + '" value="' + esc(cur) + '"><datalist id="sup-list"></datalist></label>';
-      h += '<label class="check"><input id="sh-alive" type="checkbox"' + (st.alive ? ' checked' : '') + '><span>' + esc(S.filters.aliveOnly) + '</span></label>';
-      var sorts = [['rel', S.filters.sortRel], ['many', S.filters.sortMany], ['asc', S.filters.sortAsc], ['desc', S.filters.sortDesc], ['spread', S.filters.sortSpread]], eff = st.sort || (st.q ? 'rel' : 'many');
-      h += '<label class="field"><span>' + esc(S.filters.sort) + '</span><select id="sh-sort">' + sorts.filter(function (x) { return x[0] !== 'rel' || st.q; }).map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === eff ? ' selected' : '') + '>' + esc(x[1]) + '</option>'; }).join('') + '</select></label>';
+      h += '<label class="check"><input id="sh-opt" type="checkbox"' + (st.opt ? ' checked' : '') + '><span>' + esc(S.feed.optOnly) + '</span></label>';
+      var sorts = [['new', S.feed.sortNew], ['asc', S.filters.sortAsc], ['desc', S.filters.sortDesc]], eff = st.sort || 'new';
+      h += '<label class="field"><span>' + esc(S.filters.sort) + '</span><select id="sh-sort">' + sorts.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === eff ? ' selected' : '') + '>' + esc(x[1]) + '</option>'; }).join('') + '</select></label>';
     }
     return h;
   }
@@ -502,7 +599,7 @@
     updateApply();
   }
   function updateApply() {
-    var n = state.route === 'suppliers' ? querySuppliers(state).length : (view ? view.nOffers : 0);
+    var n = state.route === 'suppliers' ? querySuppliers(state).length : (state.route === 'home' ? FeedUI.queryFeed(Data.feed || [], state).length : (view ? view.nOffers : 0));
     $('sheet-apply').textContent = fmt(S.filters.show, { N: n.toLocaleString('ru-RU') });
   }
   var lastFocus = null;
@@ -510,7 +607,7 @@
   function closeSheet() { $('sheet').hidden = true; $('sheet-backdrop').hidden = true; document.body.classList.remove('noscroll'); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
   function resetFilters() {
     if (state.route === 'suppliers') setState({ q: '', market: '', cat: '', kind: '' }, true);
-    else setState({ q: '', market: '', cat: '', min: '', max: '', sup: '', group: '', alive: '', sort: '', kind: '' }, true);
+    else setState({ q: '', market: '', cat: '', min: '', max: '', sup: '', group: '', alive: '', sort: '', kind: '', period: '7d', opt: '' }, true);
     window.scrollTo(0, 0);
   }
 
@@ -538,12 +635,34 @@
       b = e.target.closest('[data-view]'); if (b) { setState({ view: b.getAttribute('data-view') }, false); return; }
       b = e.target.closest('[data-patch]'); if (b) { setState(JSON.parse(b.getAttribute('data-patch')), false); return; }
       if (e.target.closest('[data-reset]')) resetFilters();
+      b = e.target.closest('[data-period]'); if (b) { setState({ period: b.getAttribute('data-period') }, false); return; }
+      b = e.target.closest('[data-fav-post]');
+      if (b) { var on = FeedUI.togglePost(b.getAttribute('data-fav-post')); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); toast(on ? S.feed.favAdd : S.feed.favOff); return; }
+      b = e.target.closest('[data-fav-sup]');
+      if (b) { var on2 = FeedUI.toggleSup(b.getAttribute('data-fav-sup')); b.classList.toggle('on', on2); toast(on2 ? S.feed.favAdd : S.feed.favOff); return; }
+      b = e.target.closest('[data-write]');
+      if (b) {
+        var item = (Data.feed || []).find(function (x) { return x.id === b.getAttribute('data-write'); });
+        if (item) {
+          var text = FeedUI.writeText(item, S);
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { toast(S.fav.writeCopied); }, function () { toast(text); });
+          else toast(text);
+        }
+        return;
+      }
+      if (e.target.closest('[data-share-route]')) {
+        var url = location.origin + location.pathname + '#/route';
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { toast(S.fav.copied); });
+        else toast(url);
+        return;
+      }
     });
     var sheet = $('sheet');
     sheet.addEventListener('change', function (e) {
       var id = e.target.id;
       if (id === 'sh-cat') setState({ cat: e.target.value }, true);
       else if (id === 'sh-alive') setState({ alive: e.target.checked ? '1' : '' }, true);
+      else if (id === 'sh-opt') setState({ opt: e.target.checked ? '1' : '' }, true);
       else if (id === 'sh-sort') setState({ sort: e.target.value }, true);
       else if (id === 'sh-sup') {
         var v = e.target.value.trim().toLowerCase(), best = null;

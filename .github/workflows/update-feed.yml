@@ -1,0 +1,45 @@
+# Автообновление ленты свежих постов из публичных t.me/s/<канал>.
+# Раз в час и вручную. Коммит только если лента или фото изменились.
+name: Обновление ленты
+on:
+  schedule:
+    - cron: '10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-feed
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pillow
+        run: pip install --quiet pillow
+      - name: Собрать ленту
+        run: node scripts/update_feed.js --delay-min 2000 --delay-max 3500 --max-posts 8 --days 8
+      - name: Закоммитить изменения
+        env:
+          GIT_AUTHOR_NAME: narynke-feed[bot]
+          GIT_AUTHOR_EMAIL: 364585571+narynke@users.noreply.github.com
+          GIT_COMMITTER_NAME: narynke-feed[bot]
+          GIT_COMMITTER_EMAIL: 364585571+narynke@users.noreply.github.com
+        run: |
+          git add -- data/feed.json assets/feed
+          if git diff --cached --quiet; then
+            echo "Изменений нет"
+            exit 0
+          fi
+          git commit -m "Обновлена лента свежих постов"
+          git push
