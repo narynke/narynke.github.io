@@ -1,0 +1,10 @@
+product_group,title,category,price_min,price_max,photo_url,supplier_id,tg_post,post_alive,post_checked_at,is_demo
+g1,Товар нормальный,Одежда,1000,1500,https://x.example/a.jpg,good_sup,t.me/good_sup/12,да,,
+g1,Товар нормальный,Одежда,1000,1500,,good_sup,,,,
+g1,Товар с перепутанной ценой,Одежда,2000,1000,,good_sup,,,,
+g1,Товар с кривым постом,Одежда,900,,,good_sup,вот-ссылка-на-пост,,,
+g2,Товар неизвестного поставщика,Одежда,500,600,,nobody_here,,,,
+,Товар без supplier_id,Одежда,500,600,,,,,,
+g3,,Одежда,500,600,,good_sup,,,,
+g3,Товар от скрытого,Одежда,500,600,,unverified_x,,,,
+g4,Товар без цены,Одежда,abc,,not a url,good_sup,t.me/other_chan/5,,,

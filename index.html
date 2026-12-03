@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e1116">
+  <meta name="color-scheme" content="dark">
+  <title>НаРынке — поставщики Садовод, ТЯК, Южные ворота</title>
+  <meta name="description" content="Поиск поставщиков и сравнение цен на рынках Садовод, ТЯК и Южные ворота.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Fuse.js: сначала CDN (с проверкой SRI), при сбое или таймауте — локальная копия vendor/fuse.min.js (см. js/data.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"
+          integrity="sha384-PCSoOZTpbkikBEtd/+uV3WNdc676i9KUf01KOA8CnJotvlx8rRrETbDuwdjqTYvt"
+          crossorigin="anonymous" async onerror="window.__fuseFailed=1"></script>
+</head>
+<body>
+  <noscript><p style="padding:16px">Для работы сайта нужен JavaScript.</p></noscript>
+  <div id="demo-banner" class="demo-banner" hidden></div>
+
+  <header class="top" id="top">
+    <div class="top__row">
+      <a class="brand" href="#/" id="brand" aria-label="На главную"><span class="brand__mark" aria-hidden="true"></span><span id="brand-name">НаРынке</span></a>
+      <button class="iconbtn" id="btn-back" type="button" hidden>← <span id="btn-back-text">Назад</span></button>
+    </div>
+    <div class="top__search" id="searchbar">
+      <form class="search" id="search-form" role="search" autocomplete="off">
+        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" class="search__input" type="search" inputmode="search" enterkeyhint="search" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Поиск">
+        <button class="search__clear" id="q-clear" type="button" aria-label="Очистить" hidden>×</button>
+      </form>
+      <button class="filterbtn" id="btn-filters" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+        <span id="filters-label" class="filterbtn__label">Фильтры</span><span id="filters-count" class="filterbtn__count" hidden></span>
+      </button>
+    </div>
+    <div class="chips" id="market-chips" role="group" aria-label="Рынок"></div>
+  </header>
+
+  <main id="app" class="app" tabindex="-1" aria-live="polite"></main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <nav class="tabbar" id="tabbar" aria-label="Разделы">
+    <a href="#/" id="tab-products" class="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4-8 4-8-4zM4 8v8l8 4 8-4V8M12 12v8"/></svg><span></span></a>
+    <a href="#/suppliers" id="tab-suppliers" class="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg><span></span></a>
+  </nav>
+
+  <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+  <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+    <div class="sheet__head"><h2 id="sheet-title">Фильтры</h2><button class="iconbtn" id="sheet-close" type="button">Закрыть</button></div>
+    <div class="sheet__body" id="sheet-body"></div>
+    <div class="sheet__foot">
+      <button class="btn btn--ghost" id="sheet-reset" type="button">Сбросить</button>
+      <button class="btn btn--primary" id="sheet-apply" type="button">Показать</button>
+    </div>
+  </section>
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/strings.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

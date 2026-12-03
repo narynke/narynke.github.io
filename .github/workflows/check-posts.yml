@@ -1,0 +1,19 @@
+# Ручной запуск проверки постов Telegram (кнопка «Run workflow» в разделе Actions). В исходной среде НЕ запускался.
+name: Проверка постов
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/check_posts.js --write-catalog
+      - run: |
+          git config user.name "post-checker"
+          git config user.email "post-checker@users.noreply.github.com"
+          git add data/post_status.csv data/catalog.json
+          git diff --cached --quiet || git commit -m "Обновлены статусы постов"
+          git push

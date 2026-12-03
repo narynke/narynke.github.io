@@ -1,0 +1,78 @@
+{
+  "search": [
+    {
+      "total": 234,
+      "queryMs": 9.4,
+      "renderMs": 18,
+      "results": 857
+    },
+    {
+      "total": 241,
+      "queryMs": 4.9,
+      "renderMs": 13,
+      "results": 170
+    },
+    {
+      "total": 212,
+      "queryMs": 3.3,
+      "renderMs": 7,
+      "results": 35
+    },
+    {
+      "total": 214,
+      "queryMs": 5.6,
+      "renderMs": 8,
+      "results": 36
+    },
+    {
+      "total": 248,
+      "queryMs": 1.4,
+      "renderMs": 10,
+      "results": 127
+    }
+  ],
+  "scroll": {
+    "chunks": [
+      {
+        "added": 20,
+        "ms": 53
+      },
+      {
+        "added": 20,
+        "ms": 39
+      },
+      {
+        "added": 20,
+        "ms": 50
+      },
+      {
+        "added": 20,
+        "ms": 50
+      },
+      {
+        "added": 20,
+        "ms": 50
+      }
+    ],
+    "listItems": 120,
+    "domNodes": 13626
+  },
+  "js_heap_mb": 8.3,
+  "fuse_source": "cdn",
+  "products": 6000,
+  "suppliers": 800,
+  "cpu_throttle": 1.0,
+  "load": {
+    "first_render_ms_median": 160,
+    "data_ready_ms_median": 77,
+    "index_built_ms_median": 141,
+    "json_parsed_ms_median": 58,
+    "lcp_ms_median": 216,
+    "wall_ms_all": [
+      294,
+      214,
+      202
+    ],
+    "console_errors": 0
+  }
+}

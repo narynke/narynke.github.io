@@ -1,0 +1,9 @@
+.run/
+.tools/
+data/raw/
+scripts/scrape_*.py
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.pem

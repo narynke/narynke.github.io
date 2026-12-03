@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Заглушка фото">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(330,45%,24%)"/><stop offset="1" stop-color="hsl(10,50%,12%)"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<g fill="hsla(330,80%,80%,.12)" stroke="hsl(330,80%,85%)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M150 125 L120 150 L90 250 L120 262 L145 205 V320 H255 V205 L280 262 L310 250 L280 150 L250 125 Q200 190 150 125 Z"/><path d="M175 190 V230 M225 190 V230"/></g>
+<text x="200" y="370" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" letter-spacing="4" fill="hsla(330,60%,90%,.55)">ПРИМЕР</text>
+</svg>
