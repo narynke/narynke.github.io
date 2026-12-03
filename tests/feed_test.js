@@ -19,4 +19,13 @@ ok('wholesale пакет', prev.wholesaleFlags('цена за один паке�
 ok('wholesale опт от N шт', prev.wholesaleFlags('Опт от 5 шт, цена 3500 руб').indexOf('опт') >= 0);
 
 // FeedUI is a browser file; evaluate key period cutoffs via copy is heavy — skip.
+
+ok('title: эмодзи и NEW с начала', prev.titleFromText('🔝💥🔝NEW ⚡️🔝⚡️NEW🔝💥🔝\nДетские праздничные платья', '') === 'Детские праздничные платья');
+ok('title: хештеги', prev.titleFromText('#sale #new\nПлатье синее опт', '') === 'Платье синее опт');
+ok('title: пустая служебная строка → fallback', prev.titleFromText('❣️🎄 NEW Collection 🎄❣️', 'Детская одежда · Магазин') === 'Детская одежда · Магазин');
+ok('title: новинка не остаётся заголовком', prev.titleFromText('НОВИНКА + НОВЫЙ ЦВЕТ\nПлатье вечернее', '') === 'Платье вечернее');
+ok('contra канала nike_opt', prev.isContraSource('nike_opt', 'Магазин'));
+ok('contra канала ChromeHeartsShop', prev.isContraSource('ChromeHeartsShop', ''));
+ok('обычный канал не contra', !prev.isContraSource('babata00', 'Шубки корпус А'));
+
 console.log(process.exitCode ? 'Есть ошибки' : 'feed_test: все проверки прошли');

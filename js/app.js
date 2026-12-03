@@ -42,7 +42,8 @@
     if (st.view !== 'offers') st.view = '';
     if (st.alive !== '1') st.alive = '';
     if (st.opt !== '1') st.opt = '';
-    if (st.period !== 'today' && st.period !== '3d' && st.period !== '7d' && st.period !== 'all') st.period = st.period || '7d';
+    if (st.period !== '24h' && st.period !== 'today' && st.period !== '3d' && st.period !== '7d' && st.period !== 'all') st.period = st.period || '24h';
+    if (st.period === 'today') st.period = '24h';
     if (st.kind !== 'telegram' && st.kind !== 'catalog' && st.kind !== 'showcase') st.kind = '';
     return st;
   }
@@ -53,7 +54,7 @@
     if (st.route === 'fav') return '#/fav';
     if (st.route === 'route') return '#/route';
     var keys = st.route === 'suppliers' ? SKEYS : PKEYS, p = new URLSearchParams();
-    keys.forEach(function (k) { if (st[k] && !(k === 'period' && st[k] === '7d')) p.set(k, st[k]); });
+    keys.forEach(function (k) { if (st[k] && !(k === 'period' && st[k] === '24h')) p.set(k, st[k]); });
     var qs = p.toString().replace(/\+/g, '%20');
     return (st.route === 'suppliers' ? '#/suppliers' : '#/') + (qs ? '?' + qs : '');
   }
@@ -306,7 +307,7 @@
     var price = (it.priceMin != null) ? esc(priceText(it.priceMin, it.priceMax)) : esc(Sfeed.noPrice);
     var favOn = FeedUI.hasPost(it.id);
     var photo = it.photo
-      ? '<img class="js-photo" src="' + esc(it.photo) + '" alt="' + esc(it.title || '') + '" loading="lazy" decoding="async" width="390" height="390">'
+      ? '<img class="js-photo" src="' + esc(it.photo) + '" alt="' + esc(FeedUI.displayTitle(it)) + '" loading="lazy" decoding="async" width="390" height="390">'
       : '<span class="ph-initials" aria-hidden="true">' + esc(FeedUI.initials(it.supplierName || it.channel)) + '</span>';
     var flags = (it.wholesaleFlags || []).map(function (f) { return '<span class="tag tag--opt">' + esc(f) + '</span>'; }).join('');
     var loc = (it.pavilion && !it.placeUnclear) ? esc(it.pavilion) : esc(S.card.noPavilion);
@@ -317,7 +318,7 @@
       '</div>' +
       '<div class="feed-card__body">' +
       '<div class="feed-card__price">' + price + flags + '</div>' +
-      '<h3 class="feed-card__title">' + esc(it.title || 'Товар') + '</h3>' +
+      '<h3 class="feed-card__title">' + esc(FeedUI.displayTitle(it)) + '</h3>' +
       (it.category ? '<div class="feed-card__cat">' + esc(it.category) + '</div>' : '') +
       '<div class="meta"><a class="supplier" href="#/supplier/' + encodeURIComponent(it.supplierId) + '">' + esc(it.supplierName || it.channel) + '</a></div>' +
       '<div class="meta meta--loc">' + marketBadge(it.markets) + '<span>' + loc + '</span></div>' +
@@ -327,9 +328,26 @@
         '<a class="btn btn--ghost" href="#/supplier/' + encodeURIComponent(it.supplierId) + '">' + esc(Sfeed.where) + '</a>' +
       '</div></div></article>';
   }
+  function withDaySections(list) {
+    if (!list || list.length < 2) return list || [];
+    var keys = list.map(function (it) { return FeedUI.daySection(it.date); });
+    var uniq = {};
+    keys.forEach(function (k) { uniq[k] = 1; });
+    if (Object.keys(uniq).length < 2) return list;
+    var out = [], last = '';
+    for (var i = 0; i < list.length; i++) {
+      if (keys[i] !== last) { last = keys[i]; out.push({ _section: last }); }
+      out.push(list[i]);
+    }
+    return out;
+  }
+  function feedOrSection(it) {
+    if (it && it._section) return '<h2 class="feed-section">' + esc(FeedUI.sectionLabel(it._section, S)) + '</h2>';
+    return feedCard(it);
+  }
   function periodChips(st) {
-    var items = [['today', S.feed.periodToday], ['3d', S.feed.period3], ['7d', S.feed.period7], ['all', S.feed.periodAll]];
-    var cur = st.period || '7d';
+    var items = [['24h', S.feed.period24], ['3d', S.feed.period3], ['7d', S.feed.period7], ['all', S.feed.periodAll]];
+    var cur = st.period || '24h';
     return '<div class="chips chips--period" role="group" aria-label="Период">' + items.map(function (x) {
       var on = cur === x[0];
       return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-period="' + x[0] + '" aria-pressed="' + on + '">' + esc(x[1]) + '</button>';
@@ -369,7 +387,7 @@
       lazyStop(); return;
     }
     app.innerHTML = head + '<div id="list" class="feed"></div>';
-    lazyStart($('list'), list, feedCard, CFG.PAGE_FEED || 16, restore && restore.n);
+    lazyStart($('list'), withDaySections(list), feedOrSection, CFG.PAGE_FEED || 16, restore && restore.n);
   }
   function renderFav() {
     var app = $('app');
@@ -607,7 +625,7 @@
   function closeSheet() { $('sheet').hidden = true; $('sheet-backdrop').hidden = true; document.body.classList.remove('noscroll'); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
   function resetFilters() {
     if (state.route === 'suppliers') setState({ q: '', market: '', cat: '', kind: '' }, true);
-    else setState({ q: '', market: '', cat: '', min: '', max: '', sup: '', group: '', alive: '', sort: '', kind: '', period: '7d', opt: '' }, true);
+    else setState({ q: '', market: '', cat: '', min: '', max: '', sup: '', group: '', alive: '', sort: '', kind: '', period: '24h', opt: '' }, true);
     window.scrollTo(0, 0);
   }
 

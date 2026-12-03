@@ -66,17 +66,25 @@ const CAT_RULES = [
   ['Праздник и декор', /новогодн|игрушк|декор|гирлянд|ёлка|елка/i],
 ];
 
-function stripTags(s) {
+function decodeEntities(s) {
   return String(s || '')
-    .replace(/<br\s*\/?>/gi, '\n')
-    .replace(/<\/div>/gi, '\n')
-    .replace(/<[^>]+>/g, '')
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&')
     .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
+    .replace(/&#39;|&apos;/g, "'")
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
+    .replace(/&#(x?[0-9a-fA-F]+);/g, function (_, n) {
+      var code = n[0] === 'x' || n[0] === 'X' ? parseInt(n.slice(1), 16) : parseInt(n, 10);
+      return Number.isFinite(code) ? String.fromCharCode(code) : '';
+    });
+}
+
+function stripTags(s) {
+  return decodeEntities(String(s || '')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/div>/gi, '\n')
+    .replace(/<[^>]+>/g, ''))
     .replace(/\r/g, '')
     .replace(/[ \t]+\n/g, '\n')
     .replace(/\n{3,}/g, '\n\n')
@@ -88,6 +96,27 @@ function isContraText(text) {
   if (CONTRA_RE.test(t)) return true;
   if (CH_BRAND_RE.test(t)) return true;
   return false;
+}
+
+/** Имя канала / username: те же бренды, с разбором _- и CamelCase. */
+function expandSourceName(s) {
+  return String(s || '')
+    .replace(/[_\-.]+/g, ' ')
+    .replace(/([a-z])([A-Z])/g, '$1 $2')
+    .replace(/([A-Z]+)([A-Z][a-z])/g, '$1 $2')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function isContraSource(channel, name) {
+  const blob = [expandSourceName(channel), expandSourceName(name)].filter(Boolean).join(' ');
+  return blob ? isContraText(blob) : false;
+}
+
+function isContraPost(post, source) {
+  const ch = (post && post.channel) || (source && (source.channel || source.telegram)) || '';
+  const name = (source && (source.name || source.supplierName)) || (post && post.supplierName) || '';
+  return isContraText(post && post.text) || isContraText(post && post.title) || isContraSource(ch, name);
 }
 
 function wholesaleFlags(text) {
@@ -144,16 +173,61 @@ function extractPrice(text) {
   return { min, max: max === min ? min : max };
 }
 
-function titleFromText(text) {
-  const lines = String(text || '').split(/\n+/).map((s) => s.replace(/\s+/g, ' ').trim()).filter(Boolean);
-  let s = lines[0] || '';
-  s = s.replace(/^[\s🌟🔥✅❗⭐️❤️🖤🤍💥📦🛒⬇️]+/u, '').trim();
-  if (s.length > 90) {
-    const cut = s.slice(0, 87);
-    const sp = cut.lastIndexOf(' ');
-    s = (sp > 40 ? cut.slice(0, sp) : cut) + '…';
+const SERVICE_WORD = /^(?:new|новинк[аиу]?|нова[яю]\s+коллекци[яию]|новы[йе]\s+цвет(?:а|ов)?|hit|хит(?:\s+сезона)?|sale|акци[яи]|top|топ|best|super|супер(?:\s+распродажа)?|must\s*have|in\s*stock|в\s*наличии|promo|промо|hot|collection|коллекци[яию]|распродажа|предзаказ|exclusive|эксклюзив|advert)(?=$|[^А-Яа-яA-Za-z0-9])/i;
+const LEAD_EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|\p{Emoji_Modifier}|\p{Emoji_Modifier_Base}|\p{Emoji_Component}|[\u200d\ufe0f\u20e3\u00a9\u00ae\u203c-\u3299\u2300-\u23ff\u2500-\u27bf])+/u;
+const LEAD_HASH = /^#[\wА-Яа-яЁё0-9_]+/u;
+const LEAD_PUNCT = /^[\s|*·•●○▪▸►▶︎\-–—_~^+=.,:;!¡?¿/\\'"`«»“”()[\]{}]+/u;
+const TRAIL_EMOJI = /(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|[\u200d\ufe0f\u20e3])+$/u;
+
+function stripLeadingNoise(s) {
+  let t = decodeEntities(String(s || '')).replace(/\s+/g, ' ').trim();
+  for (let i = 0; i < 24 && t; i++) {
+    const prev = t;
+    t = t.replace(LEAD_EMOJI, '').replace(LEAD_HASH, '').replace(SERVICE_WORD, '').replace(LEAD_PUNCT, '').trim();
+    if (t === prev) break;
   }
-  return s;
+  t = t.replace(TRAIL_EMOJI, '').replace(LEAD_PUNCT, '').trim();
+  return t;
+}
+
+function isMeaningfulTitle(s) {
+  return /[A-Za-zА-Яа-яЁё]{2,}/.test(String(s || ''));
+}
+
+function truncateTitle(s, max) {
+  max = max || 90;
+  s = String(s || '');
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max - 1);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > 40 ? cut.slice(0, sp) : cut) + '…';
+}
+
+function titleFallback(category, supplierName) {
+  const cat = String(category || '').split(/[;|/]/)[0].split(':')[0].trim();
+  const name = String(supplierName || '').trim();
+  if (cat && name) return truncateTitle(cat, 48) + ' · ' + name;
+  return cat || name || '';
+}
+
+function titleFromText(text, fallback) {
+  const lines = decodeEntities(String(text || '')).split(/\n+/).map((s) => s.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  for (const line of lines) {
+    const s = stripLeadingNoise(line);
+    if (isMeaningfulTitle(s)) return truncateTitle(s);
+  }
+  const fb = String(fallback || '').trim();
+  return fb || '';
+}
+
+function displayTitle(item) {
+  const it = item || {};
+  const fb = titleFallback(it.category, it.supplierName || it.channel);
+  const fromText = titleFromText(it.text || '', fb);
+  if (fromText) return fromText;
+  const cleaned = stripLeadingNoise(it.title || '');
+  if (isMeaningfulTitle(cleaned)) return truncateTitle(cleaned);
+  return fb || 'Товар';
 }
 
 function parsePreviewHtml(html, channelHint) {
@@ -313,7 +387,12 @@ module.exports = {
   extractPrice,
   wholesaleFlags,
   isContraText,
+  isContraSource,
+  isContraPost,
   guessCategory,
   titleFromText,
+  titleFallback,
+  displayTitle,
+  stripLeadingNoise,
   CONTRA_RE,
 };

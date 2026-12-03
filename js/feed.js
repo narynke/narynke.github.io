@@ -75,16 +75,28 @@
   }
   function periodCutoff(period) {
     var now = Date.now(), sod = startOfLocalDay();
-    if (period === 'today') return sod;
+    if (period === '24h' || period === 'today') return now - 86400000;
     if (period === '3d') return sod - 2 * 86400000;
     if (period === '7d' || period === 'week') return sod - 6 * 86400000;
     return 0;
+  }
+  function daySection(iso) {
+    var t = Date.parse(iso), sod = startOfLocalDay();
+    if (isNaN(t)) return 'earlier';
+    if (t >= sod) return 'today';
+    if (t >= sod - 86400000) return 'yesterday';
+    return 'earlier';
+  }
+  function sectionLabel(key, S) {
+    if (key === 'today') return S.feed.sectionToday;
+    if (key === 'yesterday') return S.feed.sectionYesterday;
+    return S.feed.sectionEarlier;
   }
   function queryFeed(items, st) {
     items = items || [];
     var q = (st.q || '').trim();
     var qn = q ? (window.Core && Core.normText ? Core.normText(q) : q.toLowerCase()) : '';
-    var cut = periodCutoff(st.period || '7d');
+    var cut = periodCutoff(st.period || '24h');
     var min = st.min ? +st.min : 0;
     var max = st.max ? +st.max : 0;
     var out = [];
@@ -143,7 +155,7 @@
     var place = it.pavilion ? String(S.write.placePart).replace('{место}', it.pavilion) : '';
     var market = (it.markets && it.markets[0]) || 'рынка';
     return String(S.write.template)
-      .replace('{товар}', it.title || 'товар')
+      .replace('{товар}', displayTitle(it) || 'товар')
       .replace('{цена}', price)
       .replace('{рынок}', market)
       .replace('{место}', place);
@@ -156,11 +168,70 @@
     return 'активен ' + d + (d === 1 ? ' день' : (d > 1 && d < 5 ? ' дня' : ' дней')) + ' назад';
   }
 
+
+  function decodeEntities(s) {
+    return String(s || '')
+      .replace(/&nbsp;/g, ' ')
+      .replace(/&amp;/g, '&')
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;|&apos;/g, "'")
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>')
+      .replace(/&#(x?[0-9a-fA-F]+);/g, function (_, n) {
+        var code = n[0] === 'x' || n[0] === 'X' ? parseInt(n.slice(1), 16) : parseInt(n, 10);
+        return isFinite(code) ? String.fromCharCode(code) : '';
+      });
+  }
+  var SERVICE_WORD = /^(?:new|новинк[аиу]?|нова[яю]\s+коллекци[яию]|новы[йе]\s+цвет(?:а|ов)?|hit|хит(?:\s+сезона)?|sale|акци[яи]|top|топ|best|super|супер(?:\s+распродажа)?|must\s*have|in\s*stock|в\s*наличии|promo|промо|hot|collection|коллекци[яию]|распродажа|предзаказ|exclusive|эксклюзив|advert)(?=$|[^А-Яа-яA-Za-z0-9])/i;
+  var LEAD_EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|\p{Emoji_Modifier}|\p{Emoji_Modifier_Base}|\p{Emoji_Component}|[\u200d\ufe0f\u20e3\u00a9\u00ae\u203c-\u3299\u2300-\u23ff\u2500-\u27bf])+/u;
+  var LEAD_HASH = /^#[\wА-Яа-яЁё0-9_]+/u;
+  var LEAD_PUNCT = /^[\s|*·•●○▪▸►\-–—_~^+=.,:;!¡?¿/\\'"`«»“”()[\]{}]+/u;
+  var TRAIL_EMOJI = /(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|[\u200d\ufe0f\u20e3])+$/u;
+  function stripLeadingNoise(s) {
+    var t = decodeEntities(String(s || '')).replace(/\s+/g, ' ').trim();
+    for (var i = 0; i < 24 && t; i++) {
+      var prev = t;
+      t = t.replace(LEAD_EMOJI, '').replace(LEAD_HASH, '').replace(SERVICE_WORD, '').replace(LEAD_PUNCT, '').trim();
+      if (t === prev) break;
+    }
+    return t.replace(TRAIL_EMOJI, '').replace(LEAD_PUNCT, '').trim();
+  }
+  function isMeaningfulTitle(s) { return /[A-Za-zА-Яа-яЁё]{2,}/.test(String(s || '')); }
+  function truncateTitle(s, max) {
+    max = max || 90; s = String(s || '');
+    if (s.length <= max) return s;
+    var cut = s.slice(0, max - 1), sp = cut.lastIndexOf(' ');
+    return (sp > 40 ? cut.slice(0, sp) : cut) + '…';
+  }
+  function titleFallback(category, supplierName) {
+    var cat = String(category || '').split(/[;|/]/)[0].split(':')[0].trim();
+    var name = String(supplierName || '').trim();
+    if (cat && name) return truncateTitle(cat, 48) + ' · ' + name;
+    return cat || name || '';
+  }
+  function displayTitle(it) {
+    it = it || {};
+    var fb = titleFallback(it.category, it.supplierName || it.channel);
+    var fromText = (function () {
+      var lines = decodeEntities(String(it.text || '')).split(/\n+/).map(function (s) { return s.replace(/\s+/g, ' ').trim(); }).filter(Boolean);
+      for (var i = 0; i < lines.length; i++) {
+        var s = stripLeadingNoise(lines[i]);
+        if (isMeaningfulTitle(s)) return truncateTitle(s);
+      }
+      return '';
+    })();
+    if (fromText) return fromText;
+    var cleaned = stripLeadingNoise(it.title || '');
+    if (isMeaningfulTitle(cleaned)) return truncateTitle(cleaned);
+    return fb || 'Товар';
+  }
+
   root.FeedUI = {
     favPosts: favPosts, favSups: favSups, hasPost: hasPost, hasSup: hasSup,
     togglePost: togglePost, toggleSup: toggleSup,
     hoursAgo: hoursAgo, timeBadge: timeBadge2, updatedLabel: updatedLabel,
-    periodCutoff: periodCutoff, queryFeed: queryFeed, initials: initials,
+    periodCutoff: periodCutoff, daySection: daySection, sectionLabel: sectionLabel,
+    queryFeed: queryFeed, displayTitle: displayTitle, initials: initials,
     parsePlace: parsePlace, sortRoute: sortRoute, writeText: writeText, activeAgo: activeAgo
   };
 })(typeof window !== 'undefined' ? window : this);

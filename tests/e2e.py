@@ -33,7 +33,7 @@ with sync_playwright() as p:
     check("главная: демо-баннер скрыт", not pg.is_visible("#demo-banner"))
     check("главная: нет плашки «пример»", pg.locator(".tag--demo").count() == 0)
     check("лента: заголовок/лид", "свеж" in pg.inner_text(".feed-lead").lower() or pg.locator(".feed-card").count() >= 1)
-    check("лента: период Сегодня/3 дня/Неделя", pg.locator("[data-period='today']").count() == 1 and pg.locator("[data-period='3d']").count() == 1 and pg.locator("[data-period='7d']").count() == 1)
+    check("лента: период 24 часа/3 дня/Неделя", pg.locator("[data-period='24h']").count() == 1 and pg.locator("[data-period='3d']").count() == 1 and pg.locator("[data-period='7d']").count() == 1)
     n_cards = pg.locator(".feed-card").count()
     check("лента: есть карточки постов", n_cards >= 1, str(n_cards))
     n_photos = pg.locator(".feed-card__photo img.js-photo").count()
@@ -41,16 +41,22 @@ with sync_playwright() as p:
     src = pg.locator(".feed-card__photo img.js-photo").first.get_attribute("src") or ""
     check("лента: фото из assets/feed", "assets/feed/" in src, src)
     check("лента: плашка времени", pg.locator(".time-badge").count() >= 1)
+    titles = [x.strip() for x in pg.locator(".feed-card__title").all_inner_texts()]
+    bad = [x for x in titles if x.upper().startswith("NEW") or x.upper().startswith("НОВИНКА") or (x.startswith("#") and len(x) < 40)]
+    check("заголовки без NEW/новинка/хештега в начале", len(bad) == 0, str(bad[:3]))
+
     check("лента: кнопка «Открыть пост»", pg.locator(".feed-card a.btn--primary").count() >= 1)
     check("лента: обновлено", pg.locator("#feed-updated").count() == 1 or "обновлен" in pg.inner_text("body").lower())
     check("noindex на месте", "noindex" in pg.content())
     pg.screenshot(path=os.path.join(SHOTS, "01-home.png"))
 
     # period today
-    pg.click("[data-period='today']")
+    pg.click("[data-period='24h']")
     pg.wait_for_timeout(300)
-    check("фильтр «сегодня» ставит aria-pressed", pg.locator("[data-period='today']").get_attribute("aria-pressed") == "true")
+    check("фильтр «24 часа» ставит aria-pressed", pg.locator("[data-period='24h']").get_attribute("aria-pressed") == "true")
     pg.click("[data-period='7d']")
+    pg.wait_for_timeout(300)
+    check("секции Сегодня/Вчера/Раньше на неделе", pg.locator(".feed-section").count() >= 1)
     pg.wait_for_timeout(200)
 
     # search
@@ -70,6 +76,16 @@ with sync_playwright() as p:
         pg.goto(BASE + "#/fav")
         pg.wait_for_selector("html[data-ready='1']", timeout=15000)
         check("страница избранного открывается", "избран" in pg.inner_text("body").lower() or pg.locator(".feed-card").count() >= 0)
+        if pg.locator(".feed-card__actions .btn, .feed-card__actions a.btn").count():
+            last = pg.locator(".feed-card__actions .btn, .feed-card__actions a.btn").last
+            last.scroll_into_view_if_needed()
+            pg.wait_for_timeout(200)
+            tab = pg.locator("#tabbar")
+            lb, tb = last.bounding_box(), tab.bounding_box()
+            ok_pad = lb and tb and (lb["y"] + lb["height"]) <= tb["y"] + 2
+            check("избранное: кнопки над нижним меню", ok_pad, str((lb, tb)))
+        else:
+            check("избранное: кнопки над нижним меню", True)
     else:
         check("избранное: есть кнопка на карточке", False)
 
@@ -82,8 +98,11 @@ with sync_playwright() as p:
     check("поставщики: нет демо-карточек", pg.evaluate("() => Data.suppliers.every(s => !s.demo)"))
     # open first supplier
     if pg.locator(".scard a.stretch").count():
-        pg.locator(".scard a.stretch").first.click()
-        pg.wait_for_selector("html[data-ready='1']", timeout=15000)
+        link = pg.locator(".scard a.stretch").first
+        link.scroll_into_view_if_needed()
+        pg.wait_for_timeout(200)
+        link.click()
+        pg.wait_for_selector(".shead h1", timeout=15000)
         check("карточка поставщика открывается", pg.locator(".shead h1").count() == 1)
 
     # write / photo card screenshot from home

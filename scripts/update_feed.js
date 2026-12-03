@@ -164,7 +164,7 @@ function stableItem(it) {
       let n = 0;
       for (const p of res.posts) {
         if (p.date && Date.parse(p.date) < cutoff) { skippedOld++; continue; }
-        if (p.contra) { skippedContra++; continue; }
+        if (p.contra || preview.isContraSource(p.channel, s.name)) { skippedContra++; continue; }
         if (!p.photos.length) { skippedNoPhoto++; continue; }
         if (seen.has(p.id)) continue;
         seen.add(p.id);
@@ -181,14 +181,15 @@ function stableItem(it) {
         }
         // телефонные t.me/+цифры из текста убираем
         p.text = String(p.text || '').replace(/(https?:\/\/)?t\.me\/\+\d{7,}/gi, '');
-        p.title = String(p.title || '').replace(/(https?:\/\/)?t\.me\/\+\d{7,}/gi, '');
+        const fb = preview.titleFallback(s.category, s.name);
+        p.title = preview.titleFromText(p.text, fb) || fb || 'Товар';
         kept.push(stableItem({
           id: p.id,
           channel: p.channel,
           postId: p.postId,
           post: p.postUrl,
           date: p.date,
-          title: p.title || (s.category ? s.category.split(/[;|/]/)[0].trim() : 'Товар'),
+          title: p.title,
           text: p.text || '',
           priceMin: p.priceMin,
           priceMax: p.priceMax,
@@ -224,6 +225,13 @@ function stableItem(it) {
     if (fetchedChannels.has(ch) && sources.length && !flag('--keep-missing')) {
       // If the channel was fetched ok, skip stale ids not in preview window? Safer to keep until date expires.
     }
+    if (preview.isContraSource(it.channel, it.supplierName) || preview.isContraText(it.text)) {
+      skippedContra++;
+      continue;
+    }
+    it.text = String(it.text || '').replace(/(https?:\/\/)?t\.me\/\+\d{7,}/gi, '');
+    const fb = preview.titleFallback(it.category, it.supplierName || it.channel);
+    it.title = preview.titleFromText(it.text, fb) || fb || it.title || 'Товар';
     seen.add(it.id);
     kept.push(stableItem(it));
   }
