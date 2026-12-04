@@ -57,11 +57,17 @@ const mk = (id, sup, price, date, extra) => Object.assign({ id, supplierId: sup,
   const now = Date.parse('2026-12-04T00:00:00Z');
   const h1 = en.updateHistory(JSON.parse(JSON.stringify(h0)), items, now);
   const h2 = en.updateHistory(JSON.parse(JSON.stringify(h1)), items, now);
-  const s = h1.series['A|h:86c9eeef0b3babfb'];
+  const s = h1.series['A|' + en.productKey(items[0])];
   ok('история цен: одинаковые подряд сжаты', s && s.length === 2 && s[0].p === 3000 && s[1].p === 2600);
   ok('история цен: повторный запуск ничего не меняет', JSON.stringify(h1) === JSON.stringify(h2));
   en.applyHistory(items, h1);
   ok('история цен: стрелка вниз и прошлая цена', items[2].prevPrice === 3000 && items[2].priceHist.length === 2 && items[0].prevPrice == null);
+  const banner = [mk('z/1', 'Z', 1300, '2026-12-01T10:00:00Z', { dhash: '86c9eeef0b3babfb', title: 'Духи Ваниль 50 мл' }), mk('z/2', 'Z', 2800, '2026-12-02T10:00:00Z', { dhash: '86c9eeef0b3babfb', title: 'Новое поступление пудра' })];
+  const hb = en.updateHistory({ version: 1, series: {} }, banner, now); en.applyHistory(banner, hb);
+  ok('история цен: один баннер на разные товары — не история', banner[1].prevPrice == null);
+  const album = [mk('y/1', 'Y', 1300, '2026-12-03T08:02:00Z', { dhash: '86c9eeef0b3babfb' }), mk('y/2', 'Y', 2800, '2026-12-03T08:03:00Z', { dhash: '86c9eeef0b3babfb' })];
+  const ha = en.updateHistory({ version: 1, series: {} }, album, now); en.applyHistory(album, ha);
+  ok('история цен: разные цены с разницей в минуту — не изменение цены', album[1].prevPrice == null);
 }
 
 console.log(process.exitCode ? 'Есть ошибки' : 'feed_test: все проверки прошли');

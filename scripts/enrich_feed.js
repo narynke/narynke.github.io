@@ -106,10 +106,11 @@ function groupItems(items) {
   return n;
 }
 
+/** Ключ товара у поставщика: фото + название. Только фото нельзя — многие ставят один баннер магазина на разные товары. */
 function productKey(it) {
-  if (usableHash(it.dhash)) return 'h:' + it.dhash;
-  const t = titleTokens(it.title);
-  return t.length >= 2 ? 't:' + t.slice().sort().join(' ') : '';
+  const t = titleTokens(it.title).slice(0, 4).sort().join(' ');
+  if (usableHash(it.dhash)) return 'h:' + it.dhash + (t ? '|' + t : '');
+  return titleTokens(it.title).length >= 2 ? 't:' + titleTokens(it.title).slice().sort().join(' ') : '';
 }
 
 /** Пополняет историю цен. Идемпотентно: пост с тем же id второй раз не добавляется; подряд одинаковые цены сжимаются. */
@@ -144,6 +145,13 @@ function updateHistory(hist, items, nowMs) {
   return hist;
 }
 
+/** Разные цены с разницей меньше 6 ч — это разные товары с одним фото/подписью (альбом), а не изменение цены. */
+const MIN_CHANGE_GAP_MS = 6 * 3600000;
+function reliableSeries(s) {
+  for (let i = 1; i < s.length; i++) if (Date.parse(s[i].d) - Date.parse(s[i - 1].d) < MIN_CHANGE_GAP_MS) return false;
+  return true;
+}
+
 function hasId(p, id) { return p.id === id || (p.ids && p.ids.indexOf(id) >= 0); }
 
 /** prevPrice и короткая история для карточки. */
@@ -152,11 +160,11 @@ function applyHistory(items, hist) {
     delete it.prevPrice; delete it.priceHist;
     if (it.priceMin == null) continue;
     const s = hist.series[it.supplierId + '|' + productKey(it)];
-    if (!s || s.length < 2) continue;
+    if (!s || s.length < 2 || !reliableSeries(s)) continue;
     let idx = s.findIndex((p) => hasId(p, it.id));
     if (idx < 0) continue;
     if (idx > 0) it.prevPrice = s[idx - 1].p;
-    it.priceHist = s.slice(Math.max(0, idx - 7), idx + 1).map((p) => [p.d.slice(0, 10), p.p]);
+    it.priceHist = s.slice(Math.max(0, idx - 7), idx + 1).map((p) => [p.d.slice(0, 16), p.p]);
     if (it.priceHist.length < 2) delete it.priceHist;
   }
 }

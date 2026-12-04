@@ -240,6 +240,7 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 .feed-card__price { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .feed-card__title a { color: inherit; text-decoration: none; }
 .grpline { display: flex; align-items: center; gap: 6px; margin: 8px 0 2px; padding: 8px 10px; border-radius: 12px; background: #1d2a3a; color: #cfe3ff; text-decoration: none; font-size: 14px; }
+.grpline__txt { min-width: 0; } .nw { white-space: nowrap; }
 .grpline b { margin-left: auto; color: var(--accent); font-weight: 700; white-space: nowrap; }
 .chips--types { display: flex; gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 0 0 10px; scrollbar-width: none; }
 .chips--types::-webkit-scrollbar { display: none; }
@@ -260,7 +261,7 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 .offer__price { font-size: 18px; }
 .offer__ago { margin-left: auto; color: var(--muted); font-size: 12.5px; }
 .offer__act { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.spark { display: block; margin: 0 0 8px; }
+.spark { display: block; margin: 0 0 8px; width: 100%; height: 64px; }
 .spark polyline { fill: none; stroke: var(--accent); stroke-width: 2.5; }
 .spark circle { fill: var(--accent); }
 .phist { list-style: none; margin: 0; padding: 0; font-size: 14px; }

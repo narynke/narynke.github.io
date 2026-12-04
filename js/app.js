@@ -18,6 +18,7 @@
     return fmt(S.card.priceRange, { 'мин. цена': money(min), 'макс. цена': money(max) });
   }
   function dateText(iso) { var d = new Date(iso); return isNaN(d) ? String(iso) : d.toLocaleDateString('ru-RU'); }
+  function dateTimeText(s) { var d = new Date(String(s).length > 10 ? s + (/Z|[+-]\d\d:?\d\d$/.test(s) ? '' : 'Z') : s); return isNaN(d) ? String(s) : d.toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', hour: String(s).length > 10 ? '2-digit' : undefined, minute: String(s).length > 10 ? '2-digit' : undefined }); }
   function safeUrl(u) { return /^https?:\/\//i.test(u) ? u : ''; }
   function marketClass(m) { return m === 'Садовод' ? 'm-sad' : m === 'ТЯК' ? 'm-tyak' : m === 'Южные ворота' ? 'm-yug' : 'm-other'; }
   function debounce(fn, ms) { var t; return function () { var a = arguments, c = this; clearTimeout(t); t = setTimeout(function () { fn.apply(c, a); }, ms); }; }
@@ -322,8 +323,8 @@
   function supN(n) { return plural(n, ['{N} поставщик', '{N} поставщика', '{N} поставщиков']); }
   function groupLine(it) {
     var g = FeedUI.groupOf(it); if (!g) return '';
-    var txt = supN(g.suppliers) + (g.min != null ? ' · от ' + money(g.min) + ' ₽' : '');
-    return '<a class="grpline" href="' + itemHref(it) + '"><span aria-hidden="true">⇄</span> ' + esc(txt) + ' <b>' + esc(S.x2.compare) + ' →</b></a>';
+    return '<a class="grpline" href="' + itemHref(it) + '"><span aria-hidden="true">⇄</span><span class="grpline__txt">' + esc(supN(g.suppliers)) +
+      (g.min != null ? ' · <span class="nw">от ' + money(g.min) + ' ₽</span>' : '') + '</span><b>' + esc(S.x2.compare) + ' →</b></a>';
   }
   function feedCard(it) {
     var Sfeed = S.feed, badge = FeedUI.timeBadge(it.date, S);
@@ -399,7 +400,7 @@
       var ph = it.priceHist;
       h += FeedUI.sparkline(ph) + '<ul class="phist">' + ph.slice().reverse().map(function (p, i, arr) {
         var older = arr[i + 1], arrow = older ? (p[1] < older[1] ? '<b class="down">↓</b>' : p[1] > older[1] ? '<b class="up">↑</b>' : '') : '';
-        return '<li><span>' + esc(dateText(p[0])) + '</span><span>' + arrow + ' ' + money(p[1]) + ' ₽</span></li>';
+        return '<li><span>' + esc(dateTimeText(p[0])) + '</span><span>' + arrow + ' ' + money(p[1]) + ' ₽</span></li>';
       }).join('') + '</ul>';
     } else h += '<p class="note">' + esc(S.x2.priceHistoryEmpty) + '</p>';
     h += '</section>';
