@@ -89,6 +89,23 @@
     });
     Data.feed = items;
     Data.feedBySupplier = bySup;
+    // группы одинаковых товаров и контакт поставщика для «Написать»
+    var groups = {}, contacts = {};
+    items.forEach(function (it) {
+      if (it.grp) {
+        var g = groups[it.grp] || (groups[it.grp] = { id: it.grp, items: [], sups: {}, suppliers: 0, min: null });
+        g.items.push(it);
+        if (!g.sups[it.supplierId]) { g.sups[it.supplierId] = 1; g.suppliers++; }
+        if (it.priceMin != null && (g.min == null || it.priceMin < g.min)) g.min = it.priceMin;
+      }
+      if (it.contact) { var c = contacts[it.supplierId] || (contacts[it.supplierId] = {}); c[it.contact] = (c[it.contact] || 0) + 1; }
+    });
+    Data.feedGroups = groups;
+    Object.keys(contacts).forEach(function (sid) {
+      var s = Data.supMap[sid]; if (!s) return;
+      var best = Object.keys(contacts[sid]).sort(function (a, b) { return contacts[sid][b] - contacts[sid][a] || a.localeCompare(b); })[0];
+      if (best) s.contact = best;
+    });
     Data.feedCategories = Object.keys(cats).sort(function (a, b) { return a.localeCompare(b, 'ru'); });
     if (Data.feedCategories.length) {
       var seen = {};

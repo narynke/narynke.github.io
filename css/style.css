@@ -230,3 +230,52 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
   .feed { display: grid; grid-template-columns: 1fr 1fr; }
   .feed-head, .resbar, .chips, .empty, .page-head { grid-column: 1 / -1; }
 }
+
+/* ---- раунд 2: склейка, тренды цены, детали, сохранённые поиски ---- */
+.tag--xs { font-size: 11px; padding: 2px 7px; margin-left: 6px; vertical-align: middle; }
+.tag--cheap { background: #12392b; color: #6ee7b7; }
+.trend { display: inline-flex; align-items: center; gap: 3px; font-size: 12.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+.trend--down { background: #12392b; color: #6ee7b7; }
+.trend--up { background: #3d1c1c; color: #ffa3a3; }
+.feed-card__price { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.feed-card__title a { color: inherit; text-decoration: none; }
+.grpline { display: flex; align-items: center; gap: 6px; margin: 8px 0 2px; padding: 8px 10px; border-radius: 12px; background: #1d2a3a; color: #cfe3ff; text-decoration: none; font-size: 14px; }
+.grpline b { margin-left: auto; color: var(--accent); font-weight: 700; white-space: nowrap; }
+.chips--types { display: flex; gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 0 0 10px; scrollbar-width: none; }
+.chips--types::-webkit-scrollbar { display: none; }
+.chips--types small { color: var(--muted); font-size: 12px; margin-left: 2px; }
+.chips--types .chip.on small { color: inherit; opacity: .75; }
+.savebar { margin: 0 0 10px; }
+.btn.on { border-color: var(--accent); color: var(--accent); }
+.feed-card--detail { margin-bottom: 8px; }
+.feed-card--detail h1.feed-card__title { font-size: 20px; line-height: 1.25; margin: 8px 0 4px; }
+.feed-card--detail .feed-card__actions { grid-template-columns: 1fr 1fr; }
+.dsec { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; margin: 12px 0; }
+.dsec .h2 { margin: 2px 0 10px; font-size: 17px; }
+.offers { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.offer { border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; background: var(--surface-2); }
+.offer--cheap { border-color: #2f7d5c; }
+.offer--cur { outline: 2px solid rgba(255,194,71,.35); }
+.offer__top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.offer__price { font-size: 18px; }
+.offer__ago { margin-left: auto; color: var(--muted); font-size: 12.5px; }
+.offer__act { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.spark { display: block; margin: 0 0 8px; }
+.spark polyline { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.spark circle { fill: var(--accent); }
+.phist { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.phist li { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.06); }
+.phist b.down { color: #6ee7b7; } .phist b.up { color: #ffa3a3; }
+.markup-out { margin: 8px 0 4px; font-size: 15px; }
+.posttext { white-space: pre-wrap; word-break: break-word; font-size: 14.5px; color: #d7dde5; }
+.posttext a { color: var(--accent); }
+.saved { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+.saved__row { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-2); }
+.saved__main { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.saved__main b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.saved__new { font-size: 13px; color: var(--muted); }
+.saved__new.on { color: #6ee7b7; font-weight: 700; }
+.saved__act { display: flex; gap: 6px; flex: none; }
+.tab { position: relative; }
+.tab__badge { position: absolute; top: 6px; left: calc(50% + 6px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: #ff5a5f; color: #fff; font: 700 11px/18px system-ui, sans-serif; font-style: normal; text-align: center; }
+.fresh-banner { position: fixed; left: 50%; transform: translateX(-50%); top: calc(10px + env(safe-area-inset-top, 0px)); z-index: 55; border: 0; border-radius: 999px; padding: 10px 16px; background: var(--accent); color: var(--accent-ink); font-weight: 800; box-shadow: 0 6px 24px rgba(0,0,0,.4); cursor: pointer; }

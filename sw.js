@@ -1,6 +1,6 @@
 /* Офлайн-кэш оболочки. Лента и каталог — сеть с запасным кэшем, чтобы видеть свежее. */
-const SHELL = 'narynke-shell-v2';
-const DATA = 'narynke-data-v2';
+const SHELL = 'narynke-shell-v3';
+const DATA = 'narynke-data-v3';
 const SHELL_URLS = [
   './', './index.html', './css/style.css', './js/config.js', './js/strings.js',
   './js/core.js', './js/data.js', './js/feed.js', './js/app.js',
@@ -37,5 +37,25 @@ self.addEventListener('fetch', (event) => {
     })());
     return;
   }
+  // Оболочка: сначала сеть (чтобы новая версия сайта приходила сразу), без сети — кэш.
+  const isShell = /\.(?:js|css|html|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/');
+  if (isShell) {
+    event.respondWith(fetch(req).then((fresh) => {
+      const copy = fresh.clone();
+      if (fresh.ok) caches.open(SHELL).then((c) => c.put(req, copy));
+      return fresh;
+    }).catch(() => caches.match(req).then((hit) => hit || caches.match('./index.html'))));
+    return;
+  }
   event.respondWith(caches.match(req).then((hit) => hit || fetch(req)));
+});
+// Клик по уведомлению о новых постах — открыть сайт (или вкладку, если уже открыт).
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const url = (event.notification.data && event.notification.data.url) || './#/fav';
+  event.waitUntil((async () => {
+    const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const c of all) { if ('focus' in c) { c.navigate && c.navigate(url).catch(() => {}); return c.focus(); } }
+    return self.clients.openWindow(url);
+  })());
 });

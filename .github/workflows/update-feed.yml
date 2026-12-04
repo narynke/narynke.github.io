@@ -29,6 +29,8 @@ jobs:
         run: pip install --quiet pillow
       - name: Собрать ленту
         run: node scripts/update_feed.js --delay-min 2000 --delay-max 3500 --max-posts 8 --days 8
+      - name: Склейка, контакты, история цен
+        run: node scripts/enrich_feed.js
       - name: Закоммитить изменения
         env:
           GIT_AUTHOR_NAME: narynke-feed[bot]
@@ -36,10 +38,12 @@ jobs:
           GIT_COMMITTER_NAME: narynke-feed[bot]
           GIT_COMMITTER_EMAIL: 364585571+narynke@users.noreply.github.com
         run: |
-          git add -- data/feed.json assets/feed
+          git add -- data/feed.json data/price_history.json data/photo_hashes.json assets/feed
           if git diff --cached --quiet; then
             echo "Изменений нет"
             exit 0
           fi
           git commit -m "Обновлена лента свежих постов"
+          # main мог уйти вперёд (ручной пуш сайта) — догоняем, при конфликте данных берём свежую ленту бота
+          git pull --rebase -X theirs origin main
           git push

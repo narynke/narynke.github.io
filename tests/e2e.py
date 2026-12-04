@@ -120,6 +120,68 @@ with sync_playwright() as p:
     check("витрина: есть telegram-поставщики", kinds.get("telegram", 0) >= 50, str(kinds))
     check("robots meta noindex", pg.locator("meta[name='robots']").get_attribute("content").find("noindex") >= 0)
 
+
+    # ---- раунд 2 ----
+    open_hash(pg, "#/?period=7d")
+    hrefs = pg.evaluate("() => [...document.querySelectorAll('[data-write]')].map(a => a.getAttribute('href'))")
+    check("«Написать»: ссылка в Telegram в один тап", len(hrefs) >= 1 and all(h and h.startswith("https://t.me/") for h in hrefs), str(hrefs[:3]))
+    allw = pg.evaluate("() => Data.feed.map(it => (FeedUI.writeHref(it, it.supplier) || {}).href || '')")
+    check("«Написать»: нигде нет t.me/+номер", not any(re.search(r"t\.me/\+", h) for h in allw))
+    check("«Написать»: есть прямые контакты @username", pg.evaluate("() => Data.feed.some(it => (FeedUI.writeHref(it, it.supplier) || {}).direct)"))
+    check("популярные чипы над лентой", pg.locator(".chips--types .chip").count() >= 4, ", ".join(t.replace("\n", " ") for t in pg.locator(".chips--types .chip").all_inner_texts()[:5]))
+    n_before = pg.locator("#count").inner_text()
+    pg.locator(".chips--types .chip").first.click(); pg.wait_for_timeout(400)
+    check("чип типа фильтрует ленту", "tp=" in pg.url and pg.locator("#count").inner_text() != n_before, pg.locator("#count").inner_text())
+    # сохранённый поиск
+    pg.click("[data-save-search]"); pg.wait_for_timeout(300)
+    saved = pg.evaluate("() => JSON.parse(localStorage.getItem('narynke_saved_searches') || '[]')")
+    check("сохранённый поиск записан", len(saved) == 1 and saved[0]["p"].get("tp"), json.dumps(saved[0]["p"], ensure_ascii=False) if saved else "")
+    # имитируем «прошлый визит»: забываем два поста — счётчик должен показать +2
+    pg.evaluate("() => { const a = JSON.parse(localStorage.getItem('narynke_saved_searches')); a[0].seen = a[0].seen.slice(2); localStorage.setItem('narynke_saved_searches', JSON.stringify(a)); }")
+    open_hash(pg, "#/fav")
+    check("раздел «Сохранённые поиски» со счётчиком новых", pg.locator(".saved__row").count() == 1 and "+2" in pg.locator(".saved__new").first.inner_text(), pg.locator(".saved__new").first.inner_text())
+    check("значок новых на вкладке «Избранное»", pg.locator("#tab-fav .tab__badge").count() == 1)
+    check("кнопка уведомлений и честные ограничения", pg.locator("[data-notify]").count() == 1 and "открыт" in pg.inner_text("#saved"))
+    pg.locator("[data-saved-open]").first.click(); pg.wait_for_timeout(400)
+    left = pg.evaluate("() => FeedUI.newCount(Data.feed, FeedUI.savedList()[0])")
+    check("открыл сохранённый поиск — новые сброшены", left == 0 and "tp=" in pg.url, str(left))
+    # склейка
+    gid = pg.evaluate("() => { const g = Object.values(Data.feedGroups).find(g => g.suppliers >= 2 && g.items.filter(i => i.priceMin != null).length >= 2); return g ? g.items[0].id : ''; }")
+    check("есть склеенные товары разных поставщиков", bool(gid))
+    if gid:
+        open_hash(pg, "#/item/" + __import__("urllib.parse").parse.quote(gid, safe=""))
+        prices = pg.evaluate("() => [...document.querySelectorAll('.offer')].map(li => li.dataset.price ? +li.dataset.price : null)")
+        priced = [x for x in prices if x is not None]
+        check("сравнение: N поставщиков, дешёвые сверху", len(prices) >= 2 and priced == sorted(priced), str(prices))
+        check("сравнение: метка «дешевле» у самого дешёвого", (len(set(priced)) < 2) or pg.locator(".offer").first.locator(".tag--cheap").count() == 1)
+        pg.screenshot(path=os.path.join(SHOTS, "round2_compare.png"), full_page=False)
+        pg.locator("#group").scroll_into_view_if_needed(); pg.wait_for_timeout(200)
+        pg.screenshot(path=os.path.join(SHOTS, "round2_compare_list.png"), full_page=False)
+        check("калькулятор наценки", pg.locator("[data-markup]").count() == 4)
+        pg.locator("[data-markup='3']").click(); pg.wait_for_timeout(100)
+        check("наценка ×3 пересчитывает", "прибыль" in pg.inner_text("#markup-out"))
+    # история цены
+    hid = pg.evaluate("() => (Data.feed.find(i => i.priceHist && i.priceHist.length > 1) || {}).id || ''")
+    check("история цен: есть товар с изменением цены", bool(hid))
+    if hid:
+        open_hash(pg, "#/item/" + __import__("urllib.parse").parse.quote(hid, safe=""))
+        check("история цен: график и список", pg.locator(".spark").count() == 1 and pg.locator(".phist li").count() >= 2)
+        check("стрелка и прошлая цена на карточке", pg.locator(".trend").count() >= 1, pg.locator(".trend").first.inner_text() if pg.locator(".trend").count() else "")
+        pg.locator("#history").scroll_into_view_if_needed(); pg.wait_for_timeout(200)
+        pg.screenshot(path=os.path.join(SHOTS, "round2_price_history.png"), full_page=False)
+    # проверенные
+    open_hash(pg, "#/suppliers")
+    c0 = pg.evaluate("() => Data.suppliers.length")
+    pg.click("#chip-ver"); pg.wait_for_timeout(400)
+    vis = pg.evaluate("() => [...document.querySelectorAll('.scard')].length")
+    n_ver = int(re.sub(r"\D", "", pg.locator("#count").inner_text()) or 0)
+    check("фильтр «Только проверенные» сужает список", 0 < n_ver < c0, f"{c0} -> {n_ver}")
+    check("значок «Проверен» на карточках", pg.locator(".scard .tag--ok").count() >= 1 and pg.locator(".scard .tag--ok").count() == vis)
+    pg.screenshot(path=os.path.join(SHOTS, "round2_verified.png"), full_page=False)
+    open_hash(pg, "#/?period=7d")
+    pg.screenshot(path=os.path.join(SHOTS, "round2_home.png"), full_page=False)
+    check("нет pageerror (раунд 2)", len(errs) == 0, "; ".join(errs[:3]))
+
     b.close()
 
 okn = sum(1 for _, c, _ in results if c)

@@ -24,8 +24,8 @@
   function toast(msg) { var el = $('toast'); el.textContent = msg; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(function () { el.hidden = true; }, 3500); }
 
   /* ---------- состояние в URL ---------- */
-  var PKEYS = ['q', 'market', 'cat', 'min', 'max', 'sup', 'group', 'alive', 'sort', 'view', 'kind', 'period', 'opt'];
-  var SKEYS = ['q', 'market', 'cat', 'kind'];
+  var PKEYS = ['q', 'market', 'cat', 'min', 'max', 'sup', 'group', 'alive', 'sort', 'view', 'kind', 'period', 'opt', 'tp', 'ver'];
+  var SKEYS = ['q', 'market', 'cat', 'kind', 'ver'];
   function parseHash() {
     var h = location.hash.replace(/^#/, '') || '/';
     var qi = h.indexOf('?'), path = qi < 0 ? h : h.slice(0, qi), qs = qi < 0 ? '' : h.slice(qi + 1);
@@ -38,10 +38,13 @@
     else if (/^\/data\/?$/.test(path)) st.route = 'data';
     else if (/^\/fav\/?$/.test(path)) st.route = 'fav';
     else if (/^\/route\/?$/.test(path)) st.route = 'route';
+    else if ((m = path.match(/^\/item\/(.+)$/))) { st.route = 'item'; try { st.id = decodeURIComponent(m[1]); } catch (e) { st.id = m[1]; } }
     else if (!/^\/?$/.test(path)) st.route = 'notfound';
     if (st.view !== 'offers') st.view = '';
     if (st.alive !== '1') st.alive = '';
     if (st.opt !== '1') st.opt = '';
+    if (st.ver !== '1') st.ver = '';
+    if (st.tp && !FeedUI.TYPES.some(function (x) { return x[0] === st.tp; })) st.tp = '';
     if (st.period !== '24h' && st.period !== 'today' && st.period !== '3d' && st.period !== '7d' && st.period !== 'all') st.period = st.period || '24h';
     if (st.period === 'today') st.period = '24h';
     if (st.kind !== 'telegram' && st.kind !== 'catalog' && st.kind !== 'showcase') st.kind = '';
@@ -53,6 +56,7 @@
     if (st.route === 'data') return '#/data';
     if (st.route === 'fav') return '#/fav';
     if (st.route === 'route') return '#/route';
+    if (st.route === 'item') return '#/item/' + encodeURIComponent(st.id);
     var keys = st.route === 'suppliers' ? SKEYS : PKEYS, p = new URLSearchParams();
     keys.forEach(function (k) { if (st[k] && !(k === 'period' && st[k] === '24h')) p.set(k, st[k]); });
     var qs = p.toString().replace(/\+/g, '%20');
@@ -137,6 +141,7 @@
       if (st.market && s.markets.indexOf(st.market) < 0) return;
       if (st.cat && s._cats.indexOf(st.cat) < 0) return;
       if (st.kind && s.kind !== st.kind) return;
+      if (st.ver && !FeedUI.isTrusted(s)) return;
       out.push({ s: s, score: scores ? scores.get(i) : 0 });
     });
     out.sort(function (a, b) { return a.score - b.score || kindRank(a.s) - kindRank(b.s) || (b.s.count > 0) - (a.s.count > 0) || a.s.name.localeCompare(b.s.name, 'ru'); });
@@ -146,8 +151,7 @@
   /* ---------- шаблоны ---------- */
   function marketBadge(list) { return (list || []).map(function (m) { return '<span class="market ' + marketClass(m) + '"><i></i>' + esc(m) + '</span>'; }).join(''); }
   function demoBadge(x) { return x ? '<span class="tag tag--demo" title="' + esc(S.card.demoHint) + '">' + esc(S.card.demo) + '</span>' : ''; }
-  function verifiedBadge(v) { return v ? '<span class="tag tag--ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' + esc(S.supplier.verified) + '</span>'
-    : '<span class="tag tag--muted">' + esc(S.supplier.notVerified) + '</span>'; }
+  function verifiedBadge(v) { return v ? '<span class="tag tag--ok" title="' + esc(S.x2.trustedHint) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' + esc(S.x2.trusted) + '</span>' : ''; }
   function kindRank(s) {
     var k = s && s.kind;
     if (Core.kindRank) return Core.kindRank(k);
@@ -241,7 +245,7 @@
     var merged = s.merged ? '<span class="tag tag--merged" title="' + esc(fmt(S.supplier.mergedHint, { N: s.memberCount || s.names.length })) + '">' + esc(fmt(S.supplier.mergedHint, { N: s.memberCount || s.names.length })) + '</span>' : '';
     return '<article class="scard' + (s.merged ? ' scard--merged' : '') + '"><h3 class="scard__name"><a class="stretch" href="#/supplier/' + encodeURIComponent(s.id) + '">' + esc(s.name) + '</a></h3>' +
       aliases +
-      '<div class="tags">' + kindBadge(s) + verifiedBadge(s.verified) + demoBadge(s.demo) + placeBadges(s) + merged + '</div>' +
+      '<div class="tags">' + kindBadge(s) + verifiedBadge(FeedUI.isTrusted(s)) + demoBadge(s.demo) + placeBadges(s) + merged + '</div>' +
       '<div class="meta meta--loc">' + marketBadge(s.markets) + '<span>' + esc(s.pavilion || S.card.noPavilion) + '</span></div>' +
       (cats ? '<div class="chips chips--wrap">' + cats + '</div>' : '') +
       (s.lastPostAt ? '<div class="meta">' + esc(FeedUI.activeAgo(s.lastPostAt, S)) + '</div>' : '') +
@@ -299,15 +303,34 @@
   /* ---------- страницы ---------- */
   var view = null;   // последний результат запроса (для подсчётов в панели фильтров)
   function activeFilterCount(st) {
-    return ['market', 'cat', 'sup', 'alive', 'kind'].reduce(function (n, k) { return n + (st[k] ? 1 : 0); }, 0) + ((st.min || st.max) ? 1 : 0);
+    return ['market', 'cat', 'sup', 'alive', 'kind', 'ver'].reduce(function (n, k) { return n + (st[k] ? 1 : 0); }, 0) + ((st.min || st.max) ? 1 : 0);
   }
 
+  function itemHref(it) { return '#/item/' + encodeURIComponent(it.id); }
+  function trendHtml(it) {
+    if (it.prevPrice == null || it.priceMin == null || it.prevPrice === it.priceMin) return '';
+    var down = it.priceMin < it.prevPrice;
+    return '<span class="trend trend--' + (down ? 'down' : 'up') + '"><b aria-hidden="true">' + (down ? '↓' : '↑') + '</b> ' + esc(fmt(S.x2.wasPrice, { 'цена': money(it.prevPrice) })) + '</span>';
+  }
+  function trustedTag(it) { return FeedUI.itemTrusted(it) ? '<span class="tag tag--ok tag--xs" title="' + esc(S.x2.trustedHint) + '">✓ ' + esc(S.x2.trusted) + '</span>' : ''; }
+  function writeLink(it, cls, full) {
+    var w = FeedUI.writeHref(it, it.supplier || Data.supMap[it.supplierId]);
+    if (!w) return '';
+    var label = full && w.label ? fmt(S.x2.writeTo, { 'кому': w.label }) : S.feed.write;
+    return '<a class="' + cls + '" href="' + esc(w.href) + '" target="_blank" rel="noopener noreferrer" data-write="' + esc(it.id) + '"' + (w.direct ? ' data-direct="1"' : '') + '>' + esc(label) + '</a>';
+  }
+  function supN(n) { return plural(n, ['{N} поставщик', '{N} поставщика', '{N} поставщиков']); }
+  function groupLine(it) {
+    var g = FeedUI.groupOf(it); if (!g) return '';
+    var txt = supN(g.suppliers) + (g.min != null ? ' · от ' + money(g.min) + ' ₽' : '');
+    return '<a class="grpline" href="' + itemHref(it) + '"><span aria-hidden="true">⇄</span> ' + esc(txt) + ' <b>' + esc(S.x2.compare) + ' →</b></a>';
+  }
   function feedCard(it) {
     var Sfeed = S.feed, badge = FeedUI.timeBadge(it.date, S);
     var price = (it.priceMin != null) ? esc(priceText(it.priceMin, it.priceMax)) : esc(Sfeed.noPrice);
-    var favOn = FeedUI.hasPost(it.id);
+    var favOn = FeedUI.hasPost(it.id), title = FeedUI.displayTitle(it);
     var photo = it.photo
-      ? '<img class="js-photo" src="' + esc(it.photo) + '" alt="' + esc(FeedUI.displayTitle(it)) + '" loading="lazy" decoding="async" width="390" height="390">'
+      ? '<a href="' + itemHref(it) + '" tabindex="-1" aria-hidden="true"><img class="js-photo" src="' + esc(it.photo) + '" alt="' + esc(title) + '" loading="lazy" decoding="async" width="390" height="390"></a>'
       : '<span class="ph-initials" aria-hidden="true">' + esc(FeedUI.initials(it.supplierName || it.channel)) + '</span>';
     var flags = (it.wholesaleFlags || []).map(function (f) { return '<span class="tag tag--opt">' + esc(f) + '</span>'; }).join('');
     var loc = (it.pavilion && !it.placeUnclear) ? esc(it.pavilion) : esc(S.card.noPavilion);
@@ -317,16 +340,77 @@
       '<button type="button" class="favbtn' + (favOn ? ' on' : '') + '" data-fav-post="' + esc(it.id) + '" aria-pressed="' + favOn + '" aria-label="' + esc(favOn ? Sfeed.favOff : Sfeed.favAdd) + '">♡</button>' +
       '</div>' +
       '<div class="feed-card__body">' +
-      '<div class="feed-card__price">' + price + flags + '</div>' +
-      '<h3 class="feed-card__title">' + esc(FeedUI.displayTitle(it)) + '</h3>' +
+      '<div class="feed-card__price">' + price + trendHtml(it) + flags + '</div>' +
+      groupLine(it) +
+      '<h3 class="feed-card__title"><a href="' + itemHref(it) + '">' + esc(title) + '</a></h3>' +
       (it.category ? '<div class="feed-card__cat">' + esc(it.category) + '</div>' : '') +
-      '<div class="meta"><a class="supplier" href="#/supplier/' + encodeURIComponent(it.supplierId) + '">' + esc(it.supplierName || it.channel) + '</a></div>' +
+      '<div class="meta"><a class="supplier" href="#/supplier/' + encodeURIComponent(it.supplierId) + '">' + esc(it.supplierName || it.channel) + '</a>' + trustedTag(it) + '</div>' +
       '<div class="meta meta--loc">' + marketBadge(it.markets) + '<span>' + loc + '</span></div>' +
       '<div class="feed-card__actions">' +
         (it.post ? '<a class="btn btn--primary" href="' + esc(it.post) + '" target="_blank" rel="noopener noreferrer">' + esc(Sfeed.openPost) + '</a>' : '') +
-        '<button type="button" class="btn btn--ghost" data-write="' + esc(it.id) + '">' + esc(Sfeed.write) + '</button>' +
+        writeLink(it, 'btn btn--ghost', false) +
         '<a class="btn btn--ghost" href="#/supplier/' + encodeURIComponent(it.supplierId) + '">' + esc(Sfeed.where) + '</a>' +
       '</div></div></article>';
+  }
+  function markupHtml(price, k) {
+    k = k || 2;
+    var sell = Math.round(price * k / 10) * 10;
+    return '<b>' + esc(S.x2.sellAt) + ' ' + money(sell) + ' ₽</b> · ' + esc(S.x2.profit) + ' ' + money(sell - price) + ' ₽';
+  }
+  function renderItem(st) {
+    var app = $('app'), it = (Data.feed || []).find(function (x) { return x.id === st.id; });
+    if (!it) return renderNotFound();
+    var title = FeedUI.displayTitle(it), badge = FeedUI.timeBadge(it.date, S), favOn = FeedUI.hasPost(it.id);
+    var price = it.priceMin != null ? esc(priceText(it.priceMin, it.priceMax)) : esc(S.feed.noPrice);
+    var flags = (it.wholesaleFlags || []).map(function (f) { return '<span class="tag tag--opt">' + esc(f) + '</span>'; }).join('');
+    var loc = (it.pavilion && !it.placeUnclear) ? esc(it.pavilion) : esc(S.card.noPavilion);
+    var h = '<article class="feed-card feed-card--detail" data-post="' + esc(it.id) + '">' +
+      '<div class="feed-card__photo' + (it.photo ? '' : ' nophoto') + '">' + (it.photo ? '<img class="js-photo" src="' + esc(it.photo) + '" alt="' + esc(title) + '" width="390" height="390">' : '<span class="ph-initials">' + esc(FeedUI.initials(it.supplierName)) + '</span>') +
+      '<span class="time-badge time-badge--' + badge.key + '">' + esc(badge.label) + '</span>' +
+      '<button type="button" class="favbtn' + (favOn ? ' on' : '') + '" data-fav-post="' + esc(it.id) + '" aria-pressed="' + favOn + '" aria-label="' + esc(S.feed.favAdd) + '">♡</button></div>' +
+      '<div class="feed-card__body"><div class="feed-card__price">' + price + trendHtml(it) + flags + '</div>' +
+      '<h1 class="feed-card__title">' + esc(title) + '</h1>' +
+      (it.category ? '<div class="feed-card__cat">' + esc(it.category) + '</div>' : '') +
+      '<div class="meta"><a class="supplier" href="#/supplier/' + encodeURIComponent(it.supplierId) + '">' + esc(it.supplierName || it.channel) + '</a>' + trustedTag(it) + '</div>' +
+      '<div class="meta meta--loc">' + marketBadge(it.markets) + '<span>' + loc + '</span></div>' +
+      '<div class="feed-card__actions">' +
+        (it.post ? '<a class="btn btn--primary" href="' + esc(it.post) + '" target="_blank" rel="noopener noreferrer">' + esc(S.feed.openPost) + '</a>' : '') +
+        writeLink(it, 'btn btn--ghost', true) +
+        '<a class="btn btn--ghost" href="#/supplier/' + encodeURIComponent(it.supplierId) + '">' + esc(S.feed.where) + '</a>' +
+        '<button type="button" class="btn btn--ghost" data-share="' + esc(it.id) + '">' + esc(S.x2.share) + '</button>' +
+      '</div></div></article>';
+    var g = FeedUI.groupOf(it);
+    if (g) {
+      var offers = FeedUI.groupOffers(g), priced = offers.filter(function (o) { return o.priceMin != null; });
+      var cheapest = priced.length > 1 && priced[0].priceMin < priced[priced.length - 1].priceMin ? priced[0].priceMin : null;
+      h += '<section class="dsec" id="group"><h2 class="h2">' + esc(S.x2.whereCheaper) + ' · ' + esc(supN(g.suppliers)) + '</h2><ol class="offers">' + offers.map(function (o) {
+        var b = FeedUI.timeBadge(o.date, S), isCheap = cheapest != null && o.priceMin === cheapest;
+        return '<li class="offer' + (o.id === it.id ? ' offer--cur' : '') + (isCheap ? ' offer--cheap' : '') + '" data-price="' + (o.priceMin != null ? o.priceMin : '') + '">' +
+          '<div class="offer__top"><b class="offer__price">' + (o.priceMin != null ? esc(priceText(o.priceMin, o.priceMax)) : esc(S.feed.noPrice)) + '</b>' +
+          (isCheap ? '<span class="tag tag--cheap">' + esc(S.x2.cheaper) + '</span>' : '') + trendHtml(o) + '<span class="offer__ago">' + esc(b.label) + '</span></div>' +
+          '<div class="meta"><a class="supplier" href="#/supplier/' + encodeURIComponent(o.supplierId) + '">' + esc(o.supplierName || o.channel) + '</a>' + trustedTag(o) + '</div>' +
+          '<div class="meta meta--loc">' + marketBadge(o.markets) + '<span>' + esc(o.pavilion && !o.placeUnclear ? o.pavilion : S.card.noPavilion) + '</span></div>' +
+          '<div class="offer__act">' + (o.post ? '<a class="btn btn--sm btn--ghost" href="' + esc(o.post) + '" target="_blank" rel="noopener noreferrer">' + esc(S.feed.openPost) + '</a>' : '') + writeLink(o, 'btn btn--sm btn--ghost', false) +
+          (o.id !== it.id ? '<a class="btn btn--sm btn--ghost" href="' + itemHref(o) + '">' + esc(S.x2.details) + '</a>' : '') + '</div></li>';
+      }).join('') + '</ol></section>';
+    }
+    h += '<section class="dsec" id="history"><h2 class="h2">' + esc(S.x2.priceHistory) + '</h2>';
+    if (it.priceHist && it.priceHist.length > 1) {
+      var ph = it.priceHist;
+      h += FeedUI.sparkline(ph) + '<ul class="phist">' + ph.slice().reverse().map(function (p, i, arr) {
+        var older = arr[i + 1], arrow = older ? (p[1] < older[1] ? '<b class="down">↓</b>' : p[1] > older[1] ? '<b class="up">↑</b>' : '') : '';
+        return '<li><span>' + esc(dateText(p[0])) + '</span><span>' + arrow + ' ' + money(p[1]) + ' ₽</span></li>';
+      }).join('') + '</ul>';
+    } else h += '<p class="note">' + esc(S.x2.priceHistoryEmpty) + '</p>';
+    h += '</section>';
+    if (it.priceMin != null) {
+      h += '<section class="dsec" id="markup"><h2 class="h2">' + esc(S.x2.markup) + '</h2><div class="chips" role="group">' +
+        [1.5, 2, 2.5, 3].map(function (k) { return '<button type="button" class="chip' + (k === 2 ? ' on' : '') + '" data-markup="' + k + '" data-price="' + it.priceMin + '">×' + String(k).replace('.', ',') + '</button>'; }).join('') +
+        '</div><p id="markup-out" class="markup-out">' + markupHtml(it.priceMin, 2) + '</p><p class="note">' + esc(S.x2.markupHint) + '</p></section>';
+    }
+    if (it.text) h += '<section class="dsec"><h2 class="h2">' + esc(S.x2.fullText) + '</h2><div class="posttext">' + linkify(it.text) + '</div></section>';
+    app.innerHTML = h; lazyStop();
+    document.title = title + ' — ' + S.siteTitle;
   }
   function withDaySections(list) {
     if (!list || list.length < 2) return list || [];
@@ -344,6 +428,41 @@
   function feedOrSection(it) {
     if (it && it._section) return '<h2 class="feed-section">' + esc(FeedUI.sectionLabel(it._section, S)) + '</h2>';
     return feedCard(it);
+  }
+  function typeChips(st) {
+    // частота по реальной ленте за выбранный период и рынок (без учёта самого типа)
+    var base = FeedUI.queryFeed(Data.feed || [], { period: st.period, market: st.market }, { noCollapse: true });
+    var top = FeedUI.popularTypes(base, 12);
+    if (st.tp && !top.some(function (x) { return x.key === st.tp; })) { var tt = FeedUI.TYPES.filter(function (x) { return x[0] === st.tp; })[0]; if (tt) top.unshift({ key: tt[0], label: tt[1], n: 0 }); }
+    if (!top.length) return '';
+    return '<div class="chips chips--types" role="group" aria-label="' + esc(S.x2.popular) + '">' + top.map(function (x) {
+      var on = st.tp === x.key;
+      return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-patch=\'' + esc(JSON.stringify({ tp: on ? '' : x.key })) + '\' aria-pressed="' + on + '">' + esc(x.label) + ' <small>' + x.n + '</small></button>';
+    }).join('') + '</div>';
+  }
+  function savedLabel(p) {
+    var parts = [];
+    if (p.q) parts.push('«' + p.q + '»');
+    if (p.tp) { var t = FeedUI.TYPES.filter(function (x) { return x[0] === p.tp; })[0]; if (t) parts.push(t[1]); }
+    if (p.cat) parts.push(p.cat);
+    if (p.market) parts.push(p.market);
+    if (p.opt) parts.push('опт');
+    if (p.ver) parts.push('проверенные');
+    if (p.min || p.max) parts.push((p.min ? 'от ' + p.min : '') + (p.max ? ' до ' + p.max : '') + ' ₽');
+    return parts.join(' · ') || S.x2.anySearch;
+  }
+  function saveSearchBtn(st) {
+    if (!FeedUI.hasSearch(st)) return '';
+    var ex = FeedUI.findSaved(st);
+    return '<p class="savebar"><button type="button" class="btn btn--sm ' + (ex ? 'btn--ghost on' : 'btn--ghost') + '" data-save-search' + (ex ? ' disabled' : '') + '>' + esc(ex ? S.x2.savedSearch : S.x2.saveSearch) + '</button></p>';
+  }
+  function savedTotal(items) { return FeedUI.savedList().reduce(function (n, x) { return n + FeedUI.newCount(items, x); }, 0); }
+  function updateTabBadge(items) {
+    var tab = $('tab-fav'); if (!tab) return;
+    var n = savedTotal(items || Data.feed || []), b = tab.querySelector('.tab__badge');
+    if (!n) { if (b) b.remove(); return; }
+    if (!b) { b = document.createElement('i'); b.className = 'tab__badge'; tab.appendChild(b); }
+    b.textContent = n > 99 ? '99+' : String(n);
   }
   function periodChips(st) {
     var items = [['24h', S.feed.period24], ['3d', S.feed.period3], ['7d', S.feed.period7], ['all', S.feed.periodAll]];
@@ -373,14 +492,16 @@
     var head = '<div class="feed-head">' +
       '<p class="feed-lead">' + esc(S.feed.lead) + '</p>' +
       (upd ? '<p class="feed-updated" id="feed-updated">' + esc(fmt(S.feed.updated, { 'время': upd })) + '</p>' : '') +
-      periodChips(st) + catChips(st, Data.feedCategories) +
+      periodChips(st) + typeChips(st) +
       '<div class="resbar"><p class="resbar__count" id="count">' + esc(found) + '</p></div></div>';
     var chips = '';
     function chip(label, patch) { return '<button class="chip chip--rm" type="button" data-patch=\'' + esc(JSON.stringify(patch)) + '\'>' + esc(label) + ' <span aria-hidden="true">×</span></button>'; }
     if (st.cat) chips += chip(st.cat, { cat: '' });
     if (st.min || st.max) chips += chip((st.min ? S.filters.priceFrom + ' ' + st.min : '') + (st.max ? ' ' + S.filters.priceTo + ' ' + st.max : '') + ' ₽', { min: '', max: '' });
     if (st.opt) chips += chip(S.feed.optOnly, { opt: '' });
+    if (st.ver) chips += chip(S.x2.trustedOnly, { ver: '' });
     if (chips) head += '<div class="chips chips--wrap activebar">' + chips + '</div>';
+    head += saveSearchBtn(st);
     if (!list.length) {
       var msg = st.q ? fmt(S.feed.emptyQuery, { 'запрос': st.q }) : S.feed.empty;
       app.innerHTML = head + '<div class="empty"><h2>' + esc(msg) + '</h2><button class="btn btn--primary" type="button" data-reset>' + esc(S.empty.reset) + '</button></div>';
@@ -389,13 +510,28 @@
     app.innerHTML = head + '<div id="list" class="feed"></div>';
     lazyStart($('list'), withDaySections(list), feedOrSection, CFG.PAGE_FEED || 16, restore && restore.n);
   }
+  function savedSection() {
+    var sv = FeedUI.savedList(), items = Data.feed || [];
+    var h = '<section class="dsec saved-sec" id="saved"><h2 class="section-title">' + esc(S.x2.saved) + '</h2>';
+    if (!sv.length) return h + '<p class="note">' + esc(S.x2.savedEmpty) + '</p></section>';
+    h += '<ul class="saved">' + sv.map(function (x) {
+      var n = FeedUI.newCount(items, x);
+      return '<li class="saved__row"><div class="saved__main"><b>' + esc(x.label) + '</b><span class="saved__new' + (n ? ' on' : '') + '">' + esc(n ? fmt(S.x2.savedNew, { N: n }) : S.x2.savedNone) + '</span></div>' +
+        '<div class="saved__act"><button type="button" class="btn btn--sm btn--primary" data-saved-open="' + esc(x.id) + '">' + esc(S.x2.savedOpen) + '</button>' +
+        '<button type="button" class="btn btn--sm btn--ghost" data-saved-del="' + esc(x.id) + '" aria-label="' + esc(S.x2.savedDel) + '">✕</button></div></li>';
+    }).join('') + '</ul>';
+    var can = 'Notification' in window, on = can && FeedUI.notifyOn() && Notification.permission === 'granted';
+    h += '<p><button type="button" class="btn btn--sm btn--ghost' + (on ? ' on' : '') + '" data-notify>' + esc(on ? S.x2.notifyOn : S.x2.notifyOff) + '</button></p>' +
+      '<p class="note">' + esc(can ? S.x2.notifyLimits : S.x2.notifyNA) + '</p></section>';
+    return h;
+  }
   function renderFav() {
     var app = $('app');
     var posts = FeedUI.favPosts().map(function (id) {
       return (Data.feed || []).find(function (x) { return x.id === id; });
     }).filter(Boolean);
     var sups = FeedUI.favSups().map(function (id) { return Data.supMap[id]; }).filter(Boolean);
-    var h = '<div class="page-head"><h1>' + esc(S.fav.title) + '</h1></div>';
+    var h = '<div class="page-head"><h1>' + esc(S.fav.title) + '</h1></div>' + savedSection();
     if (!posts.length && !sups.length) {
       app.innerHTML = h + '<div class="empty"><h2>' + esc(S.fav.empty) + '</h2></div>'; lazyStop(); return;
     }
@@ -439,7 +575,8 @@
         kindOptions().map(function (x) {
           var on = (st.kind || '') === x[0];
           return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-kind="' + esc(x[0]) + '" aria-pressed="' + on + '">' + esc(x[1]) + '</button>';
-        }).join('') + '</div>' +
+        }).join('') +
+        '<button type="button" class="chip' + (st.ver ? ' on' : '') + '" data-patch=\'' + esc(JSON.stringify({ ver: st.ver ? '' : '1' })) + '\' aria-pressed="' + !!st.ver + '" id="chip-ver">✓ ' + esc(S.x2.trustedOnly) + '</button></div>' +
       (chips ? '<div class="chips chips--wrap activebar">' + chips + '</div>' : '');
     var guidesHtml = guidesTeaser();
     if (!list.length) { app.innerHTML = head + guidesHtml + '<div class="empty"><h2>' + esc(S.empty.suppliersEmpty) + '</h2><button class="btn btn--primary" type="button" data-reset>' + esc(S.empty.reset) + '</button></div>'; lazyStop(); return; }
@@ -456,10 +593,11 @@
     var src = s.source ? linkify(s.source) : '';
     var cats = s._cats.length ? '<div class="chips chips--wrap">' + s._cats.map(function (c) { return '<span class="chip chip--sm">' + esc(c) + '</span>'; }).join('') + '</div>' : '';
     var aka = (s.names && s.names.length > 1) ? '<p class="scard__aka">' + esc(fmt(S.supplier.alsoNamed, { 'имена': s.names.slice(1).join(', ') })) + '</p>' : '';
-    var chAll = channelButtons(s, 'btn btn--primary');
+    var wr = s.contact ? FeedUI.writeHref({ contact: s.contact }, s) : null;
+    var chAll = (wr ? '<a class="btn btn--primary" href="' + esc(wr.href) + '" target="_blank" rel="noopener noreferrer" data-direct="1">' + esc(fmt(S.x2.writeTo, { 'кому': wr.label })) + '</a>' : '') + channelButtons(s, wr ? 'btn btn--ghost' : 'btn btn--primary');
     var merged = s.merged ? '<span class="tag tag--merged">' + esc(fmt(S.supplier.mergedHint, { N: s.memberCount || s.names.length })) + '</span>' : '';
     app.innerHTML = '<section class="shead"><h1>' + esc(s.name) + '</h1>' + aka +
-      '<div class="tags">' + kindBadge(s) + verifiedBadge(s.verified) + demoBadge(s.demo) + placeBadges(s) + merged + '</div>' +
+      '<div class="tags">' + kindBadge(s) + verifiedBadge(FeedUI.isTrusted(s)) + demoBadge(s.demo) + placeBadges(s) + merged + '</div>' +
       '<div class="meta meta--loc">' + marketBadge(s.markets) + '<span>' + esc(s.pavilion || S.card.noPavilion) + '</span></div>' +
       (chAll ? '<div class="shead__actions shead__chans">' + chAll + '</div>' : '') +
       '<dl class="kvs">' + row(S.supplier.categories, cats) + row(S.supplier.channels, s.channels && s.channels.length > 1 ? channelButtons(s, 'chip') : '') +
@@ -574,7 +712,9 @@
     else if (st.route === 'data') renderData();
     else if (st.route === 'fav') renderFav();
     else if (st.route === 'route') renderRoute();
+    else if (st.route === 'item') renderItem(st);
     else renderNotFound();
+    updateTabBadge();
     var ms = Math.round(performance.now() - t0);
     if (st.route === 'home') { perf.searches.push({ q: st.q, ms: ms, queryMs: view && view.ms, results: view && view.nOffers }); if (perf.searches.length > 50) perf.searches.shift(); }
     perf.lastRenderMs = ms;
@@ -599,6 +739,7 @@
         var on = (st.kind || '') === x[0];
         return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-kind="' + esc(x[0]) + '" aria-pressed="' + on + '">' + esc(x[1]) + '</button>';
       }).join('') + '</div></div>';
+    h += '<label class="check"><input id="sh-ver" type="checkbox"' + (st.ver ? ' checked' : '') + '><span>' + esc(S.x2.trustedOnly) + '</span></label>';
     if (st.route === 'home') {
       h += '<div class="field"><span>' + esc(S.filters.price) + '</span><div class="range2"><input id="sh-min" type="number" inputmode="numeric" min="0" placeholder="' + esc(S.filters.priceFrom) + '" value="' + esc(st.min) + '" aria-label="' + esc(S.filters.priceFrom) + '"><b>—</b><input id="sh-max" type="number" inputmode="numeric" min="0" placeholder="' + esc(S.filters.priceTo) + '" value="' + esc(st.max) + '" aria-label="' + esc(S.filters.priceTo) + '"></div></div>';
       h += '<label class="check"><input id="sh-opt" type="checkbox"' + (st.opt ? ' checked' : '') + '><span>' + esc(S.feed.optOnly) + '</span></label>';
@@ -624,8 +765,8 @@
   function openSheet() { lastFocus = document.activeElement; $('sheet-title').textContent = S.filters.title; $('sheet-close').textContent = S.filters.close; $('sheet-reset').textContent = S.filters.reset; fillSheet(); $('sheet').hidden = false; $('sheet-backdrop').hidden = false; document.body.classList.add('noscroll'); $('sheet-close').focus(); }
   function closeSheet() { $('sheet').hidden = true; $('sheet-backdrop').hidden = true; document.body.classList.remove('noscroll'); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
   function resetFilters() {
-    if (state.route === 'suppliers') setState({ q: '', market: '', cat: '', kind: '' }, true);
-    else setState({ q: '', market: '', cat: '', min: '', max: '', sup: '', group: '', alive: '', sort: '', kind: '', period: '24h', opt: '' }, true);
+    if (state.route === 'suppliers') setState({ q: '', market: '', cat: '', kind: '', ver: '' }, true);
+    else setState({ q: '', market: '', cat: '', min: '', max: '', sup: '', group: '', alive: '', sort: '', kind: '', period: '24h', opt: '', tp: '', ver: '' }, true);
     window.scrollTo(0, 0);
   }
 
@@ -659,15 +800,40 @@
       b = e.target.closest('[data-fav-sup]');
       if (b) { var on2 = FeedUI.toggleSup(b.getAttribute('data-fav-sup')); b.classList.toggle('on', on2); toast(on2 ? S.feed.favAdd : S.feed.favOff); return; }
       b = e.target.closest('[data-write]');
-      if (b) {
+      if (b) {   // ссылка открывает Telegram сама; заодно кладём в буфер текст опт-запроса
         var item = (Data.feed || []).find(function (x) { return x.id === b.getAttribute('data-write'); });
-        if (item) {
-          var text = FeedUI.writeText(item, S);
-          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { toast(S.fav.writeCopied); }, function () { toast(text); });
-          else toast(text);
-        }
+        if (item && navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(FeedUI.writeText(item, S)).then(function () { toast(S.x2.writeCopied); }, function () {});
         return;
       }
+      b = e.target.closest('[data-markup]');
+      if (b) {
+        var row = b.parentNode; Array.prototype.forEach.call(row.children, function (x) { x.classList.toggle('on', x === b); });
+        $('markup-out').innerHTML = markupHtml(+b.getAttribute('data-price'), +b.getAttribute('data-markup'));
+        return;
+      }
+      b = e.target.closest('[data-share]');
+      if (b) {
+        var si = (Data.feed || []).find(function (x) { return x.id === b.getAttribute('data-share'); });
+        var su = location.origin + location.pathname + '#/item/' + encodeURIComponent(b.getAttribute('data-share'));
+        if (navigator.share) navigator.share({ title: si ? FeedUI.displayTitle(si) : S.siteName, url: su }).catch(function () {});
+        else if (navigator.clipboard) navigator.clipboard.writeText(su).then(function () { toast(S.x2.shareCopied); });
+        return;
+      }
+      if (e.target.closest('[data-save-search]')) {
+        var sx = FeedUI.saveSearch(state, savedLabel(FeedUI.searchParams(state)), Data.feed || []);
+        if (sx) { toast(S.x2.savedSearch); onRoute(true); }
+        return;
+      }
+      b = e.target.closest('[data-saved-open]');
+      if (b) {
+        var sid = b.getAttribute('data-saved-open'), x = FeedUI.savedList().filter(function (y) { return y.id === sid; })[0];
+        if (x) { FeedUI.markSeen(sid, Data.feed || []); location.hash = buildHash(Object.assign({ route: 'home', period: '7d' }, x.p)); }
+        return;
+      }
+      b = e.target.closest('[data-saved-del]');
+      if (b) { FeedUI.removeSaved(b.getAttribute('data-saved-del')); onRoute(true); return; }
+      if (e.target.closest('[data-notify]')) { toggleNotify(); return; }
+      if (e.target.closest('[data-reload]')) { location.reload(); return; }
       if (e.target.closest('[data-share-route]')) {
         var url = location.origin + location.pathname + '#/route';
         if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { toast(S.fav.copied); });
@@ -681,6 +847,7 @@
       if (id === 'sh-cat') setState({ cat: e.target.value }, true);
       else if (id === 'sh-alive') setState({ alive: e.target.checked ? '1' : '' }, true);
       else if (id === 'sh-opt') setState({ opt: e.target.checked ? '1' : '' }, true);
+      else if (id === 'sh-ver') setState({ ver: e.target.checked ? '1' : '' }, true);
       else if (id === 'sh-sort') setState({ sort: e.target.value }, true);
       else if (id === 'sh-sup') {
         var v = e.target.value.trim().toLowerCase(), best = null;
@@ -710,6 +877,45 @@
       (info.fallback ? ' · ' + esc(S.errors.dataFallback) : '') + '</p>';
   }
 
+  /* ---------- уведомления по сохранённым поискам (без сервера: только пока сайт открыт) ---------- */
+  function toggleNotify() {
+    if (!('Notification' in window)) { toast(S.x2.notifyNA); return; }
+    if (FeedUI.notifyOn() && Notification.permission === 'granted') { FeedUI.setNotify(false); onRoute(true); return; }
+    Promise.resolve(Notification.requestPermission()).then(function (p) {
+      if (p === 'granted') { FeedUI.setNotify(true); checkNotify(Data.feed || []); }
+      else toast(S.x2.notifyDenied);
+      onRoute(true);
+    });
+  }
+  function showNote(title, body, tag) {
+    var opts = { body: body, tag: tag, icon: 'assets/icons/icon-192.png', data: { url: location.origin + location.pathname + '#/fav' } };
+    if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) {
+      return navigator.serviceWorker.getRegistration().then(function (reg) { if (reg && reg.showNotification) return reg.showNotification(title, opts); return new Notification(title, opts); }).catch(function () {});
+    }
+    try { new Notification(title, opts); } catch (e) {}
+  }
+  function checkNotify(items) {
+    if (!('Notification' in window) || Notification.permission !== 'granted' || !FeedUI.notifyOn()) return;
+    FeedUI.savedList().forEach(function (x) {
+      var n = FeedUI.newCount(items, x);
+      if (n > 0 && n > (x.notified || 0)) { showNote(S.x2.notifyTitle, fmt(S.x2.notifyBody, { 'поиск': x.label, N: n }), x.id); FeedUI.setNotified(x.id, n); }
+    });
+  }
+  var lastPoll = 0;
+  function pollFeed() {
+    if (document.visibilityState === 'hidden' || Date.now() - lastPoll < 9 * 60000) return;
+    lastPoll = Date.now();
+    fetch(CFG.FEED_URL + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (f) {
+      if (!f || !f.items || f.updated_at === Data.feedUpdatedAt) return;
+      f.items.forEach(function (it) { it.supplier = Data.supMap[it.supplierId] || null; });
+      checkNotify(f.items); updateTabBadge(f.items);
+      if (!$('fresh-banner')) {
+        var b = document.createElement('button'); b.type = 'button'; b.id = 'fresh-banner'; b.className = 'fresh-banner'; b.setAttribute('data-reload', '1'); b.textContent = S.x2.freshBanner;
+        document.body.appendChild(b);
+      }
+    }).catch(function () {});
+  }
+
   /* ---------- запуск ---------- */
   var bound = false;
   function boot() {
@@ -722,6 +928,8 @@
       perf.fuseSource = src; Data.buildIndex();
       if (Data.hasDemo) { $('demo-banner').textContent = S.data.demoBanner; $('demo-banner').hidden = false; }
       footer(); onRoute(false);
+      lastPoll = Date.now(); checkNotify(Data.feed || []);
+      setInterval(pollFeed, 60000); document.addEventListener('visibilitychange', pollFeed);
     }).catch(function (e) {
       console.error(e);
       renderError(navigator.onLine === false ? S.errors.offline : S.errors.server);
