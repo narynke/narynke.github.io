@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T01:41:15.189Z",
+  "updated_at": "2026-12-05T03:16:58.230Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 1630,
-    "added": 4,
-    "skippedContra": 30,
-    "skippedNoPhoto": 141,
+    "items": 1636,
+    "added": 6,
+    "skippedContra": 31,
+    "skippedNoPhoto": 139,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 4,
+    "photosOk": 6,
     "photosFail": 0,
     "pruned": 0,
     "groups": 45,
@@ -20,6 +20,152 @@
     "priceChanges": 0
   },
   "items": [
+    {
+      "id": "safar_shop/157276",
+      "channel": "safar_shop",
+      "postId": "157276",
+      "post": "https://t.me/safar_shop/157276",
+      "date": "2026-12-05T03:10:01+00:00",
+      "title": "Удобные, яркие курточки согреют в зимние холода!",
+      "text": "Удобные, яркие курточки согреют в зимние холода!\n\nРазмерный ряд: 42 44 46 48\nСезон: Зима\nНаполнитель: холлофайбер\nПроизводство: фабричный Китай\nГарантия качества!\n\nЦена 1700₽\nНаш место корпус Б 2Б -42\n💬 Заказ:\n💬Telegram | 💬 WA | 💬MAX",
+      "priceMin": 1700,
+      "priceMax": 1700,
+      "category": "Аксессуары",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "размерный ряд"
+      ],
+      "photo": "assets/feed/safar_shop_157276.webp",
+      "supplierId": "stall-sadovod-k-b-p-2b-42",
+      "supplierName": "Рынок Садовод Safar shop корпус Б 2Б-42",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б · пав. 2Б-42",
+      "placeUnclear": false,
+      "dhash": "a72773696d4ccc9c"
+    },
+    {
+      "id": "IslamTohirov/30051",
+      "channel": "IslamTohirov",
+      "postId": "30051",
+      "post": "https://t.me/IslamTohirov/30051",
+      "date": "2026-12-05T03:04:25+00:00",
+      "title": "Мужские носки",
+      "text": "Мужские носки\nЧисто Хлопок\nКачество очень хорошие\nРазмер 41-47\nУпаковка 10пар 750р\nОт. 5пачка по 700р\nЦвета как на фото\nМожно бронировать заранее",
+      "priceMin": 700,
+      "priceMax": 750,
+      "category": "Носки, колготки, бельё, майки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/IslamTohirov_30051.webp",
+      "supplierId": "islamtohirov",
+      "supplierName": "Ислам Тохиров | носки А 2В-20",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 2В-20",
+      "placeUnclear": false,
+      "dhash": "4ce6e1f4f4c4f249"
+    },
+    {
+      "id": "IslamTohirov/30047",
+      "channel": "IslamTohirov",
+      "postId": "30047",
+      "post": "https://t.me/IslamTohirov/30047",
+      "date": "2026-12-05T03:03:44+00:00",
+      "title": "Мужские носки",
+      "text": "Мужские носки\nЧисто Хлопок\nКачество очень хорошие\nРазмер 41-47\nУпаковка 10пар 750р\nОт. 5пачка по 700р\nЦвета как на фото\nМожно бронировать заранее",
+      "priceMin": 700,
+      "priceMax": 750,
+      "category": "Носки, колготки, бельё, майки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/IslamTohirov_30047.webp",
+      "supplierId": "islamtohirov",
+      "supplierName": "Ислам Тохиров | носки А 2В-20",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 2В-20",
+      "placeUnclear": false,
+      "dhash": "44f2f4d6e4f4f269"
+    },
+    {
+      "id": "mejidov1979/151135",
+      "channel": "mejidov1979",
+      "postId": "151135",
+      "post": "https://t.me/mejidov1979/151135",
+      "date": "2026-12-05T02:54:30+00:00",
+      "title": "Обувь · Поставщик женской обуви 27-77",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/mejidov1979_151135.webp",
+      "supplierId": "mejidov1979",
+      "supplierName": "Поставщик женской обуви 27-77",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "27-77",
+      "placeUnclear": false,
+      "dhash": "f249c8e4c0608bc7"
+    },
+    {
+      "id": "mejidov1979/151125",
+      "channel": "mejidov1979",
+      "postId": "151125",
+      "post": "https://t.me/mejidov1979/151125",
+      "date": "2026-12-05T02:54:26+00:00",
+      "title": "Обувь · Поставщик женской обуви 27-77",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/mejidov1979_151125.webp",
+      "supplierId": "mejidov1979",
+      "supplierName": "Поставщик женской обуви 27-77",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "27-77",
+      "placeUnclear": false,
+      "dhash": "5966f6e4ccd0118f"
+    },
+    {
+      "id": "odezhda_opt_kanal/23742",
+      "channel": "odezhda_opt_kanal",
+      "postId": "23742",
+      "post": "https://t.me/odezhda_opt_kanal/23742",
+      "date": "2026-12-05T02:02:32+00:00",
+      "title": "пришли тёплый Свитер",
+      "text": "💥пришли тёплый Свитер\n✅Размер :48-50-52-54-56\n\n✅Цена: 750 р\nЦена оптом: 650 р\nВторая страница :\nvk.com/id648461666\n\nзаказа на whatsapp:89035200999\n\n🤝Подпишитесь на наша группа—->. vk.com/club177303696\n\nМы находятся на Тц Садовод, Корпус А, этаж 1, линий А, место 1А-05",
+      "priceMin": 650,
+      "priceMax": 750,
+      "category": "Мужская одежда: костюмы, куртки, футболки, худи, жилетки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/odezhda_opt_kanal_23742.webp",
+      "supplierId": "odezhda_opt_kanal",
+      "supplierName": "Поставщик мужской одежды Корпус А, 1А-05",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 1А-05",
+      "placeUnclear": false,
+      "dhash": "f8cca6bc7d9dadf9"
+    },
     {
       "id": "optomobuvrr/160684",
       "channel": "optomobuvrr",
