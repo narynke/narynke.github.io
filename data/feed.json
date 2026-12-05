@@ -1,25 +1,245 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T03:16:58.230Z",
+  "updated_at": "2026-12-05T04:20:49.548Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 1636,
-    "added": 6,
+    "items": 1645,
+    "added": 9,
     "skippedContra": 31,
     "skippedNoPhoto": 139,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 6,
+    "photosOk": 9,
     "photosFail": 0,
     "pruned": 0,
     "groups": 45,
-    "grouped": 104,
+    "grouped": 105,
     "withContact": 210,
     "priceChanges": 0
   },
   "items": [
+    {
+      "id": "safar_shop/157282",
+      "channel": "safar_shop",
+      "postId": "157282",
+      "post": "https://t.me/safar_shop/157282",
+      "date": "2026-12-05T04:16:49+00:00",
+      "title": "Брюки Croco Клёш",
+      "text": "Брюки Croco Клёш 🐊\n\nТрендовые кожаные брюки с фактурой под крокодила! Эффектный клёш, стильная посадка и выразительный глянцевый блеск.\n\n▸ Стоимость штучно: 1500₽\n\nРазмеры: S, M\n\nПо всем вопросам и заказам 👇\n💬 Заказ:\n💬Telegram | 💬 WA | 💬MAX",
+      "priceMin": 1500,
+      "priceMax": 1500,
+      "category": "Штаны и джоггеры",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/safar_shop_157282.webp",
+      "supplierId": "stall-sadovod-k-b-p-2b-42",
+      "supplierName": "Рынок Садовод Safar shop корпус Б 2Б-42",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б · пав. 2Б-42",
+      "placeUnclear": false,
+      "dhash": "bcb9b1f272d2e962",
+      "grp": "KamolStore/7635"
+    },
+    {
+      "id": "Fanscaps/3577",
+      "channel": "Fanscaps",
+      "postId": "3577",
+      "post": "https://t.me/Fanscaps/3577",
+      "date": "2026-12-05T04:13:56+00:00",
+      "title": "Головные уборы · Прямой поставщик головных уборов из ангоры Корпус А, 1В-12",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Головные уборы",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/Fanscaps_3577.webp",
+      "supplierId": "fanscaps",
+      "supplierName": "Прямой поставщик головных уборов из ангоры Корпус А, 1В-12",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 1В-12",
+      "placeUnclear": false,
+      "dhash": "9a939393d3e3c3c6"
+    },
+    {
+      "id": "IslamTohirov/30087",
+      "channel": "IslamTohirov",
+      "postId": "30087",
+      "post": "https://t.me/IslamTohirov/30087",
+      "date": "2026-12-05T04:07:35+00:00",
+      "title": "Следки Султан— пушистая фактура и красивые оттенки для уютных повседневных образов!",
+      "text": "🤍 Следки Султан— пушистая фактура и красивые оттенки для уютных повседневных образов!\nСердечки травка\nВ наборе: разный й 5 цвета.\n\n📦 Упаковка — 10 штук\n💰 Цена за всю упаковку — 500 ₽",
+      "priceMin": 500,
+      "priceMax": 500,
+      "category": "Носки, колготки, бельё, майки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/IslamTohirov_30087.webp",
+      "supplierId": "islamtohirov",
+      "supplierName": "Ислам Тохиров | носки А 2В-20",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 2В-20",
+      "placeUnclear": false,
+      "dhash": "49499b37678f1c53"
+    },
+    {
+      "id": "odezhda_opt_kanal/23750",
+      "channel": "odezhda_opt_kanal",
+      "postId": "23750",
+      "post": "https://t.me/odezhda_opt_kanal/23750",
+      "date": "2026-12-05T04:02:07+00:00",
+      "title": "пришли тёплый Свитер",
+      "text": "💥пришли тёплый Свитер\n✅Размер :48-50-52-54-56\n\n✅Цена: 750 р\nЦена оптом: 650 р\nВторая страница :\nvk.com/id648461666\n\nзаказа на whatsapp:89035200999\n\n🤝Подпишитесь на наша группа—->. vk.com/club177303696\n\nМы находятся на Тц Садовод, Корпус А, этаж 1, линий А, место 1А-05",
+      "priceMin": 650,
+      "priceMax": 750,
+      "category": "Мужская одежда: костюмы, куртки, футболки, худи, жилетки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/odezhda_opt_kanal_23750.webp",
+      "supplierId": "odezhda_opt_kanal",
+      "supplierName": "Поставщик мужской одежды Корпус А, 1А-05",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 1А-05",
+      "placeUnclear": false,
+      "dhash": "73f9dcd8e860f3eb"
+    },
+    {
+      "id": "amarmirzoev/10281",
+      "channel": "amarmirzoev",
+      "postId": "10281",
+      "post": "https://t.me/amarmirzoev/10281",
+      "date": "2026-12-05T04:01:06+00:00",
+      "title": "Кроссовки женские · Обувь люкс Шутучна линия 27…павильон 38",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Кроссовки женские",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/amarmirzoev_10281.webp",
+      "supplierId": "amarmirzoev",
+      "supplierName": "Обувь люкс Шутучна линия 27…павильон 38",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 27 · пав. 38",
+      "placeUnclear": false,
+      "dhash": "6cec5e921310d0ec"
+    },
+    {
+      "id": "IslamTohirov/30083",
+      "channel": "IslamTohirov",
+      "postId": "30083",
+      "post": "https://t.me/IslamTohirov/30083",
+      "date": "2026-12-05T03:30:39+00:00",
+      "title": "Подростковый носки мохровые",
+      "text": "Подростковый носки мохровые\nХлопок\nКачества очень хорошие\nРазмер 9-12 12-15 лет\nУпаковка 10пар 500р\nОт 5пачка по 450р\nУ нас можно бронировать заранее",
+      "priceMin": 450,
+      "priceMax": 500,
+      "category": "Носки, колготки, бельё, майки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/IslamTohirov_30083.webp",
+      "supplierId": "islamtohirov",
+      "supplierName": "Ислам Тохиров | носки А 2В-20",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 2В-20",
+      "placeUnclear": false,
+      "dhash": "d9b4b4f4d6d4d026"
+    },
+    {
+      "id": "IslamTohirov/30079",
+      "channel": "IslamTohirov",
+      "postId": "30079",
+      "post": "https://t.me/IslamTohirov/30079",
+      "date": "2026-12-05T03:30:22+00:00",
+      "title": "Подростковый носки мохровые",
+      "text": "Подростковый носки мохровые\nХлопок\nКачества очень хорошие\nРазмер 9-12 12-15 лет\nУпаковка 10пар 500р\nОт 5пачка по 450р\nУ нас можно бронировать заранее",
+      "priceMin": 450,
+      "priceMax": 500,
+      "category": "Носки, колготки, бельё, майки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/IslamTohirov_30079.webp",
+      "supplierId": "islamtohirov",
+      "supplierName": "Ислам Тохиров | носки А 2В-20",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 2В-20",
+      "placeUnclear": false,
+      "dhash": "4ed6d414565452c3"
+    },
+    {
+      "id": "IslamTohirov/30075",
+      "channel": "IslamTohirov",
+      "postId": "30075",
+      "post": "https://t.me/IslamTohirov/30075",
+      "date": "2026-12-05T03:30:03+00:00",
+      "title": "Женские Следкие",
+      "text": "Женские   Следкие\nМохровые\nКачество супер\nРазмер: 36-41\nВ упаковке 10 пар.\nЦена за уп 650р\nУ нас можно бронировать заранее",
+      "priceMin": 650,
+      "priceMax": 650,
+      "category": "Носки, колготки, бельё, майки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/IslamTohirov_30075.webp",
+      "supplierId": "islamtohirov",
+      "supplierName": "Ислам Тохиров | носки А 2В-20",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 2В-20",
+      "placeUnclear": false,
+      "dhash": "27373165303125e0"
+    },
+    {
+      "id": "IslamTohirov/30071",
+      "channel": "IslamTohirov",
+      "postId": "30071",
+      "post": "https://t.me/IslamTohirov/30071",
+      "date": "2026-12-05T03:29:49+00:00",
+      "title": "Мужские носки",
+      "text": "Мужские носки\nнорка шерсть\nКачество очень хорошие\nРазмер 41-47\nУпаковка 10пар 700р\nЦвета как на фото\nМожно бронировать заранее",
+      "priceMin": 700,
+      "priceMax": 700,
+      "category": "Носки, колготки, бельё, майки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/IslamTohirov_30071.webp",
+      "supplierId": "islamtohirov",
+      "supplierName": "Ислам Тохиров | носки А 2В-20",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 2В-20",
+      "placeUnclear": false,
+      "dhash": "d6969c94969c9892"
+    },
     {
       "id": "safar_shop/157276",
       "channel": "safar_shop",
