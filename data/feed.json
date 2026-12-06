@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T22:07:38.215Z",
+  "updated_at": "2026-12-06T23:05:36.105Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 3152,
-    "added": 9,
+    "items": 3155,
+    "added": 3,
     "skippedContra": 32,
     "skippedNoPhoto": 144,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 9,
+    "photosOk": 3,
     "photosFail": 0,
     "pruned": 0,
     "groups": 117,
@@ -20,6 +20,75 @@
     "priceChanges": 1
   },
   "items": [
+    {
+      "id": "parfum_optom_sodovod/56666",
+      "channel": "parfum_optom_sodovod",
+      "postId": "56666",
+      "post": "https://t.me/parfum_optom_sodovod/56666",
+      "date": "2026-12-06T22:30:48+00:00",
+      "title": "Парфюмерные тестеры в наличии! 40 мл — 450 ₽ за флакон",
+      "text": "✨ Парфюмерные тестеры в наличии! 40 мл — 450 ₽ за флакон\nБольшой выбор ароматов — от лёгких и свежих до сладких и пряных. Каждый тестер в коробочке, флакон с распылителем.\n💌 За ассортиментом и для заказа пишите в личку.",
+      "priceMin": 450,
+      "priceMax": 450,
+      "category": "Косметика и парфюмерия",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/parfum_optom_sodovod_56666.webp",
+      "supplierId": "parfum_optom_sodovod",
+      "supplierName": "Парфюм Оптом (Джасур)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Г-10 (по посту официального @sadovodtk)",
+      "placeUnclear": false,
+      "dhash": "cf173b9a9e18e0c8"
+    },
+    {
+      "id": "parfum_optom_sodovod/56656",
+      "channel": "parfum_optom_sodovod",
+      "postId": "56656",
+      "post": "https://t.me/parfum_optom_sodovod/56656",
+      "date": "2026-12-06T22:30:47+00:00",
+      "title": "Парфюмерия, опт · Парфюм Оптом (Джасур)",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Парфюмерия, опт",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/parfum_optom_sodovod_56656.webp",
+      "supplierId": "parfum_optom_sodovod",
+      "supplierName": "Парфюм Оптом (Джасур)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Г-10 (по посту официального @sadovodtk)",
+      "placeUnclear": false,
+      "dhash": "061f199e9e9c9cec"
+    },
+    {
+      "id": "parfum_optom_sodovod/56646",
+      "channel": "parfum_optom_sodovod",
+      "postId": "56646",
+      "post": "https://t.me/parfum_optom_sodovod/56646",
+      "date": "2026-12-06T22:30:44+00:00",
+      "title": "Парфюмерия, опт · Парфюм Оптом (Джасур)",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Парфюмерия, опт",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/parfum_optom_sodovod_56646.webp",
+      "supplierId": "parfum_optom_sodovod",
+      "supplierName": "Парфюм Оптом (Джасур)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Г-10 (по посту официального @sadovodtk)",
+      "placeUnclear": false,
+      "dhash": "8934369e1e9ed8ea"
+    },
     {
       "id": "Murad7141/71922",
       "channel": "Murad7141",
