@@ -1,25 +1,292 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T01:27:23.004Z",
+  "updated_at": "2026-12-06T03:09:30.716Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 2411,
-    "added": 4,
+    "items": 2422,
+    "added": 11,
     "skippedContra": 20,
-    "skippedNoPhoto": 127,
+    "skippedNoPhoto": 125,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 4,
+    "photosOk": 11,
     "photosFail": 0,
     "pruned": 0,
-    "groups": 78,
-    "grouped": 186,
+    "groups": 79,
+    "grouped": 188,
     "withContact": 306,
-    "priceChanges": 0
+    "priceChanges": 1
   },
   "items": [
+    {
+      "id": "babata00/43189",
+      "channel": "babata00",
+      "postId": "43189",
+      "post": "https://t.me/babata00/43189",
+      "date": "2026-12-06T03:02:36+00:00",
+      "title": "Самые нашумевшие джинсы в мире 🔥*",
+      "text": "Самые нашумевшие джинсы в мире 🔥*\n\nИх носят все, их ищут все, их разбирают первыми!\nСтильные, дерзкие, с идеальной посадкой.\n\nТёплые, байка ❄️\nСмотрятся дорого и очень эффектно.\n\nРазмеры: 40, 42, 44, 46, 48, 50\nЦена: 2200 руб.\n\nКоличество ограничено - успей забрать свои 💌",
+      "priceMin": 2200,
+      "priceMax": 2200,
+      "category": "Джинсы",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/babata00_43189.webp",
+      "supplierId": "babata00",
+      "supplierName": "BABATA | женская и мужская одежда",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Д-68",
+      "placeUnclear": false,
+      "dhash": "7a61f4b2baecc4da"
+    },
+    {
+      "id": "odezhda_opt_kanal/23827",
+      "channel": "odezhda_opt_kanal",
+      "postId": "23827",
+      "post": "https://t.me/odezhda_opt_kanal/23827",
+      "date": "2026-12-06T03:01:55+00:00",
+      "title": "НОВЫЙ ТОЛСТОВКИ МУЖСКОЙ ( тёплый флис )",
+      "text": "‼️‼️НОВЫЙ ТОЛСТОВКИ МУЖСКОЙ ( тёплый флис )\n- Фабричный Китай хорошее качество\n- размер: 54-56-58-60-62\n- цена штука : 950 руб\n- цена упаковка : 850 руб\n📣Вторая страница vk.com/id502722296\n🤝Подпишитесь на наша группа—->. vk.com/club177303696\nВатсап +79035200999\nМы находятся на Тц Садовод, Корпус А, этаж 1, линий А, место 1А-05",
+      "priceMin": 850,
+      "priceMax": 950,
+      "category": "Худи и свитшоты",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/odezhda_opt_kanal_23827.webp",
+      "supplierId": "odezhda_opt_kanal",
+      "supplierName": "Поставщик мужской одежды Корпус А, 1А-05",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 1А-05",
+      "placeUnclear": false,
+      "dhash": "7261ecccd4f17161",
+      "prevPrice": 750,
+      "priceHist": [
+        [
+          "2026-12-05T10:02",
+          750
+        ],
+        [
+          "2026-12-06T03:01",
+          850
+        ]
+      ]
+    },
+    {
+      "id": "drz44/70618",
+      "channel": "drz44",
+      "postId": "70618",
+      "post": "https://t.me/drz44/70618",
+      "date": "2026-12-06T02:59:02+00:00",
+      "title": "Получили новинки",
+      "text": "♡︎New❁ 𝓬𝓸𝓵𝓵𝓮𝓬𝓽𝓲𝓸𝓷 ♡︎💞\nПолучили новинки\nШикарный комбинезон\nТкань крепун + люрекс\nРазмер 46 48 50 52 54 56\nЦена 900 рублей\nУспейте приобрести",
+      "priceMin": 900,
+      "priceMax": 900,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_70618.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "516cef6962d969e9"
+    },
+    {
+      "id": "drz44/70614",
+      "channel": "drz44",
+      "postId": "70614",
+      "post": "https://t.me/drz44/70614",
+      "date": "2026-12-06T02:58:03+00:00",
+      "title": "Хить продажа 750₽",
+      "text": "Хить продажа 750₽\n✿ Бомбические штаны Мужские\nсоздают интересный стиль\n✿ Смотрятся современно и дорого\nРазмер: 50 52 54 56 58 60\nМатериал : Трикотаж с махровым на\nЦена: 750 (₽)\nФото сделано нами\nДлина 110 см\nУспейте приобрести",
+      "priceMin": 750,
+      "priceMax": 750,
+      "category": "Штаны и джоггеры",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_70614.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "e6c6c497b69696ce"
+    },
+    {
+      "id": "drz44/70609",
+      "channel": "drz44",
+      "postId": "70609",
+      "post": "https://t.me/drz44/70609",
+      "date": "2026-12-06T02:57:03+00:00",
+      "title": "ЖЕНСКИЙ КОСТЮМ ДВОЙКА — УЮТ И СТИЛЬ В ОДНОМ ОБРАЗЕ!",
+      "text": "🤎 ЖЕНСКИЙ КОСТЮМ ДВОЙКА — УЮТ И СТИЛЬ В ОДНОМ ОБРАЗЕ! 🤎\nСтильный и комфортный костюм для повседневной носки!\n✨ Мягкий двухсторонний флис\n✨ Тёплый, приятный к телу материал\n✨ Кофта с капюшоном, молнией и удобным карманом\n✨ Брюки на резинке\n✨ Стильные контрастные лампасы\n✨ Удобная посадка, не сковывает движений\nРазмеры: 44, 46, 48, 50, 52, 54, 56, 58.\n💰 Цена: 1300 руб.\nОтличный вариант для прогулок, отдыха и на каждый день!",
+      "priceMin": 1300,
+      "priceMax": 1300,
+      "category": "Штаны и джоггеры",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_70609.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "fcc8cee4ccd892b1",
+      "grp": "drz44/70609"
+    },
+    {
+      "id": "drz44/70606",
+      "channel": "drz44",
+      "postId": "70606",
+      "post": "https://t.me/drz44/70606",
+      "date": "2026-12-06T02:56:03+00:00",
+      "title": "Тёплая куртка на осень и зиму!",
+      "text": "Тёплая куртка на осень и зиму!\nУдобная модель с капюшоном, отличная посадка на большие размеры.\nРазмеры 58-60-62-64-66-68\n Синтепон + подкладка\n Цена — 1300 рублей",
+      "priceMin": 1300,
+      "priceMax": 1300,
+      "category": "Куртки и пуховики",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_70606.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "a153549a392bc3e7"
+    },
+    {
+      "id": "drz44/70602",
+      "channel": "drz44",
+      "postId": "70602",
+      "post": "https://t.me/drz44/70602",
+      "date": "2026-12-06T02:55:02+00:00",
+      "title": "Мужской костюм",
+      "text": "‼️#Распродажа\nМужской костюм\nКочество хорошее\nЦена в шоке 1000 рублей\nРазмер: (46 48) (50 52) (54 56)\nТкань - лапша\n‼️Без выбора цвета",
+      "priceMin": 1000,
+      "priceMax": 1000,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_70602.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "339d9997d677f01c"
+    },
+    {
+      "id": "drz44/70599",
+      "channel": "drz44",
+      "postId": "70599",
+      "post": "https://t.me/drz44/70599",
+      "date": "2026-12-06T02:37:02+00:00",
+      "title": "Есть ва наличии",
+      "text": "Есть ва наличии\nНовый модель\nДетский свитера\nРазмер 122-128-134-140-146\nЦена 350\nКАЧЕСТВО 👍\nТкань хороший\nСвета без вибр",
+      "priceMin": 350,
+      "priceMax": 350,
+      "category": "Детская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_70599.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "d8b4b4b2b2b0908b"
+    },
+    {
+      "id": "yamindukhi/9853",
+      "channel": "yamindukhi",
+      "postId": "9853",
+      "post": "https://t.me/yamindukhi/9853",
+      "date": "2026-12-06T02:03:14+00:00",
+      "title": "Ganymede Marc-Antoine Barrois — это аромат для мужчин и женщин, он принадлежит к группе…",
+      "text": "Ganymede Marc-Antoine Barrois — это аромат для мужчин и женщин, он принадлежит к группе древесные пряные. Ganymede выпущен в 2019 году. Парфюмер: Quentin Bisch. Верхние ноты: Шафран и Итальянский мандарин; средние ноты: Китайский османтус, Бессмертник и Лист фиалки; базовые ноты: Минеральные ноты, Замша, Akigalawood, Мускус, Кедр и Пачули.\n\nОбъем 30 мл\nКачество пушка 🔥🔥🔥\n\nНаш адрес ТК Садовод корпус А второй этаж ряд Г павильон 54\n\n+79998092797 Ямин 🫶",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Косметика и парфюмерия",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/yamindukhi_9853.webp",
+      "supplierId": "yamindukhi",
+      "supplierName": "Мужской и женский парфюм корпус А, 2Г-54",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "корпус А, 2Г-54",
+      "placeUnclear": false,
+      "dhash": "e0e1e49f1303000b"
+    },
+    {
+      "id": "yamindukhi/9851",
+      "channel": "yamindukhi",
+      "postId": "9851",
+      "post": "https://t.me/yamindukhi/9851",
+      "date": "2026-12-06T02:03:14+00:00",
+      "title": "Bois Impérial Extrait Essential Parfums — это аромат для мужчин и женщин, он принадлежит…",
+      "text": "Bois Impérial Extrait Essential Parfums — это аромат для мужчин и женщин, он принадлежит к группе восточные древесные. Это новое издание: Bois Impérial Extrait выпущен в 2024 году. Парфюмер: Quentin Bisch. Верхние ноты: Розовый перец и Черный перец; средняя нота: Роза; базовые ноты: Пихтовый бальзам, Атласский кедр и Лабданум\n\nОбъем 30 мл\nКачество пушка 🔥🔥🔥\n\nНаш адрес ТК Садовод корпус А второй этаж ряд Г павильон 54\n\n+79998092797 Ямин 🫶",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Косметика и парфюмерия",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/yamindukhi_9851.webp",
+      "supplierId": "yamindukhi",
+      "supplierName": "Мужской и женский парфюм корпус А, 2Г-54",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "корпус А, 2Г-54",
+      "placeUnclear": false,
+      "dhash": "000324e3e4d4e2c0"
+    },
+    {
+      "id": "yamindukhi/9848",
+      "channel": "yamindukhi",
+      "postId": "9848",
+      "post": "https://t.me/yamindukhi/9848",
+      "date": "2026-12-06T02:03:14+00:00",
+      "title": "Tilia Marc-Antoine Barrois — это аромат для мужчин и женщин, он принадлежит к группе…",
+      "text": "Tilia Marc-Antoine Barrois — это аромат для мужчин и женщин, он принадлежит к группе цветочные древесно-мускусные. Tilia выпущен в 2024 году. Парфюмер: Quentin Bisch. Верхние ноты: Липовый цвет, Жасмин Самбак и Дрок; средние ноты: Цветок апельсина, Гелиотроп и Ветивер; базовые ноты: Амброфикс и Джордживуд.\n\nОбъем 30 мл\nКачество пушка 🔥🔥🔥\n\nНаш адрес ТК Садовод корпус А второй этаж ряд Г павильон 54\n\n+79998092797 Ямин 🫶",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Косметика и парфюмерия",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/yamindukhi_9848.webp",
+      "supplierId": "yamindukhi",
+      "supplierName": "Мужской и женский парфюм корпус А, 2Г-54",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "корпус А, 2Г-54",
+      "placeUnclear": false,
+      "dhash": "0fe3c1c4c4c4e43e"
+    },
     {
       "id": "optomobuvrr/160736",
       "channel": "optomobuvrr",
@@ -9273,7 +9540,8 @@
       ],
       "pavilion": "Линия 24 · пав. 66",
       "placeUnclear": false,
-      "dhash": "7cd8cea6ccd890b1"
+      "dhash": "7cd8cea6ccd890b1",
+      "grp": "drz44/70609"
     },
     {
       "id": "posteloptom16/22622",
