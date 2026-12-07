@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T00:03:14.223Z",
+  "updated_at": "2026-12-07T01:30:59.580Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 3155,
-    "added": 0,
+    "items": 3158,
+    "added": 3,
     "skippedContra": 32,
-    "skippedNoPhoto": 144,
+    "skippedNoPhoto": 143,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 0,
+    "photosOk": 3,
     "photosFail": 0,
     "pruned": 0,
     "groups": 117,
@@ -20,6 +20,75 @@
     "priceChanges": 1
   },
   "items": [
+    {
+      "id": "optomobuvrr/160857",
+      "channel": "optomobuvrr",
+      "postId": "160857",
+      "post": "https://t.me/optomobuvrr/160857",
+      "date": "2026-12-07T01:13:15+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_160857.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "3e7fe0b0c86473f8"
+    },
+    {
+      "id": "optomobuvrr/160847",
+      "channel": "optomobuvrr",
+      "postId": "160847",
+      "post": "https://t.me/optomobuvrr/160847",
+      "date": "2026-12-07T01:12:21+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_160847.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "97f2c0d0cce8f0d1"
+    },
+    {
+      "id": "optomobuvrr/160837",
+      "channel": "optomobuvrr",
+      "postId": "160837",
+      "post": "https://t.me/optomobuvrr/160837",
+      "date": "2026-12-07T01:12:20+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_160837.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "35775e5262783061"
+    },
     {
       "id": "parfum_optom_sodovod/56666",
       "channel": "parfum_optom_sodovod",
