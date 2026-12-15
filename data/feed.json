@@ -1,25 +1,266 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T00:29:09.616Z",
+  "updated_at": "2026-12-15T03:03:03.791Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5618,
-    "added": 3,
+    "items": 5623,
+    "added": 10,
     "skippedContra": 35,
-    "skippedNoPhoto": 143,
+    "skippedNoPhoto": 144,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 3,
+    "photosOk": 10,
     "photosFail": 0,
-    "pruned": 3,
-    "groups": 234,
-    "grouped": 696,
+    "pruned": 5,
+    "groups": 235,
+    "grouped": 698,
     "withContact": 620,
     "priceChanges": 12
   },
   "items": [
+    {
+      "id": "safar_shop/157711",
+      "channel": "safar_shop",
+      "postId": "157711",
+      "post": "https://t.me/safar_shop/157711",
+      "date": "2026-12-15T02:40:57+00:00",
+      "title": "TREND DROP | Лосины-бестселлер",
+      "text": "🔥 TREND DROP | Лосины-бестселлер 🖤\n\nУже 10-й повтор поступления! Трендовые лосины с высокой посадкой, утягивающим эффектом и тёплым начёсом. Идеально подчёркивают фигуру!\n\n🧵 Материал:\n\n📏 Размеры: M 42 L 44 XL 46-48\n\n🎨 Цвета: чёрный\n\n💵 Цена: 1300₽\nНаш место корпус Б 2Б-42\n💬 Заказ:\n💬Telegram | 💬 WA | 💬MAX",
+      "priceMin": 1300,
+      "priceMax": 1300,
+      "category": "Женские куртки, Костюмы, Женские кофты, Женские брюки, Спортивные костюмы женские, Женские кардиганы, Дубленки женские",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/safar_shop_157711.webp",
+      "supplierId": "stall-sadovod-k-b-p-2b-42",
+      "supplierName": "Рынок Садовод Safar shop корпус Б 2Б-42",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б · пав. 2Б-42",
+      "placeUnclear": false,
+      "dhash": "2210f368ecd1e345"
+    },
+    {
+      "id": "lunalukssadovod/23872",
+      "channel": "lunalukssadovod",
+      "postId": "23872",
+      "post": "https://t.me/lunalukssadovod/23872",
+      "date": "2026-12-15T02:30:03+00:00",
+      "title": "ТЁПЛЫЕ ШТАНЫ С МЕХОМ",
+      "text": "🔥 ТЁПЛЫЕ ШТАНЫ С МЕХОМ 🔥\n\n❄️ Очень тёплые и уютные!\nМягкий мех внутри, стильный фасон и удобная посадка.\n\n📏 Размеры: 50,52,54,56,58, 60\n💰 Цена: 699 ₽\n\n❤️ Отличный вариант на холодную погоду!\nКоличество ограничено. Успейте заказать!",
+      "priceMin": 699,
+      "priceMax": 699,
+      "category": "Штаны и джоггеры",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/lunalukssadovod_23872.webp",
+      "supplierId": "stall-sadovod-l-24-p-58",
+      "supplierName": "Luna Luks | TK Садовод 24-58",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 24 · пав. 58",
+      "placeUnclear": false,
+      "dhash": "cdd291ec94dcdd24",
+      "grp": "lunalukssadovod/23872"
+    },
+    {
+      "id": "ptg82/146709",
+      "channel": "ptg82",
+      "postId": "146709",
+      "post": "https://t.me/ptg82/146709",
+      "date": "2026-12-15T02:20:36+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1600руб\nЦена оптом: 1500руб (упак. 10шт=15000руб)\nЧасы для мужчин, металл\nДоп. опция водостойкость\nЧасы Skmei\nМужские модные часы. Нержавеющая сталь.\nНе выцветают.\nВодонепроницаемые.\nСветящиеся стрелки.\nШесть стрелок",
+      "priceMin": 1500,
+      "priceMax": 15000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_146709.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "9169c9d4dc4979b1"
+    },
+    {
+      "id": "ptg82/146700",
+      "channel": "ptg82",
+      "postId": "146700",
+      "post": "https://t.me/ptg82/146700",
+      "date": "2026-12-15T02:20:26+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456466108",
+      "text": "Видеообзор: https://vk.com/video-224338143_456466108\nЦена штучно: 1600руб\nЦена оптом: 1550руб (упак. 10шт=15500руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 1550,
+      "priceMax": 15500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_146700.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "d6f6f42a6ae4f019"
+    },
+    {
+      "id": "ptg82/146691",
+      "channel": "ptg82",
+      "postId": "146691",
+      "post": "https://t.me/ptg82/146691",
+      "date": "2026-12-15T02:20:13+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456466658",
+      "text": "Видеообзор: https://vk.com/video-224338143_456466658\nЦена штучно: 2500руб\nЦена оптом: 2400руб (упак. 10шт=24000руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!\nSkmei – Надежные, Дешевые, Многофункциональные",
+      "priceMin": 2400,
+      "priceMax": 24000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_146691.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "b2f269496961b2b2"
+    },
+    {
+      "id": "Zalmai786/17650",
+      "channel": "Zalmai786",
+      "postId": "17650",
+      "post": "https://t.me/Zalmai786/17650",
+      "date": "2026-12-15T02:09:19+00:00",
+      "title": "ЦЕНА: 1100₽",
+      "text": "✅ЦЕНА: 1100₽ 🏃‍♀️🏃‍♀️🏃🏃🔥🔥\n✅Двухуровневая вращающаяся сушилка для посуды из нержавеющей\n✅ТЕЛЕФОН: 8 926 253 90 28 ПИШИТЕ ЗВОНИТЕ\n✅ТЕЛЕГРАММ: t.me/Zalmai786\n✅ОПИСАНИЕ\nПроизводство: материковый Китай\nМатериал: металл\nРазмер товара: 420x300x29мм / 16.54x11.81x1.14дюйм\nМатериал: металл\nПримечание:\nИз-за разницы в мониторах и освещении цвет может незначительно отличаться. Спасибо!\nРазрешите погрешность измерения 1-2см из-за ручного измерения.\n2-этажная настольная сушилка для посуды с корзиной и поддоном\nОсобенности:\n1.\nВместительный 2-этажный дизайн: вмещает больше посуды, есть держатели для приборов и досок.\n2.\nКомпактный дизайн: вертикальный 2-этаж занимает мало места, подходит для семьи.\n3.\nБыстрая уборка: каждый уровень с пластиковым поддоном, легко чистится.\n4.\nНадежный каркас с регулируемыми ножками: устойчивость и баланс, до 50 фунтов.\n5.\nЭффективный и долговечный: изготовлен из качественных материалов.\nКомплектация: 1 x поддон для посуды.",
+      "priceMin": 1100,
+      "priceMax": 1100,
+      "category": "Канцтовары",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/Zalmai786_17650.webp",
+      "supplierId": "zalmai786",
+      "supplierName": "ХОЗТОВАРЫ И 1001 МЕЛОЧЕЙ 13- 132,134",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 13 · пав. 132",
+      "placeUnclear": true,
+      "dhash": "4d66f33373b393c1"
+    },
+    {
+      "id": "odezhda_opt_kanal/24468",
+      "channel": "odezhda_opt_kanal",
+      "postId": "24468",
+      "post": "https://t.me/odezhda_opt_kanal/24468",
+      "date": "2026-12-15T02:03:58+00:00",
+      "title": "Пришли новый модели",
+      "text": "Пришли новый модели\nКуртка зима❄❄ фабрично\n💥 ‼️Наполнитель халафайбер 😍👍\n\n‼️Цена 2500‼️ рублей штук\nЦена оптом 2300 руб\n💥Размер 48-50-52-54-56\n\nВторая страница\n\nvk.com/id648461666\n\nзаказа на телеграмм :89035200999\n\nДобавите наша новый группа—->. vk.com/club177303696\n\nМы находятся на Тц Садовод, Корпус А, этаж 1, линий А, место 1А-05",
+      "priceMin": 2300,
+      "priceMax": 2300,
+      "category": "Куртки и пуховики",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/odezhda_opt_kanal_24468.webp",
+      "supplierId": "odezhda_opt_kanal",
+      "supplierName": "Поставщик мужской одежды Корпус А, 1А-05",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 1А-05",
+      "placeUnclear": false,
+      "dhash": "e0869eb9b39ce868"
+    },
+    {
+      "id": "optomobuvrr/162166",
+      "channel": "optomobuvrr",
+      "postId": "162166",
+      "post": "https://t.me/optomobuvrr/162166",
+      "date": "2026-12-15T01:16:23+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_162166.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "1367e5f1391c1919"
+    },
+    {
+      "id": "optomobuvrr/162158",
+      "channel": "optomobuvrr",
+      "postId": "162158",
+      "post": "https://t.me/optomobuvrr/162158",
+      "date": "2026-12-15T01:16:10+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_162158.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "1e6cec88d369b44c"
+    },
+    {
+      "id": "optomobuvrr/162149",
+      "channel": "optomobuvrr",
+      "postId": "162149",
+      "post": "https://t.me/optomobuvrr/162149",
+      "date": "2026-12-15T01:15:59+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_162149.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "d2cfb7b7b3919d88"
+    },
     {
       "id": "Sadovod22_74/3978",
       "channel": "Sadovod22_74",
@@ -82487,7 +82728,8 @@
       ],
       "pavilion": "Линия 24 · пав. 66",
       "placeUnclear": false,
-      "dhash": "cdd291ec94dcdd24"
+      "dhash": "cdd291ec94dcdd24",
+      "grp": "lunalukssadovod/23872"
     },
     {
       "id": "aksesuar6/6872",
@@ -134236,123 +134478,6 @@
       "pavilion": "Корпус А, 2В-20",
       "placeUnclear": false,
       "dhash": "68e6c4e684cffbb3"
-    },
-    {
-      "id": "odejdatelegram/56215",
-      "channel": "odejdatelegram",
-      "postId": "56215",
-      "post": "https://t.me/odejdatelegram/56215",
-      "date": "2026-12-07T02:13:40+00:00",
-      "title": "ДЖИНСЫ ПИСК МОДЫ",
-      "text": "ДЖИНСЫ ПИСК МОДЫ ▪️\n\n▪️ ЦЕНА: 900 рублей\n◾️ ЦЕНА:  уп. 850 руб\n▪️ РАЗМЕРЫ: 40,42.44.46.48.50\n▪️ КАЧЕСТВО: ЛЮКС\nДля заказа\n\n- WhatsApp http://wa.me/+79998674936\nГруппа МАХ\n\nhttps://max.ru/join/QVZA3H0ukqF9Bdw1nUvJAU1eGso2GEVlHz-rny1pk1Y",
-      "priceMin": 850,
-      "priceMax": 900,
-      "category": "Джинсы",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/odejdatelegram_56215.webp",
-      "supplierId": "stall-sadovod-k-a-p-2g-02",
-      "supplierName": "Одежда от Илхома | Садовод 2г-02 Корпус А",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А · пав. 2Г-02",
-      "placeUnclear": false,
-      "dhash": "9096e4e9a696b189"
-    },
-    {
-      "id": "odezhda_opt_kanal/23875",
-      "channel": "odezhda_opt_kanal",
-      "postId": "23875",
-      "post": "https://t.me/odezhda_opt_kanal/23875",
-      "date": "2026-12-07T02:03:41+00:00",
-      "title": "пришли тёплый Свитер",
-      "text": "💥пришли тёплый Свитер\n✅Размер :48-50-52-54-56\n\n✅Цена: 750 р\nЦена оптом: 650 р\nВторая страница :\nvk.com/id648461666\n\nзаказа на whatsapp:89035200999\n\n🤝Подпишитесь на наша группа—->. vk.com/club177303696\n\nМы находятся на Тц Садовод, Корпус А, этаж 1, линий А, место 1А-05",
-      "priceMin": 650,
-      "priceMax": 750,
-      "category": "Мужская одежда: костюмы, куртки, футболки, худи, жилетки",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/odezhda_opt_kanal_23875.webp",
-      "supplierId": "odezhda_opt_kanal",
-      "supplierName": "Поставщик мужской одежды Корпус А, 1А-05",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 1А-05",
-      "placeUnclear": false,
-      "dhash": "f3716ce0f8f071e9"
-    },
-    {
-      "id": "optomobuvrr/160857",
-      "channel": "optomobuvrr",
-      "postId": "160857",
-      "post": "https://t.me/optomobuvrr/160857",
-      "date": "2026-12-07T01:13:15+00:00",
-      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Обувь",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/optomobuvrr_160857.webp",
-      "supplierId": "optomobuvrr",
-      "supplierName": "Поставщик обуви Салют: 3-1-21",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Салют: 3-1-21",
-      "placeUnclear": false,
-      "dhash": "3e7fe0b0c86473f8"
-    },
-    {
-      "id": "optomobuvrr/160847",
-      "channel": "optomobuvrr",
-      "postId": "160847",
-      "post": "https://t.me/optomobuvrr/160847",
-      "date": "2026-12-07T01:12:21+00:00",
-      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Обувь",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/optomobuvrr_160847.webp",
-      "supplierId": "optomobuvrr",
-      "supplierName": "Поставщик обуви Салют: 3-1-21",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Салют: 3-1-21",
-      "placeUnclear": false,
-      "dhash": "97f2c0d0cce8f0d1"
-    },
-    {
-      "id": "optomobuvrr/160837",
-      "channel": "optomobuvrr",
-      "postId": "160837",
-      "post": "https://t.me/optomobuvrr/160837",
-      "date": "2026-12-07T01:12:20+00:00",
-      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Обувь",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/optomobuvrr_160837.webp",
-      "supplierId": "optomobuvrr",
-      "supplierName": "Поставщик обуви Салют: 3-1-21",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Салют: 3-1-21",
-      "placeUnclear": false,
-      "dhash": "35775e5262783061"
     }
   ]
 }
