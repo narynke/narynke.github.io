@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:34:37.674Z",
+  "updated_at": "2026-12-16T00:31:45.731Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5686,
-    "added": 10,
+    "items": 5684,
+    "added": 0,
     "skippedContra": 25,
     "skippedNoPhoto": 144,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 10,
+    "photosOk": 0,
     "photosFail": 1,
-    "pruned": 27,
+    "pruned": 3,
     "groups": 226,
     "grouped": 695,
-    "withContact": 613,
+    "withContact": 611,
     "priceChanges": 13
   },
   "items": [
@@ -135941,54 +135941,6 @@
       "pavilion": "Салют: 3-1-21",
       "placeUnclear": false,
       "dhash": "3c3c703cfcf0b038"
-    },
-    {
-      "id": "Vostorg_Toyz/7098",
-      "channel": "Vostorg_Toyz",
-      "postId": "7098",
-      "post": "https://t.me/Vostorg_Toyz/7098",
-      "date": "2026-12-08T00:03:55+00:00",
-      "title": "Куклы картошки в ассортименте",
-      "text": "🔥Куклы картошки в ассортименте\n➡️Цена одной 200 руб\n➡️Уп 6шт х 200р = 1200р\n\n📌Место - Садовод 30-96\n✅  💬 телеграмм:@Ardasher_Rz\n✅  💬 What’sapp +79309176393\n❤️  📞 Тел: +79338886393",
-      "priceMin": 200,
-      "priceMax": 1200,
-      "category": "Детские игрушки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Vostorg_Toyz_7098.webp",
-      "supplierId": "vostorg_toyz",
-      "supplierName": "30-96 Игрушки Садовод - VostorgToys",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 30 · пав. 96",
-      "placeUnclear": false,
-      "contact": "Ardasher_Rz",
-      "dhash": "463392949594c3c5"
-    },
-    {
-      "id": "Vostorg_Toyz/7096",
-      "channel": "Vostorg_Toyz",
-      "postId": "7096",
-      "post": "https://t.me/Vostorg_Toyz/7096",
-      "date": "2026-12-07T23:49:52+00:00",
-      "title": "Сквиш мини батончики мини",
-      "text": "🔥Сквиш мини батончики мини\n➡️Цена одной 40 руб\n➡️Уп 24шт х 35 р = 840р\n\n📌Место - Садовод 30-96\n✅  💬 телеграмм:@Ardasher_Rz\n✅  💬 What’sapp +79309176393\n❤️  📞 Тел: +79338886393",
-      "priceMin": 840,
-      "priceMax": 840,
-      "category": "Детские игрушки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Vostorg_Toyz_7096.webp",
-      "supplierId": "vostorg_toyz",
-      "supplierName": "30-96 Игрушки Садовод - VostorgToys",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 30 · пав. 96",
-      "placeUnclear": false,
-      "contact": "Ardasher_Rz",
-      "dhash": "ce4d54d04edad21b"
     }
   ]
 }
