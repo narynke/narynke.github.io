@@ -1,25 +1,102 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T02:15:28.183Z",
+  "updated_at": "2026-12-16T03:01:13.952Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5677,
-    "added": 7,
+    "items": 5672,
+    "added": 3,
     "skippedContra": 25,
     "skippedNoPhoto": 143,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 7,
+    "photosOk": 3,
     "photosFail": 1,
-    "pruned": 15,
-    "groups": 226,
-    "grouped": 695,
+    "pruned": 9,
+    "groups": 225,
+    "grouped": 693,
     "withContact": 611,
     "priceChanges": 13
   },
   "items": [
+    {
+      "id": "ptg82/146827",
+      "channel": "ptg82",
+      "postId": "146827",
+      "post": "https://t.me/ptg82/146827",
+      "date": "2026-12-16T02:24:05+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1600руб\nЦена оптом: 1500руб (упак. 10шт=15000руб)\nЧасы для мужчин, металл\nДоп. опция водостойкость\nЧасы Skmei\nМужские модные часы. Нержавеющая сталь.\nНе выцветают.\nВодонепроницаемые.\nСветящиеся стрелки.\nШесть стрелок",
+      "priceMin": 1500,
+      "priceMax": 15000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_146827.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "9169c9d4dc4979b1"
+    },
+    {
+      "id": "ptg82/146818",
+      "channel": "ptg82",
+      "postId": "146818",
+      "post": "https://t.me/ptg82/146818",
+      "date": "2026-12-16T02:23:56+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456466108",
+      "text": "Видеообзор: https://vk.com/video-224338143_456466108\nЦена штучно: 1600руб\nЦена оптом: 1550руб (упак. 10шт=15500руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 1550,
+      "priceMax": 15500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_146818.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "d6f6f42a6ae4f019"
+    },
+    {
+      "id": "ptg82/146809",
+      "channel": "ptg82",
+      "postId": "146809",
+      "post": "https://t.me/ptg82/146809",
+      "date": "2026-12-16T02:23:42+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456466658",
+      "text": "Видеообзор: https://vk.com/video-224338143_456466658\nЦена штучно: 2500руб\nЦена оптом: 2400руб (упак. 10шт=24000руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!\nSkmei – Надежные, Дешевые, Многофункциональные",
+      "priceMin": 2400,
+      "priceMax": 24000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_146809.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "b2f269496961b2b2"
+    },
     {
       "id": "ptg82/146800",
       "channel": "ptg82",
@@ -125644,8 +125721,7 @@
       ],
       "pavilion": "2Г-38 Корпус А",
       "placeUnclear": false,
-      "dhash": "0e333333333323fb",
-      "grp": "batal9418/10608"
+      "dhash": "0e333333333323fb"
     },
     {
       "id": "husniddin2b08kb/119061",
@@ -135599,191 +135675,6 @@
       "pavilion": "24-30",
       "placeUnclear": false,
       "dhash": "01999d854d5ed666"
-    },
-    {
-      "id": "batal9418/10618",
-      "channel": "batal9418",
-      "postId": "10618",
-      "post": "https://t.me/batal9418/10618",
-      "date": "2026-12-08T02:45:17+00:00",
-      "title": "Женская одежда · Поставщик женской одежды 18-90",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Женская одежда: женскую одежду, костюмы двойки, летние костюмы, классические костюмы, рубашки, блузы, платья",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/batal9418_10618.webp",
-      "supplierId": "batal9418",
-      "supplierName": "Поставщик женской одежды 18-90",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "18-90",
-      "placeUnclear": false,
-      "dhash": "081472603073f313"
-    },
-    {
-      "id": "batal9418/10615",
-      "channel": "batal9418",
-      "postId": "10615",
-      "post": "https://t.me/batal9418/10615",
-      "date": "2026-12-08T02:45:16+00:00",
-      "title": "Женская одежда · Поставщик женской одежды 18-90",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Женская одежда: женскую одежду, костюмы двойки, летние костюмы, классические костюмы, рубашки, блузы, платья",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/batal9418_10615.webp",
-      "supplierId": "batal9418",
-      "supplierName": "Поставщик женской одежды 18-90",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "18-90",
-      "placeUnclear": false,
-      "dhash": "b1306af232f3cbc1"
-    },
-    {
-      "id": "batal9418/10608",
-      "channel": "batal9418",
-      "postId": "10608",
-      "post": "https://t.me/batal9418/10608",
-      "date": "2026-12-08T02:45:16+00:00",
-      "title": "Женская одежда · Поставщик женской одежды 18-90",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Женская одежда: женскую одежду, костюмы двойки, летние костюмы, классические костюмы, рубашки, блузы, платья",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/batal9418_10608.webp",
-      "supplierId": "batal9418",
-      "supplierName": "Поставщик женской одежды 18-90",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "18-90",
-      "placeUnclear": false,
-      "dhash": "1f3331333333333b",
-      "grp": "batal9418/10608"
-    },
-    {
-      "id": "drz44/71284",
-      "channel": "drz44",
-      "postId": "71284",
-      "post": "https://t.me/drz44/71284",
-      "date": "2026-12-08T02:38:02+00:00",
-      "title": "Получили Новинки",
-      "text": "✅ Получили Новинки\n✅ Двойка костюм\n✅ Ткань Флис\n✅ Размер 48-50 52-54 56-58\n✅ Цена 1100руб\n✅ Успейте приобрести",
-      "priceMin": 1100,
-      "priceMax": 1100,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71284.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "db93939392939293"
-    },
-    {
-      "id": "drz44/71281",
-      "channel": "drz44",
-      "postId": "71281",
-      "post": "https://t.me/drz44/71281",
-      "date": "2026-12-08T02:37:02+00:00",
-      "title": "Света без выбора",
-      "text": "Супер распродажа\nСвета без  выбора\nНежной двойка 🍃\n〰️〰️〰️~~~~~~~~~~~\nТкань: барашка\nРазмер: 44 46 48 50 52 54\nЦена: 900 руб\nУспейте приобрести",
-      "priceMin": 900,
-      "priceMax": 900,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71281.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "b6b62ccb694b2da5"
-    },
-    {
-      "id": "drz44/71276",
-      "channel": "drz44",
-      "postId": "71276",
-      "post": "https://t.me/drz44/71276",
-      "date": "2026-12-08T02:36:02+00:00",
-      "title": "костюм",
-      "text": "Распродажа костюм\nЦена 650 руб\nРазмер 86-92-98-104-110-116\nТкань двухсторонний флис\nБез выбор цвета",
-      "priceMin": 650,
-      "priceMax": 650,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71276.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "83adecf4ede9fbcc"
-    },
-    {
-      "id": "drz44/71272",
-      "channel": "drz44",
-      "postId": "71272",
-      "post": "https://t.me/drz44/71272",
-      "date": "2026-12-08T02:35:02+00:00",
-      "title": "Этот костюм Тройка точно будет удачной покупкой, так как каждый предмет из комплекта…",
-      "text": "Новинка\nЭтот костюм Тройка точно будет удачной покупкой, так как каждый предмет из комплекта можно носить по отдельности и сочетать с чем угодно\n...............................\nРазмеры: 44-46-48-50-52-54\nТкань Рубашка - Кашемир\nТкань Костюм  теплый на Флис\n.....................................\n Цена всего за 1400₽",
-      "priceMin": 1400,
-      "priceMax": 1400,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71272.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "8ca666e6e46666c6"
-    },
-    {
-      "id": "drz44/71268",
-      "channel": "drz44",
-      "postId": "71268",
-      "post": "https://t.me/drz44/71268",
-      "date": "2026-12-08T02:34:02+00:00",
-      "title": "Получили стильный и уютный костюм двойка",
-      "text": "💞NEW COLLECTION 💞                      Получили стильный и уютный костюм двойка\nИдеальный выбор для прохладной погоды: мягкий, теплый и невероятно комфортный и отлично смотрится на любой фигуре.\n\n🤎 Материал:ВЕЛЮР Тиёпли  Размеры: 48 50 52 54 56 58. Единый\n💰 Цена: 1000 Руб\n✔️ Стильный базовый образ на каждый день",
-      "priceMin": 1000,
-      "priceMax": 1000,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71268.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "ada8686933591f3a"
     }
   ]
 }
