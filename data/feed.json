@@ -1,25 +1,171 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T02:08:52.041Z",
+  "updated_at": "2026-12-17T03:03:33.980Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5635,
-    "added": 7,
-    "skippedContra": 31,
+    "items": 5636,
+    "added": 6,
+    "skippedContra": 33,
     "skippedNoPhoto": 134,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 7,
+    "photosOk": 6,
     "photosFail": 0,
     "pruned": 5,
-    "groups": 208,
-    "grouped": 687,
+    "groups": 207,
+    "grouped": 685,
     "withContact": 574,
     "priceChanges": 14
   },
   "items": [
+    {
+      "id": "opt0men/205727",
+      "channel": "opt0men",
+      "postId": "205727",
+      "post": "https://t.me/opt0men/205727",
+      "date": "2026-12-17T02:43:27+00:00",
+      "title": "Мужская одежда · Поставщик молодежной мужской одежды СТ7-60-61",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Мужская одежда: мужскую одежду, рубашки, жилеты, костюмы спортивные, брюки",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/opt0men_205727.webp",
+      "supplierId": "opt0men",
+      "supplierName": "Поставщик молодежной мужской одежды СТ7-60-61",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "СТ7-60-61",
+      "placeUnclear": false,
+      "dhash": "0b4d0e3617533380"
+    },
+    {
+      "id": "opt0men/205724",
+      "channel": "opt0men",
+      "postId": "205724",
+      "post": "https://t.me/opt0men/205724",
+      "date": "2026-12-17T02:42:25+00:00",
+      "title": "Мужская одежда · Поставщик молодежной мужской одежды СТ7-60-61",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Мужская одежда: мужскую одежду, рубашки, жилеты, костюмы спортивные, брюки",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/opt0men_205724.webp",
+      "supplierId": "opt0men",
+      "supplierName": "Поставщик молодежной мужской одежды СТ7-60-61",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "СТ7-60-61",
+      "placeUnclear": false,
+      "dhash": "b3cd0e33271b1ff1"
+    },
+    {
+      "id": "opt0men/205721",
+      "channel": "opt0men",
+      "postId": "205721",
+      "post": "https://t.me/opt0men/205721",
+      "date": "2026-12-17T02:41:25+00:00",
+      "title": "Мужская одежда · Поставщик молодежной мужской одежды СТ7-60-61",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Мужская одежда: мужскую одежду, рубашки, жилеты, костюмы спортивные, брюки",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/opt0men_205721.webp",
+      "supplierId": "opt0men",
+      "supplierName": "Поставщик молодежной мужской одежды СТ7-60-61",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "СТ7-60-61",
+      "placeUnclear": false,
+      "dhash": "4d8e3733475555aa"
+    },
+    {
+      "id": "ptg82/146945",
+      "channel": "ptg82",
+      "postId": "146945",
+      "post": "https://t.me/ptg82/146945",
+      "date": "2026-12-17T02:24:35+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1600руб\nЦена оптом: 1500руб (упак. 10шт=15000руб)\nЧасы для мужчин, металл\nДоп. опция водостойкость\nЧасы Skmei\nМужские модные часы. Нержавеющая сталь.\nНе выцветают.\nВодонепроницаемые.\nСветящиеся стрелки.\nШесть стрелок",
+      "priceMin": 1500,
+      "priceMax": 15000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_146945.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "b179e9e8f86979b1"
+    },
+    {
+      "id": "ptg82/146936",
+      "channel": "ptg82",
+      "postId": "146936",
+      "post": "https://t.me/ptg82/146936",
+      "date": "2026-12-17T02:24:26+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456466108",
+      "text": "Видеообзор: https://vk.com/video-224338143_456466108\nЦена штучно: 1600руб\nЦена оптом: 1550руб (упак. 10шт=15500руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 1550,
+      "priceMax": 15500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_146936.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "d6f6f42a6ae4f019"
+    },
+    {
+      "id": "ptg82/146927",
+      "channel": "ptg82",
+      "postId": "146927",
+      "post": "https://t.me/ptg82/146927",
+      "date": "2026-12-17T02:24:13+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456466658",
+      "text": "Видеообзор: https://vk.com/video-224338143_456466658\nЦена штучно: 2500руб\nЦена оптом: 2400руб (упак. 10шт=24000руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!\nSkmei – Надежные, Дешевые, Многофункциональные",
+      "priceMin": 2400,
+      "priceMax": 24000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_146927.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "b2f269496961b2b2"
+    },
     {
       "id": "odezhda_opt_kanal/24573",
       "channel": "odezhda_opt_kanal",
@@ -132519,8 +132665,7 @@
       ],
       "pavilion": "18-115-117",
       "placeUnclear": false,
-      "dhash": "cccccccece9e9cdc",
-      "grp": "ayb0000/17397"
+      "dhash": "cccccccece9e9cdc"
     },
     {
       "id": "sadavod0707/17216",
@@ -134679,124 +134824,6 @@
       "pavilion": "24-30",
       "placeUnclear": false,
       "dhash": "32262616b292d3c3"
-    },
-    {
-      "id": "toptopobuvv/139312",
-      "channel": "toptopobuvv",
-      "postId": "139312",
-      "post": "https://t.me/toptopobuvv/139312",
-      "date": "2026-12-09T02:30:18+00:00",
-      "title": "СЕЗОН.Тренды ВЕСНА Цена штучно 1000 ₽Люксового Качества Размер 36,37,38,39 40 41Модель…",
-      "text": "🌹🌹. РАСПРОДАЖА 🌹🌹СЕЗОН.Тренды ВЕСНА Цена штучно 1000   ₽Люксового Качества Размер 36,37,38,39 40 41Модель идёт размер Очень лёхкий удобно Коробка под оригиналМесто  27  линия  10 контейнер\nМы в Телеграмм:t.me/toptopobuvv\n\nДля заказа пишите:\nhttp://wa.me/79260135050",
-      "priceMin": 1000,
-      "priceMax": 1000,
-      "category": "Кроссовки женские, Кеды женские, Женские ботинки, Лоферы женские, Туфли женские, Сапоги женские, Женские шапки, Мужские шапки, Детские шапки, Шарфы женские, Костюмы, Женские перчатки, Мужские перчатки, Мужские шарфы",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/toptopobuvv_139312.webp",
-      "supplierId": "stall-sadovod-l-27-p-10",
-      "supplierName": "Топ-Топ, женская обувь штучно! 27-10 ТК САДОВОД",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 27 · пав. 10",
-      "placeUnclear": false,
-      "dhash": "b07360f8b9b1190a"
-    },
-    {
-      "id": "toptopobuvv/139306",
-      "channel": "toptopobuvv",
-      "postId": "139306",
-      "post": "https://t.me/toptopobuvv/139306",
-      "date": "2026-12-09T02:30:12+00:00",
-      "title": "Цена штучно 900 руб Размер 36,37,38,39,40,41качество приемлемая 👍каждый пар коробка…",
-      "text": "СУПЕР РАСПРОДАЖА\nЦена штучно 900  руб Размер 36,37,38,39,40,41качество приемлемая 👍каждый пар коробка Бронь можно сама вывоз можно место 27-10\nМы в Телеграмм:t.me/toptopobuvv\n\nДля заказа пишите:\nhttp://wa.me/79260135050",
-      "priceMin": 900,
-      "priceMax": 900,
-      "category": "Кроссовки женские, Кеды женские, Женские ботинки, Лоферы женские, Туфли женские, Сапоги женские, Женские шапки, Мужские шапки, Детские шапки, Шарфы женские, Костюмы, Женские перчатки, Мужские перчатки, Мужские шарфы",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/toptopobuvv_139306.webp",
-      "supplierId": "stall-sadovod-l-27-p-10",
-      "supplierName": "Топ-Топ, женская обувь штучно! 27-10 ТК САДОВОД",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 27 · пав. 10",
-      "placeUnclear": false,
-      "dhash": "1b2943b1f9c8d824"
-    },
-    {
-      "id": "toptopobuvv/139297",
-      "channel": "toptopobuvv",
-      "postId": "139297",
-      "post": "https://t.me/toptopobuvv/139297",
-      "date": "2026-12-09T02:30:07+00:00",
-      "title": "Женская кроссовки кеди в тренде 🔥🔥🔥💣Люксовое качество 💣размер 36,37,38,39,40,41💣…",
-      "text": "Женская кроссовки кеди в тренде 🔥🔥🔥💣Люксовое качество     💣размер 36,37,38,39,40,41💣 цена штучно 1000   ₽💣 РЕАЛЬНОЕ   ФОТО      Размер в Размер каждый. В коробок\nМы в Телеграмм:t.me/toptopobuvv\n\nДля заказа пишите:\nhttp://wa.me/79260135050",
-      "priceMin": 1000,
-      "priceMax": 1000,
-      "category": "Обувь",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/toptopobuvv_139297.webp",
-      "supplierId": "stall-sadovod-l-27-p-10",
-      "supplierName": "Топ-Топ, женская обувь штучно! 27-10 ТК САДОВОД",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 27 · пав. 10",
-      "placeUnclear": false,
-      "dhash": "49793f953866c66c"
-    },
-    {
-      "id": "ayb0000/17397",
-      "channel": "ayb0000",
-      "postId": "17397",
-      "post": "https://t.me/ayb0000/17397",
-      "date": "2026-12-09T02:21:53+00:00",
-      "title": "Корея",
-      "text": "Корея 🇰🇷🇰🇷\nРазмер 48/54",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/ayb0000_17397.webp",
-      "supplierId": "ayb0000",
-      "supplierName": "Женская одежда Италия / Корея (20-67)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "линия 20, павильон 67",
-      "placeUnclear": false,
-      "dhash": "cccccccece9e9cdc",
-      "grp": "ayb0000/17397"
-    },
-    {
-      "id": "odezhda_opt_kanal/24036",
-      "channel": "odezhda_opt_kanal",
-      "postId": "24036",
-      "post": "https://t.me/odezhda_opt_kanal/24036",
-      "date": "2026-12-09T02:02:10+00:00",
-      "title": "пришли тёплый Свитер",
-      "text": "💥пришли тёплый Свитер\n✅Размер :48-50-52-54-56\n\n✅Цена: 750 р\nЦена оптом: 650 р\nВторая страница :\nvk.com/id648461666\n\nзаказа на whatsapp:89035200999\n\n🤝Подпишитесь на наша группа—->. vk.com/club177303696\n\nМы находятся на Тц Садовод, Корпус А, этаж 1, линий А, место 1А-05",
-      "priceMin": 650,
-      "priceMax": 750,
-      "category": "Мужская одежда: костюмы, куртки, футболки, худи, жилетки",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/odezhda_opt_kanal_24036.webp",
-      "supplierId": "odezhda_opt_kanal",
-      "supplierName": "Поставщик мужской одежды Корпус А, 1А-05",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 1А-05",
-      "placeUnclear": false,
-      "dhash": "32f0d4dcd8f1e1d9"
     }
   ]
 }
