@@ -1,25 +1,238 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:03:33.980Z",
+  "updated_at": "2026-12-17T03:57:23.240Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5636,
-    "added": 6,
+    "items": 5634,
+    "added": 9,
     "skippedContra": 33,
-    "skippedNoPhoto": 134,
+    "skippedNoPhoto": 135,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 6,
+    "photosOk": 9,
     "photosFail": 0,
-    "pruned": 5,
+    "pruned": 11,
     "groups": 207,
     "grouped": 685,
-    "withContact": 574,
+    "withContact": 570,
     "priceChanges": 14
   },
   "items": [
+    {
+      "id": "drz44/74222",
+      "channel": "drz44",
+      "postId": "74222",
+      "post": "https://t.me/drz44/74222",
+      "date": "2026-12-17T03:47:02+00:00",
+      "title": "Получили Кардиган",
+      "text": "Получили Кардиган\nТкань Флис\nРазмеры 46.48.50.52.54.56\nЦена 900 ₽",
+      "priceMin": 900,
+      "priceMax": 900,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_74222.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "cadadababaa87252"
+    },
+    {
+      "id": "drz44/74216",
+      "channel": "drz44",
+      "postId": "74216",
+      "post": "https://t.me/drz44/74216",
+      "date": "2026-12-17T03:46:03+00:00",
+      "title": "Нежная кашемировая кофта",
+      "text": "✨ Нежная кашемировая кофта\n🤍 Очень мягкая и приятная к телу\n🧶 Материал: мягкий кашемир\n📏 Размеры: 46-48-50-52-54-56 единий\n💰Цена  400 руб\nТёплая, уютная и стильная модель  успейте приобрести",
+      "priceMin": 400,
+      "priceMax": 400,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_74216.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "64c2c89846d2d2d2"
+    },
+    {
+      "id": "drz44/74213",
+      "channel": "drz44",
+      "postId": "74213",
+      "post": "https://t.me/drz44/74213",
+      "date": "2026-12-17T03:45:02+00:00",
+      "title": "Цвет без выбора",
+      "text": "Супер распродажа\nЦвет без выбора\nКостюм двойка\nВ отличном качестве\nТкань: Флис\nЦена 600 рублей\nРазмеры: 46 48 50 52 54 56\nБронь можно после оплаты\nУспейте приобрести",
+      "priceMin": 600,
+      "priceMax": 600,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_74213.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "529393939216969b"
+    },
+    {
+      "id": "drz44/74209",
+      "channel": "drz44",
+      "postId": "74209",
+      "post": "https://t.me/drz44/74209",
+      "date": "2026-12-17T03:44:02+00:00",
+      "title": "ЭЛЕГАНТНОЕ ПЛАТЬЕ",
+      "text": "✨ НОВИНКА! ЭЛЕГАНТНОЕ ПЛАТЬЕ ✨\n\n🌸 Стильное, женственное и очень красивое платье из итальянской ткани «Лапша»!\n\n💎 Отлично подчёркивает фигуру, красиво сидит и идеально подходит на каждый день и для особых случаев.\n\n📏 Размеры: 46–48–50–52–54–56 (единый ряд)\n💰 Цена: 700₽\n\n❤️ Успейте заказать свою красоту! Количество ограничено!\n\n📩 Для заказа пишите в личные сообщения!",
+      "priceMin": 700,
+      "priceMax": 700,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_74209.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "9332713032b3c8e8"
+    },
+    {
+      "id": "drz44/74204",
+      "channel": "drz44",
+      "postId": "74204",
+      "post": "https://t.me/drz44/74204",
+      "date": "2026-12-17T03:43:05+00:00",
+      "title": "тиёплый талстофка Фобрычный качество",
+      "text": "Распродажа тиёплый талстофка Фобрычный качество\nБез выбора цвета\nРаз 58 60 62 64 66 68 70 цена 700р",
+      "priceMin": 700,
+      "priceMax": 700,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_74204.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "2a28725496d4ecec"
+    },
+    {
+      "id": "ptg82/146971",
+      "channel": "ptg82",
+      "postId": "146971",
+      "post": "https://t.me/ptg82/146971",
+      "date": "2026-12-17T03:42:57+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:\nРазмер ширина ремешки:",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_146971.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "8e989496b6969696"
+    },
+    {
+      "id": "ptg82/146961",
+      "channel": "ptg82",
+      "postId": "146961",
+      "post": "https://t.me/ptg82/146961",
+      "date": "2026-12-17T03:42:41+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:\nРазмер ширина ремешки:",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_146961.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "f1e2d2aad0999999"
+    },
+    {
+      "id": "ptg82/146951",
+      "channel": "ptg82",
+      "postId": "146951",
+      "post": "https://t.me/ptg82/146951",
+      "date": "2026-12-17T03:42:25+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_146951.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "ccf0b57171757189"
+    },
+    {
+      "id": "babata00/43705",
+      "channel": "babata00",
+      "postId": "43705",
+      "post": "https://t.me/babata00/43705",
+      "date": "2026-12-17T03:36:37+00:00",
+      "title": "Женская и мужская одежда (джинсы, футболки и… · BABATA | женская и мужская одежда",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Женская и мужская одежда (джинсы, футболки и т.п.)",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/babata00_43705.webp",
+      "supplierId": "babata00",
+      "supplierName": "BABATA | женская и мужская одежда",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Д-68",
+      "placeUnclear": false,
+      "dhash": "ece1d1c8cd898ad0"
+    },
     {
       "id": "opt0men/205727",
       "channel": "opt0men",
@@ -134559,271 +134772,6 @@
       "pavilion": "Корпус Б · пав. 2Б-42",
       "placeUnclear": false,
       "dhash": "4849ca8ae6ac6665"
-    },
-    {
-      "id": "ubaid_shop/10285",
-      "channel": "ubaid_shop",
-      "postId": "10285",
-      "post": "https://t.me/ubaid_shop/10285",
-      "date": "2026-12-09T03:37:38+00:00",
-      "title": "Шуба в шоколадном оттенке",
-      "text": "Шуба в шоколадном оттенке 🤎\n\nОбъёмный капюшон, пушистая фактура и пояс, который красиво подчёркивает талию. Укороченный фасон легко сочетать с джинсами, брюками и платьями — для повседневных и нарядных образов.\n\n▫️ Размеры: 42,44,46,48,50\n▫️ Цена: 3 300 руб.\n▫️ Опт: 3000 руб\n🚚 Доставка по России и СНГ\nПо поводу заказов и другие вопросы напишите пожалуйста ⤵️\n📱t.me/Ubaidullo96\n📱 https://wa.me/+79250611791",
-      "priceMin": 3000,
-      "priceMax": 3300,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ubaid_shop_10285.webp",
-      "supplierId": "ubaid_shop",
-      "supplierName": "Стильные новинки модной женской одежды в магазине «МАДИНА» Корпус А, 2В-33",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 2В-33",
-      "placeUnclear": false,
-      "contact": "Ubaidullo96",
-      "dhash": "c9c9c9dcf03330f0"
-    },
-    {
-      "id": "ubaid_shop/10280",
-      "channel": "ubaid_shop",
-      "postId": "10280",
-      "post": "https://t.me/ubaid_shop/10280",
-      "date": "2026-12-09T03:36:24+00:00",
-      "title": "Белоснежная шуба с капюшоном",
-      "text": "Белоснежная шуба с капюшоном 🤍\n\nПушистая фактура, объёмный воротник и пояс, который красиво подчёркивает талию. Укороченный фасон с удобными карманами легко сочетается с платьями, юбками и джинсами — для повседневных и нарядных образов.\n\n▫️ Размеры: 42,44,46,48,50\n▫️ Розничная цена: 3 300 руб.\n▫️ Оптовая цена: 3000 руб.\n🚚 Доставка по России и СНГ\nПо поводу заказов и другие вопросы напишите пожалуйста ⤵️\n📱t.me/Ubaidullo96\n📱 https://wa.me/+79250611791",
-      "priceMin": 3000,
-      "priceMax": 3300,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ubaid_shop_10280.webp",
-      "supplierId": "ubaid_shop",
-      "supplierName": "Стильные новинки модной женской одежды в магазине «МАДИНА» Корпус А, 2В-33",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 2В-33",
-      "placeUnclear": false,
-      "contact": "Ubaidullo96",
-      "dhash": "d1b29233099e2729"
-    },
-    {
-      "id": "ubaid_shop/10275",
-      "channel": "ubaid_shop",
-      "postId": "10275",
-      "post": "https://t.me/ubaid_shop/10275",
-      "date": "2026-12-09T03:35:01+00:00",
-      "title": "Эффектная чёрная шуба с объёмным капюшоном и поясом!",
-      "text": "🖤 Эффектная чёрная шуба с объёмным капюшоном и поясом!\n\nПушистая фактура, свободный крой и пояс, подчёркивающий талию, создают стильный силуэт. Легко сочетать с любимыми джинсами или платьем для вечернего выхода ✨\n\n• Размеры: 42,44,46,48,50\n• Цена: 3 300 руб.\n• Оптовая цена: 3000 руб\n🚚 Доставка по России и СНГ\nПо поводу заказов и другие вопросы напишите пожалуйста ⤵️\n📱t.me/Ubaidullo96\n📱 https://wa.me/+79250611791",
-      "priceMin": 3000,
-      "priceMax": 3300,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ubaid_shop_10275.webp",
-      "supplierId": "ubaid_shop",
-      "supplierName": "Стильные новинки модной женской одежды в магазине «МАДИНА» Корпус А, 2В-33",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 2В-33",
-      "placeUnclear": false,
-      "contact": "Ubaidullo96",
-      "dhash": "d9e8accc74e4c8f0"
-    },
-    {
-      "id": "ubaid_shop/10270",
-      "channel": "ubaid_shop",
-      "postId": "10270",
-      "post": "https://t.me/ubaid_shop/10270",
-      "date": "2026-12-09T03:32:53+00:00",
-      "title": "Шуба норка",
-      "text": "Шуба норка 🤎\n\nРоскошная длинная модель с объёмным воротником, поясом и удобными карманами. Насыщенный шоколадный оттенок, мягкий и эффектный мех — идеальный вариант для стильных зимних образов.\nДлина 120см\n\nРазмеры: 42, 44, 46, 48, 50, 52\nЦена: 5 500 ₽\nОптовая цена: 5 300 ₽\n🚚 Доставка по России и СНГ\nПо поводу заказов и другие вопросы напишите пожалуйста ⤵️\n📱t.me/Ubaidullo96\n📱 https://wa.me/+79250611791",
-      "priceMin": 5300,
-      "priceMax": 5500,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ubaid_shop_10270.webp",
-      "supplierId": "ubaid_shop",
-      "supplierName": "Стильные новинки модной женской одежды в магазине «МАДИНА» Корпус А, 2В-33",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 2В-33",
-      "placeUnclear": false,
-      "contact": "Ubaidullo96",
-      "dhash": "3139693369697123"
-    },
-    {
-      "id": "hz3zLqxzly45MGE6/26202",
-      "channel": "hz3zLqxzly45MGE6",
-      "postId": "26202",
-      "post": "https://t.me/hz3zLqxzly45MGE6/26202",
-      "date": "2026-12-09T03:06:44+00:00",
-      "title": "Женская одежда · Поставщик мужской и женской одежды 16-45",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Женская одежда: горнолыжную одежду, толстовки, перчатки, носки, жилетки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/hz3zLqxzly45MGE6_26202.webp",
-      "supplierId": "hz3zlqxzly45mge6",
-      "supplierName": "Поставщик мужской и женской одежды 16-45",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "16-45",
-      "placeUnclear": false,
-      "dhash": "36b169f0f0292929"
-    },
-    {
-      "id": "drz44/71573",
-      "channel": "drz44",
-      "postId": "71573",
-      "post": "https://t.me/drz44/71573",
-      "date": "2026-12-09T03:02:02+00:00",
-      "title": "НОВОЕ ПОСТУПЛЕНИЕ",
-      "text": "НОВОЕ ПОСТУПЛЕНИЕ\nЦена: 250 руб\nПолучили шикарный футболки\nПроизводство Фабричный Китай 🇨🇳\nРазмера :   50 52 54 56 58 60 единый\nЦена 250руб\nБез выбора цвета\nУспейте приобрести",
-      "priceMin": 250,
-      "priceMax": 250,
-      "category": "Футболки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71573.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "e8c2dad29aa4b193"
-    },
-    {
-      "id": "drz44/71567",
-      "channel": "drz44",
-      "postId": "71567",
-      "post": "https://t.me/drz44/71567",
-      "date": "2026-12-09T03:00:06+00:00",
-      "title": "ЖЕНСКИЙ СВИТЕР",
-      "text": "✨ СУПЕР распродажа ЖЕНСКИЙ СВИТЕР ✨\n\n🤍 Мягкий, тёплый и уютный свитер на каждый день!\n\n📏 Размеры: 50-52-54-56-58-60\nТкань Кашемир\nЦветь без виборь\n💰 Цена: 450руб\n\n🛍️ Отличный вариант для повседневного образа!\n\n🔥 Успейте заказать по выгодной цене!",
-      "priceMin": 450,
-      "priceMax": 450,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71567.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "6033334f4cc4606c"
-    },
-    {
-      "id": "toptopobuvv/139317",
-      "channel": "toptopobuvv",
-      "postId": "139317",
-      "post": "https://t.me/toptopobuvv/139317",
-      "date": "2026-12-09T02:59:05+00:00",
-      "title": "Люксовое качество ☘️❣️❣️☘️Размер : 36-37-38-39-40.41 ❣️ ☘️Размер В Размер ❣️☘️ 🌺 цена…",
-      "text": "❣️☘️  СУПЕР РАСПРОДАЖА  ☘️❣️❣️☘️ Люксовое качество  ☘️❣️❣️☘️Размер : 36-37-38-39-40.41 ❣️ ☘️Размер В Размер ❣️☘️     🌺 цена шутучно ： 1600 ₽     ☘️❣️❣️☘️   РЕАЛЬНОЕ ФОТО   ☘️❣️‼️💣ПРЕМИУМ  КАЧЕСТВО 💣‼️        Каждая пара в коробкеБронь можно Наше место 27-10\nМы в Телеграмм:t.me/toptopobuvv\n\nДля заказа пишите:\nhttp://wa.me/79260135050",
-      "priceMin": 1600,
-      "priceMax": 1600,
-      "category": "Кроссовки женские, Кеды женские, Женские ботинки, Лоферы женские, Туфли женские, Сапоги женские, Женские шапки, Мужские шапки, Детские шапки, Шарфы женские, Костюмы, Женские перчатки, Мужские перчатки, Мужские шарфы",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/toptopobuvv_139317.webp",
-      "supplierId": "stall-sadovod-l-27-p-10",
-      "supplierName": "Топ-Топ, женская обувь штучно! 27-10 ТК САДОВОД",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 27 · пав. 10",
-      "placeUnclear": false,
-      "dhash": "f0d8e4e0d2c1e8f8"
-    },
-    {
-      "id": "drz44/71563",
-      "channel": "drz44",
-      "postId": "71563",
-      "post": "https://t.me/drz44/71563",
-      "date": "2026-12-09T02:59:03+00:00",
-      "title": "Получили Новинки Роскошный куртки дублёнка с капюшонами",
-      "text": "Получили Новинки Роскошный куртки дублёнка с капюшонами\nНаполнитель холлофайбер\nРазмеры 44 46 48 50 52 54\nЦена 1200₽",
-      "priceMin": 1200,
-      "priceMax": 1200,
-      "category": "Куртки и пуховики",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71563.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "ded6e292f6d6e6e6"
-    },
-    {
-      "id": "drz44/71560",
-      "channel": "drz44",
-      "postId": "71560",
-      "post": "https://t.me/drz44/71560",
-      "date": "2026-12-09T02:58:03+00:00",
-      "title": "женская двойка.",
-      "text": "Новинка — женская двойка.\nРазмеры : 44,46,48,50,52,54\nТкань — двухнитка\nФабричный Китай.\nЦена — 1200 рублей.",
-      "priceMin": 1200,
-      "priceMax": 1200,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71560.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "584951d2f37352c3"
-    },
-    {
-      "id": "drz44/71557",
-      "channel": "drz44",
-      "postId": "71557",
-      "post": "https://t.me/drz44/71557",
-      "date": "2026-12-09T02:57:02+00:00",
-      "title": "Получили стильные и модные",
-      "text": "𝐍𝐞𝐰 𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐢𝐨𝐧\n\nПолучили стильные и модные  ☀️☀️\nДвойка для зима\nТрёх цветах доступно в нашем бутике 🛍️\n\n✅ Ткань: флис 😍\n✔️ Качество отличное\n☑️ Размер:54 56 58 60 62 64\n💵 Цена: 1200 ₽",
-      "priceMin": 1200,
-      "priceMax": 1200,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_71557.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "32262616b292d3c3"
     }
   ]
 }
