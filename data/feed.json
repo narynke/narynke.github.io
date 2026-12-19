@@ -1,25 +1,124 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T21:49:08.290Z",
+  "updated_at": "2026-12-19T22:49:24.288Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5767,
-    "added": 5,
+    "items": 5770,
+    "added": 4,
     "skippedContra": 34,
     "skippedNoPhoto": 115,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 5,
+    "photosOk": 4,
     "photosFail": 0,
-    "pruned": 9,
+    "pruned": 1,
     "groups": 231,
     "grouped": 710,
-    "withContact": 650,
+    "withContact": 653,
     "priceChanges": 14
   },
   "items": [
+    {
+      "id": "Murad7141/72843",
+      "channel": "Murad7141",
+      "postId": "72843",
+      "post": "https://t.me/Murad7141/72843",
+      "date": "2026-12-19T22:38:37+00:00",
+      "title": "Качество Люкс",
+      "text": "💞Распродажа 💞\n💞Качество Люкс ✅\n💞Натуральная  -замша\n💞Натуральный мех\n💞Размер 36/37/38/38/39/40\n💞Каждая пара в коробке\n💞Цена :1200₽\nАрт:68204740573047449Р\nЗаказы принимаются по\n+79257557141 @Murad5424",
+      "priceMin": 1200,
+      "priceMax": 1200,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/Murad7141_72843.webp",
+      "supplierId": "murad7141",
+      "supplierName": "ОПТОВАЯ обувь для вашего бизнеса ТЦ «Салют», 3-1-14",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "ТЦ «Салют», 3-1-14",
+      "placeUnclear": false,
+      "contact": "Murad5424",
+      "dhash": "1d2763687c64b013"
+    },
+    {
+      "id": "Murad7141/72837",
+      "channel": "Murad7141",
+      "postId": "72837",
+      "post": "https://t.me/Murad7141/72837",
+      "date": "2026-12-19T22:36:45+00:00",
+      "title": "зимние кеды",
+      "text": "Распродажа зимние кеды\nЦена:425₽\nРаз:37/38/38/39/39/40/40/41\n8 пар в коробке\nСезон зима Термо\nНепромокаемый\nАрт:341640473057340473\nЗаказы принимаются по\n+79257557141 @Murad5424",
+      "priceMin": 425,
+      "priceMax": 425,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/Murad7141_72837.webp",
+      "supplierId": "murad7141",
+      "supplierName": "ОПТОВАЯ обувь для вашего бизнеса ТЦ «Салют», 3-1-14",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "ТЦ «Салют», 3-1-14",
+      "placeUnclear": false,
+      "contact": "Murad5424",
+      "dhash": "d939c3cc763b01b3"
+    },
+    {
+      "id": "Murad7141/72828",
+      "channel": "Murad7141",
+      "postId": "72828",
+      "post": "https://t.me/Murad7141/72828",
+      "date": "2026-12-19T22:34:56+00:00",
+      "title": "Мужские зимние кроссовки",
+      "text": "❄️Мужские зимние кроссовки\n❄️Опт:425₽\n❄️Раз:41/41/42/42/43/43/44/45\n❄️8 пар маломерки на один\n❄️Зима Термо\n❄️Качество супер\n❄️Непромокаемый\nАрт:341640373043739472\nЗаказы принимаются по\n+79257557141 @Murad5424",
+      "priceMin": 425,
+      "priceMax": 425,
+      "category": "Обувь",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/Murad7141_72828.webp",
+      "supplierId": "murad7141",
+      "supplierName": "ОПТОВАЯ обувь для вашего бизнеса ТЦ «Салют», 3-1-14",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "ТЦ «Салют», 3-1-14",
+      "placeUnclear": false,
+      "contact": "Murad5424",
+      "dhash": "49696c6ccd4b1e39"
+    },
+    {
+      "id": "koreya0101/107612",
+      "channel": "koreya0101",
+      "postId": "107612",
+      "post": "https://t.me/koreya0101/107612",
+      "date": "2026-12-19T21:39:40+00:00",
+      "title": "Италия",
+      "text": "Италия 🇮🇹🇮🇹🇮🇹\nРубашки вискоза70% шелк30%\nРазмер единый 46/56\nЦена 3100 оптом\nЦена 3600 штук\n\nИталия\n Блузки\nРазмер единый 48/56\nвискоза 70% шелк 30.\n Цена 3100 опт\nЦена 3609 штук\n\n━━━━━━━━━━━━━━\n📞 Телефон: 8 9251162204",
+      "priceMin": 3100,
+      "priceMax": 3609,
+      "category": "Женские кофты",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/koreya0101_107612.webp",
+      "supplierId": "koreya0101",
+      "supplierName": "Корейская женские и Италия место 18 магазин 95",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус М · место 18, магазин 95",
+      "placeUnclear": false,
+      "dhash": "66f4c0d82e34d9c1"
+    },
     {
       "id": "koreya0101/107602",
       "channel": "koreya0101",
@@ -137944,29 +138043,6 @@
       "pavilion": "Корпус Б, 2Д-68",
       "placeUnclear": false,
       "dhash": "71a54933339b2f46"
-    },
-    {
-      "id": "odejdatelegram/56424",
-      "channel": "odejdatelegram",
-      "postId": "56424",
-      "post": "https://t.me/odejdatelegram/56424",
-      "date": "2026-12-11T21:47:01+00:00",
-      "title": "Дубленка просто",
-      "text": "Дубленка просто  💣\nЦена: 999 руб\nРазмер 42 44 46 48 50\nПроизводство Китай 🇨🇳\nКачество люкс👍\nДля заказа\n\n- WhatsApp http://wa.me/+79998674936\nГруппа МАХ\n\nhttps://max.ru/join/QVZA3H0ukqF9Bdw1nUvJAU1eGso2GEVlHz-rny1pk1Yч",
-      "priceMin": 999,
-      "priceMax": 999,
-      "category": "Куртки и пуховики",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/odejdatelegram_56424.webp",
-      "supplierId": "stall-sadovod-k-a-p-2g-02",
-      "supplierName": "Одежда от Илхома | Садовод 2г-02 Корпус А",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А · пав. 2Г-02",
-      "placeUnclear": false,
-      "dhash": "c2c1989ceec1c0cc"
     }
   ]
 }
