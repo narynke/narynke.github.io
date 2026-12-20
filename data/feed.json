@@ -1,25 +1,314 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T03:57:58.282Z",
+  "updated_at": "2026-12-20T04:58:01.076Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5784,
-    "added": 17,
-    "skippedContra": 34,
+    "items": 5790,
+    "added": 12,
+    "skippedContra": 36,
     "skippedNoPhoto": 115,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 17,
+    "photosOk": 12,
     "photosFail": 0,
-    "pruned": 8,
-    "groups": 232,
-    "grouped": 712,
-    "withContact": 653,
+    "pruned": 6,
+    "groups": 231,
+    "grouped": 711,
+    "withContact": 652,
     "priceChanges": 14
   },
   "items": [
+    {
+      "id": "babata00/43822",
+      "channel": "babata00",
+      "postId": "43822",
+      "post": "https://t.me/babata00/43822",
+      "date": "2026-12-20T04:33:21+00:00",
+      "title": "Женская и мужская одежда (джинсы, футболки и… · BABATA | женская и мужская одежда",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Женская и мужская одежда (джинсы, футболки и т.п.)",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/babata00_43822.webp",
+      "supplierId": "babata00",
+      "supplierName": "BABATA | женская и мужская одежда",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Д-68",
+      "placeUnclear": false,
+      "dhash": "b7356e6e7e6c910f"
+    },
+    {
+      "id": "drz44/75536",
+      "channel": "drz44",
+      "postId": "75536",
+      "post": "https://t.me/drz44/75536",
+      "date": "2026-12-20T04:33:04+00:00",
+      "title": "Стильная водолазка из ткани **лапша** — мягкая, удобная и хорошо тянется. Отличный…",
+      "text": "🔥 НОВИНКА 🔥\n\nСтильная водолазка из ткани **лапша** — мягкая, удобная и хорошо тянется. Отличный вариант на каждый день.\n\n📏 Размеры: **42, 44, 46, 48, 50, 52, 54,\n🧵 Ткань: **лапша**\n\n💰 **Цена с выбором — 400 ₽**\n💰 **Цена без выбора — 300 ₽**\n\n✅ Большой выбор размеров\n✅ Удобная посадка\n✅ Подходит для опта и розницы\n\n📩 Заказы принимаем в сообщениях.",
+      "priceMin": 300,
+      "priceMax": 400,
+      "category": "Женская одежда",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/drz44_75536.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "6369694ec6ca6872"
+    },
+    {
+      "id": "kabirovsomon2001/137317",
+      "channel": "kabirovsomon2001",
+      "postId": "137317",
+      "post": "https://t.me/kabirovsomon2001/137317",
+      "date": "2026-12-20T04:31:23+00:00",
+      "title": "джинсы 2026",
+      "text": "✔️Новая коллекция джинсы 2026\n🔥Качество Premium люкс\n⚡️Ткань идёт 98%COTTON 2%стрейч\n💪От фирмы Stefan Ricci\n👍Размер 33,33,34,34,36,36,38,40 в упаковка  ( 10 )штук\n‼️Цена оптом 1999₽\n‼️Цена штучно 2999₽\nОтправка в день заказа 📦 Сдэк, Почта России, Самовывоз и Посредник 🚘\nНаше место линия 22-118-120\nБехруз Кабиров\nМужская одежда оптом и в розницу\nМужская одежда оптом и в розницу",
+      "priceMin": 1999,
+      "priceMax": 2999,
+      "category": "Джинсы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "розница",
+        "упаковка"
+      ],
+      "photo": "assets/feed/kabirovsomon2001_137317.webp",
+      "supplierId": "kabirovsomon2001",
+      "supplierName": "Поставщик мужской одежды 22-118-120",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "22-118-120",
+      "placeUnclear": false,
+      "dhash": "0f69696949c8c849"
+    },
+    {
+      "id": "drz44/75527",
+      "channel": "drz44",
+      "postId": "75527",
+      "post": "https://t.me/drz44/75527",
+      "date": "2026-12-20T04:31:04+00:00",
+      "title": "ЖЕНСКАЯ ДВУСТОРОННЯЯ ДУБЛЁНКА",
+      "text": "🔥 НОВИНКА! ЖЕНСКАЯ ДВУСТОРОННЯЯ ДУБЛЁНКА\nСтильная, тёплая и невероятно эффектная модель для холодного сезона!\n😍 Два образа в одной дублёнке — носите на любую сторону и меняйте стиль под настроение!\n✨ Объёмный капюшон с мягким мехом\n✨ Красивый фактурный рисунок\n✨ Удобная застёжка на молнии\n✨ Практичные карманы\n✨ Элегантный крой\n✨ Отлично сочетается с любой       одеждой\n\nРазмер +6 (42-48) (44-50) (46-52) (48-54) (50-56) (\n\n     Цена 1900₽\n❄️ Идеальное сочетание тепла, комфорта и женственности!\n❤️ Выглядит дорого и стильно!",
+      "priceMin": 1900,
+      "priceMax": 1900,
+      "category": "Куртки и пуховики",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_75527.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "64d4da81a1d9d9c3"
+    },
+    {
+      "id": "drz44/75525",
+      "channel": "drz44",
+      "postId": "75525",
+      "post": "https://t.me/drz44/75525",
+      "date": "2026-12-20T04:30:03+00:00",
+      "title": "ПОЛУЧИЛИ Шикарный Мужской Костюм Двойка",
+      "text": "ПОЛУЧИЛИ Шикарный Мужской Костюм Двойка\nТкань Двухстороння Флис\nЦена 1300 ₽\nРазмеры 48 50 52 54\nРазмеры в Размерь Идут",
+      "priceMin": 1300,
+      "priceMax": 1300,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_75525.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "8169498923b29a99"
+    },
+    {
+      "id": "kabirovsomon2001/137310",
+      "channel": "kabirovsomon2001",
+      "postId": "137310",
+      "post": "https://t.me/kabirovsomon2001/137310",
+      "date": "2026-12-20T04:29:43+00:00",
+      "title": "Легендарные джинсы",
+      "text": "Легендарные джинсы\nкачество Premium люкс\nОт фирмы Armani\nРазмеры: 33,34,36,38,40\nЦена оптом 2000₽\nЦена в розницу 2999₽\nПриходи скорее и забери свою вещь по выгодной цене 💰\nМужская одежда оптом и в розницу",
+      "priceMin": 2000,
+      "priceMax": 2999,
+      "category": "Джинсы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "розница"
+      ],
+      "photo": "assets/feed/kabirovsomon2001_137310.webp",
+      "supplierId": "kabirovsomon2001",
+      "supplierName": "Поставщик мужской одежды 22-118-120",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "22-118-120",
+      "placeUnclear": false,
+      "dhash": "bf1fcfcd69731f7f"
+    },
+    {
+      "id": "drz44/75521",
+      "channel": "drz44",
+      "postId": "75521",
+      "post": "https://t.me/drz44/75521",
+      "date": "2026-12-20T04:29:02+00:00",
+      "title": "Получил шикарные Дувойка 500₽",
+      "text": "Получил шикарные Дувойка 500₽\nКачество хорошо\nТкань Крепун +Люрекс\nРазмер (44-46)(48-50)\nЦена 500₽\nЦвет без вибр\nДобавить пожалуйста группа",
+      "priceMin": 500,
+      "priceMax": 500,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_75521.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "323365312361e1d1"
+    },
+    {
+      "id": "p1nk_fur/2061",
+      "channel": "p1nk_fur",
+      "postId": "2061",
+      "post": "https://t.me/p1nk_fur/2061",
+      "date": "2026-12-20T04:04:27+00:00",
+      "title": "Верхняя одежда, меха · Женская верхняя одежда шубы пальто куртки дубленки ОПТ 15 линия - павильоны 86–88 16 линия- павильон 85",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Верхняя одежда, меха",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/p1nk_fur_2061.webp",
+      "supplierId": "p1nk_fur",
+      "supplierName": "Женская верхняя одежда шубы пальто куртки дубленки ОПТ 15 линия - павильоны 86–88 16 линия- павильон 85",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "15 линия - павильоны 86–88 16 линия- павильон 85",
+      "placeUnclear": false,
+      "dhash": "51eaea2b21b5b574"
+    },
+    {
+      "id": "p1nk_fur/2060",
+      "channel": "p1nk_fur",
+      "postId": "2060",
+      "post": "https://t.me/p1nk_fur/2060",
+      "date": "2026-12-20T04:04:27+00:00",
+      "title": "Верхняя одежда, меха · Женская верхняя одежда шубы пальто куртки дубленки ОПТ 15 линия - павильоны 86–88 16 линия- павильон 85",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Верхняя одежда, меха",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/p1nk_fur_2060.webp",
+      "supplierId": "p1nk_fur",
+      "supplierName": "Женская верхняя одежда шубы пальто куртки дубленки ОПТ 15 линия - павильоны 86–88 16 линия- павильон 85",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "15 линия - павильоны 86–88 16 линия- павильон 85",
+      "placeUnclear": false,
+      "dhash": "375b2b374baf2f3b"
+    },
+    {
+      "id": "baisrshop0093/54915",
+      "channel": "baisrshop0093",
+      "postId": "54915",
+      "post": "https://t.me/baisrshop0093/54915",
+      "date": "2026-12-20T03:56:19+00:00",
+      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/baisrshop0093_54915.webp",
+      "supplierId": "baisrshop0093",
+      "supplierName": "Поставщик сумок Basir shop 23-33",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "23-33",
+      "placeUnclear": false,
+      "dhash": "b5959595153b7967"
+    },
+    {
+      "id": "safar_shop/157912",
+      "channel": "safar_shop",
+      "postId": "157912",
+      "post": "https://t.me/safar_shop/157912",
+      "date": "2026-12-20T03:56:05+00:00",
+      "title": "Это та самая топовая кофта для тебя! Будь яркой и стильной в трендовом свитере с…",
+      "text": "༻𖦹𝐂𝐎𝐋𝐋𝐄𝐂𝐓𝐈𝐎𝐍𖦹 𖦹𝐂𝐎𝐋𝐋𝐄𝐂𝐓𝐈𝐎𝐍𖦹༺\nЭто та самая топовая кофта для тебя! Будь яркой и стильной в трендовом свитере с необычным кроем! Добавит образу изюминку, а расклешенные рукава придают кофте шарм и изящество! Сияй вместе с нами!\n\n𖦹༺ Размер единый 42/48\n༻𖦹 Стильные цвета сезона\n𖦹༺ Ткань лапша паллистер в качестве LuX⚜️\n༻𖦹 Длина свитера-58 см\n\nЦена 1500₽\nТовар на точке Корпус Б 2Б-42\n💬 Заказ:\n💬Telegram | 💬 WA | 💬MAX",
+      "priceMin": 1500,
+      "priceMax": 1500,
+      "category": "Женские куртки, Костюмы, Женские кофты, Женские брюки, Спортивные костюмы женские, Женские кардиганы, Дубленки женские",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/safar_shop_157912.webp",
+      "supplierId": "stall-sadovod-k-b-p-2b-42",
+      "supplierName": "Рынок Садовод Safar shop корпус Б 2Б-42",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б · пав. 2Б-42",
+      "placeUnclear": false,
+      "dhash": "b02f49d0d0d0cc8e"
+    },
+    {
+      "id": "Azizovsher/66115",
+      "channel": "Azizovsher",
+      "postId": "66115",
+      "post": "https://t.me/Azizovsher/66115",
+      "date": "2026-12-20T03:52:39+00:00",
+      "title": "TREND DROP ZARA| Полупрозрачный лонгслив из 100% кашемира",
+      "text": "🔥 TREND DROP ZARA| Полупрозрачный лонгслив из 100% кашемира 😍\n\nНежность, которую хочется носить каждый день. Полупрозрачный лонгслив из 100 % шерсть — это про тактильное удовольствие и лёгкую интригу в образе.\n\nРазмеры: One-size (42–48)\nЦена штучно 1000₽ опт 900₽\n\n📍 Где найти: ТЦ «Садовод», Корпус А 2В-07\n\nДля заказа\n\nПо заказам/вопросам: ✍🏻@umar_style",
+      "priceMin": 900,
+      "priceMax": 1000,
+      "category": "Мужская одежда: платья, женские костюмы, мужские костюмы, женские кофты, мужские рубашки и т.д",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/Azizovsher_66115.webp",
+      "supplierId": "azizovsher",
+      "supplierName": "Поставщик женской и мужской одежды ТЦ корпус А, место 2В-07",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "ТЦ корпус А, место 2В-07",
+      "placeUnclear": false,
+      "contact": "umar_style",
+      "dhash": "f7d9c9e9f2b068c8",
+      "grp": "Azizovsher/66115"
+    },
     {
       "id": "ptg82/147325",
       "channel": "ptg82",
@@ -7307,7 +7596,7 @@
       "pavilion": "Корпус Б, 2Д-28",
       "placeUnclear": false,
       "dhash": "ffd9cd9f89946ccc",
-      "grp": "Erkin2021/34647"
+      "grp": "Azizovsher/66115"
     },
     {
       "id": "odezhda_opt_kanal/24746",
@@ -65189,7 +65478,7 @@
       "placeUnclear": false,
       "contact": "anis_shop93",
       "dhash": "ecc9f138e8a8b1b2",
-      "grp": "Erkin2021/34647"
+      "grp": "Azizovsher/66115"
     },
     {
       "id": "emperio2g39/7219",
@@ -65764,7 +66053,7 @@
       "pavilion": "Корпус А, 2Г-06",
       "placeUnclear": false,
       "dhash": "ecc9f138e8a8b1b2",
-      "grp": "Erkin2021/34647"
+      "grp": "Azizovsher/66115"
     },
     {
       "id": "elitnie_parfum/18644",
@@ -96548,7 +96837,7 @@
       "placeUnclear": false,
       "contact": "Erkin2019",
       "dhash": "f7d9c9e9f2b068c8",
-      "grp": "Erkin2021/34647"
+      "grp": "Azizovsher/66115"
     },
     {
       "id": "amarmirzoev/10505",
@@ -108560,8 +108849,7 @@
       ],
       "pavilion": "Корпус А · пав. 2-2-13",
       "placeUnclear": false,
-      "dhash": "393924e464e54746",
-      "grp": "deluxeanis/23625"
+      "dhash": "393924e464e54746"
     },
     {
       "id": "WomenSadavod/243218",
@@ -119204,7 +119492,7 @@
       "pavilion": "Корпус Б, 2Г-62",
       "placeUnclear": false,
       "dhash": "f7d9c9e9f2b068c8",
-      "grp": "Erkin2021/34647"
+      "grp": "Azizovsher/66115"
     },
     {
       "id": "Khojamkulov_G88/143067",
@@ -127387,7 +127675,7 @@
       "pavilion": "Корпус Б, 2а-39",
       "placeUnclear": false,
       "dhash": "f7d9c9e9f2b068c8",
-      "grp": "Erkin2021/34647"
+      "grp": "Azizovsher/66115"
     },
     {
       "id": "Aklidi/8630",
@@ -138240,151 +138528,6 @@
       "pavilion": "Линия 24 · пав. 66",
       "placeUnclear": false,
       "dhash": "2d0c4a080d199db3"
-    },
-    {
-      "id": "SHOHIN_SH/84438",
-      "channel": "SHOHIN_SH",
-      "postId": "84438",
-      "post": "https://t.me/SHOHIN_SH/84438",
-      "date": "2026-12-12T04:27:36+00:00",
-      "title": "Осенний уют",
-      "text": "🍁Осенний уют🍁\n\nКардиган на замке Ozersize🤩 шерсть 100% LuX Chinese 🇨🇳\nСерый Молочный Графит\n\nРазмеры : единый 42-48\nЦена -1600₽\n\n👉 Условия работы\nУ меня нет помощников, я не пишу первым в ЛС. Остерегайтесь мошенников!\nДля связи и оформления заказа:\n📞 WhatsApp: +7(926)-369-58-98\nЗаказы и вопросы: @Shoh1990",
-      "priceMin": 1600,
-      "priceMax": 1600,
-      "category": "Женская одежда: женскую одежду, платья, костюмы, брюки, блузки, майки, пиджаки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/SHOHIN_SH_84438.webp",
-      "supplierId": "shohin_sh",
-      "supplierName": "Поставщик женской одежды MARIAM style Корпус А, 2В-29А",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 2В-29А",
-      "placeUnclear": true,
-      "contact": "Shoh1990",
-      "dhash": "c85873637b727270"
-    },
-    {
-      "id": "cebrayilovkenan/32805",
-      "channel": "cebrayilovkenan",
-      "postId": "32805",
-      "post": "https://t.me/cebrayilovkenan/32805",
-      "date": "2026-12-12T04:19:46+00:00",
-      "title": "Получили новинку",
-      "text": "Получили новинку\nЗима ❄️ - 25\nДлина 75 см\nРазмеры  42 44 46 48 50 52\nЦена штучно 5500\nОпт 4500\nОтправка любыми транспортными компаниями\nПочта , сдек , пек , тк салют и так далее\nКорпус Б ,2 этаж , линия Д , павильон 37 ❤️",
-      "priceMin": 4500,
-      "priceMax": 5500,
-      "category": "Женские пальто",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/cebrayilovkenan_32805.webp",
-      "supplierId": "cebrayilovkenan",
-      "supplierName": "Balance | Б-2Д-37 | Стильная одежда",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Д · пав. 2Д-37",
-      "placeUnclear": false,
-      "dhash": "31a1c86cc2e2e1c0"
-    },
-    {
-      "id": "deluxeanis/23625",
-      "channel": "deluxeanis",
-      "postId": "23625",
-      "post": "https://t.me/deluxeanis/23625",
-      "date": "2026-12-12T04:11:42+00:00",
-      "title": "Короткая зимняя куртка с объёмным искусственным мехом — стильная и тёплая модель на…",
-      "text": "Короткая зимняя куртка с объёмным искусственным мехом — стильная и тёплая модель на каждый день. Наполнитель синтепон, удобные карманы, застёжка-молния и кнопки.\n\nРазмеры: M, L, XL 42,44,46,48\n\nЦена: 2500 ₽\n\nВ наличии в чёрном и шоколадном цвете.   Если у вас есть вопросы или вы хотите сделать заказ, пишите только сюда:    @anis_shop93 Я с удовольствием помогу вам! 😀 и реаксия не забуде поставит заранее спасибо ❤️",
-      "priceMin": 2500,
-      "priceMax": 2500,
-      "category": "Куртки и пуховики",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/deluxeanis_23625.webp",
-      "supplierId": "deluxeanis",
-      "supplierName": "Поставщик женской одежды ANIS корпус а, 2А-11",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "корпус а, 2А-11",
-      "placeUnclear": false,
-      "contact": "anis_shop93",
-      "dhash": "e0706444cc8cc8b3",
-      "grp": "deluxeanis/23625"
-    },
-    {
-      "id": "drz44/72679",
-      "channel": "drz44",
-      "postId": "72679",
-      "post": "https://t.me/drz44/72679",
-      "date": "2026-12-12T04:08:02+00:00",
-      "title": "ШИКАРНАЯ НОВИНКА!",
-      "text": "🔥 ШИКАРНАЯ НОВИНКА! 🔥\n\n😍 Женский тёплый костюм-тройка\n✨ Жилет с капюшоном + свитшот + брюки\n🧸 Ткань: тёплый флис\n📏 Размеры: 44–46, 46–48, 50–52, 54–56\n💰 Цена: всего 1400₽\n\n❤️ Стильно, тепло и комфортно!",
-      "priceMin": 1400,
-      "priceMax": 1400,
-      "category": "Штаны и джоггеры",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_72679.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "8ce6e6e6e66666c6"
-    },
-    {
-      "id": "sadovod26_46/6511",
-      "channel": "sadovod26_46",
-      "postId": "6511",
-      "post": "https://t.me/sadovod26_46/6511",
-      "date": "2026-12-12T04:03:04+00:00",
-      "title": "¯️Детский плюшевый плед",
-      "text": "_(ツ)_/¯️Детский плюшевый плед\n(◕‿◕✿)️двусторонний\n(~˘▾˘)~️размер 110/125\n｡･:*:･ﾟ’☆расцветки как на фото\n٩(๑･ิᴗ･ิ)۶️Теплый, супер мягкий , приятный к телу\n٩(๑❛ᴗ❛๑)۶️цена опт от 3-х шт по 600₽\nОт 5 шт 550₽\n~(˘▾˘~)️цена штучно 800₽\nРасцветок очень много✅",
-      "priceMin": 550,
-      "priceMax": 800,
-      "category": "Детская одежда",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/sadovod26_46_6511.webp",
-      "supplierId": "sadovod26_46",
-      "supplierName": "Акулёнок | Одежда для новорожденных ТК «Садовод»",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 25 · пав. 6",
-      "placeUnclear": true,
-      "dhash": "111399490b130000"
-    },
-    {
-      "id": "baisrshop0093/54276",
-      "channel": "baisrshop0093",
-      "postId": "54276",
-      "post": "https://t.me/baisrshop0093/54276",
-      "date": "2026-12-12T04:00:20+00:00",
-      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/baisrshop0093_54276.webp",
-      "supplierId": "baisrshop0093",
-      "supplierName": "Поставщик сумок Basir shop 23-33",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "23-33",
-      "placeUnclear": false,
-      "dhash": "dd6ec8c4e070b319"
     }
   ]
 }
