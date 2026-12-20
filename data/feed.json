@@ -1,25 +1,138 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T21:11:13.878Z",
+  "updated_at": "2026-12-20T22:03:58.234Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
     "items": 5861,
-    "added": 16,
+    "added": 4,
     "skippedContra": 26,
     "skippedNoPhoto": 119,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 16,
+    "photosOk": 4,
     "photosFail": 0,
-    "pruned": 30,
+    "pruned": 4,
     "groups": 244,
     "grouped": 769,
     "withContact": 633,
-    "priceChanges": 18
+    "priceChanges": 19
   },
   "items": [
+    {
+      "id": "koreya0101/107734",
+      "channel": "koreya0101",
+      "postId": "107734",
+      "post": "https://t.me/koreya0101/107734",
+      "date": "2026-12-20T21:52:42+00:00",
+      "title": "Юбка",
+      "text": "Юбка\nПр-во Италия 🇮🇹\nР-р оверсайз 42-52\nЦена 2600 оптом\nЦена 3100 штук",
+      "priceMin": 2600,
+      "priceMax": 3100,
+      "category": "Женские кофты",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/koreya0101_107734.webp",
+      "supplierId": "koreya0101",
+      "supplierName": "Корейская женские и Италия место 18 магазин 95",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус М · место 18, магазин 95",
+      "placeUnclear": false,
+      "dhash": "e0cacacacacaeaea"
+    },
+    {
+      "id": "ptg82/147363",
+      "channel": "ptg82",
+      "postId": "147363",
+      "post": "https://t.me/ptg82/147363",
+      "date": "2026-12-20T21:35:42+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456467436",
+      "text": "Видеообзор: https://vk.com/video-224338143_456467436\nЦена штучно: 350руб\nЦена оптом: 300руб (упак. 10шт=3000руб)\nЧасы, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 300,
+      "priceMax": 3000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_147363.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "0343430f3e04c002"
+    },
+    {
+      "id": "ptg82/147356",
+      "channel": "ptg82",
+      "postId": "147356",
+      "post": "https://t.me/ptg82/147356",
+      "date": "2026-12-20T21:35:30+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456467438",
+      "text": "Видеообзор: https://vk.com/video-224338143_456467438\n\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, кожа\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_147356.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "2281c662f3380e63",
+      "prevPrice": 200,
+      "priceHist": [
+        [
+          "2026-12-12T09:45",
+          200
+        ],
+        [
+          "2026-12-20T21:35",
+          180
+        ]
+      ]
+    },
+    {
+      "id": "ptg82/147349",
+      "channel": "ptg82",
+      "postId": "147349",
+      "post": "https://t.me/ptg82/147349",
+      "date": "2026-12-20T21:35:19+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 500руб\nЦена оптом: 450руб (упак. 10шт=4500руб)\nЧасы для мужчин, металл\nчасы набор новый\nНабор мужской: 2в 1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:42мм\nРазмер ширина ремешки:22мм",
+      "priceMin": 450,
+      "priceMax": 4500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_147349.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "d818b899c9ccd4e0"
+    },
     {
       "id": "mujoydin/9260",
       "channel": "mujoydin",
@@ -140254,104 +140367,6 @@
       "pavilion": "Корпус А, 2Б-65",
       "placeUnclear": false,
       "dhash": "4ab8888c2a9280ec"
-    },
-    {
-      "id": "ptg82/146419",
-      "channel": "ptg82",
-      "postId": "146419",
-      "post": "https://t.me/ptg82/146419",
-      "date": "2026-12-12T21:34:14+00:00",
-      "title": "Видеообзор: https://vk.com/video-224338143_456462690",
-      "text": "Видеообзор: https://vk.com/video-224338143_456462690\nЦена штучно: 1000руб\nЦена оптом: 900руб (упак. 10шт=9000руб)\nЧасы для мужчин, металл\nДоп. опция водостойкость\nТелеграмм: https://t.me/ptg82\nЗаказ по номеру телефона: 7 (999) 663-33-78",
-      "priceMin": 900,
-      "priceMax": 9000,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_146419.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "b2b269696971b270"
-    },
-    {
-      "id": "ptg82/146410",
-      "channel": "ptg82",
-      "postId": "146410",
-      "post": "https://t.me/ptg82/146410",
-      "date": "2026-12-12T21:34:03+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб\nЧасы, эко-кожа\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:20-28мм\nРазмер ширина ремешки:0,8см",
-      "priceMin": 180,
-      "priceMax": 200,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_146410.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "8f9faf65a6b292d9"
-    },
-    {
-      "id": "ptg82/146401",
-      "channel": "ptg82",
-      "postId": "146401",
-      "post": "https://t.me/ptg82/146401",
-      "date": "2026-12-12T21:33:49+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона: 7 (999) 663-33-78",
-      "priceMin": 180,
-      "priceMax": 1800,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_146401.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "d7cbecb692caecf8"
-    },
-    {
-      "id": "sadovod123/101573",
-      "channel": "sadovod123",
-      "postId": "101573",
-      "post": "https://t.me/sadovod123/101573",
-      "date": "2026-12-12T21:22:16+00:00",
-      "title": "Повтор",
-      "text": "Повтор 😍😍😍\n\nВоууу те самые базовые топовые кашемировые кардиганчики лютом исполнении уже ждут вас в нашем бутике успейте их приобрести  ведь количество сильно ограничено Не пропустите свой шанс быть счастливой ведь это такой кайф их носить\n\nРазмеры:42:48 One size\nФабричный Гуанчжоу\nМатериал кашемир пушистик\nЦена 1500₽",
-      "priceMin": 1500,
-      "priceMax": 1500,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/sadovod123_101573.webp",
-      "supplierId": "sadovod123",
-      "supplierName": "Магазин качественной современной женской одежды «МОНРО» Корпус Б, 2а-39",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 2а-39",
-      "placeUnclear": false,
-      "dhash": "e2e3848e12132727"
     }
   ]
 }
