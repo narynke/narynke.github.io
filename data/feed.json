@@ -1,25 +1,195 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T23:57:08.795Z",
+  "updated_at": "2026-12-21T01:45:14.809Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5856,
-    "added": 0,
+    "items": 5860,
+    "added": 7,
     "skippedContra": 26,
-    "skippedNoPhoto": 119,
+    "skippedNoPhoto": 120,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 0,
+    "photosOk": 7,
     "photosFail": 0,
-    "pruned": 8,
+    "pruned": 3,
     "groups": 244,
     "grouped": 769,
     "withContact": 633,
     "priceChanges": 19
   },
   "items": [
+    {
+      "id": "yamindukhi/9969",
+      "channel": "yamindukhi",
+      "postId": "9969",
+      "post": "https://t.me/yamindukhi/9969",
+      "date": "2026-12-21T01:23:34+00:00",
+      "title": "Love Don't Be Shy By Kilian — это аромат для женщин, он принадлежит к группе восточные…",
+      "text": "Love Don't Be Shy By Kilian — это аромат для женщин, он принадлежит к группе восточные гурманские. Love Don't Be Shy выпущен в 2007 году. Парфюмер: Calice Becker. Верхние ноты: Нероли, Бергамот, Розовый перец и Кориандр; средние ноты: Цветок апельсина, Жимолость, Жасмин, Маршмеллоу, Ирис и Роза; базовые ноты: Сахар, Ваниль, Карамель, Мускус, Цибетин и Лабданум\n\nЦена 1200 Р\nЦена в розницу 1800₽\n\nАроматы на любой вкус: мужские, женские, унисекс 🌸\nЗаказывайте в нашем боте\nСамовывоз: Садовод, корп. А, пав. 2Г-54\nДоставка по всей России и СНГ, опт и в розницу\nWhatsApи:+79998092797",
+      "priceMin": 1200,
+      "priceMax": 1800,
+      "category": "Косметика и парфюмерия",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "розница"
+      ],
+      "photo": "assets/feed/yamindukhi_9969.webp",
+      "supplierId": "yamindukhi",
+      "supplierName": "Мужской и женский парфюм корпус А, 2Г-54",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "корпус А, 2Г-54",
+      "placeUnclear": false,
+      "dhash": "18bb933a32129cad"
+    },
+    {
+      "id": "ptg82/147390",
+      "channel": "ptg82",
+      "postId": "147390",
+      "post": "https://t.me/ptg82/147390",
+      "date": "2026-12-21T01:11:57+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 250руб\nЦена оптом: 200руб (упак. 10шт=2000руб)\nЧасы, силикон\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:3.2мм\nРазмер ширина ремешки:16мм",
+      "priceMin": 200,
+      "priceMax": 2000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_147390.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "0164e4526179b0a0"
+    },
+    {
+      "id": "ptg82/147381",
+      "channel": "ptg82",
+      "postId": "147381",
+      "post": "https://t.me/ptg82/147381",
+      "date": "2026-12-21T01:11:38+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_147381.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "8eebedd472727931"
+    },
+    {
+      "id": "ptg82/147372",
+      "channel": "ptg82",
+      "postId": "147372",
+      "post": "https://t.me/ptg82/147372",
+      "date": "2026-12-21T01:11:20+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1000руб\nЦена оптом: 950руб (упак. 10шт=9500руб)\nЧасы, металл\nчасы набор новый\nНабор женский : 2 в1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:40мм\nРазмер ширина ремешки:20мм",
+      "priceMin": 950,
+      "priceMax": 9500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_147372.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "99d949e960a485e2"
+    },
+    {
+      "id": "optomobuvrr/163061",
+      "channel": "optomobuvrr",
+      "postId": "163061",
+      "post": "https://t.me/optomobuvrr/163061",
+      "date": "2026-12-21T00:59:47+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_163061.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "6170f2c4e89a1d60"
+    },
+    {
+      "id": "optomobuvrr/163051",
+      "channel": "optomobuvrr",
+      "postId": "163051",
+      "post": "https://t.me/optomobuvrr/163051",
+      "date": "2026-12-21T00:59:36+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_163051.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "0c9c74c294d062ad"
+    },
+    {
+      "id": "optomobuvrr/163046",
+      "channel": "optomobuvrr",
+      "postId": "163046",
+      "post": "https://t.me/optomobuvrr/163046",
+      "date": "2026-12-21T00:59:13+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_163046.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "b771fc6d72b036f8"
+    },
     {
       "id": "koreya0101/107742",
       "channel": "koreya0101",
@@ -140169,82 +140339,6 @@
       "pavilion": "Салют: 3-1-21",
       "placeUnclear": false,
       "dhash": "cec0a191d8e0e0bc"
-    },
-    {
-      "id": "ptg82/146439",
-      "channel": "ptg82",
-      "postId": "146439",
-      "post": "https://t.me/ptg82/146439",
-      "date": "2026-12-13T01:09:54+00:00",
-      "title": "Видеообзор: https://vk.com/video-224338143_456467438",
-      "text": "Видеообзор: https://vk.com/video-224338143_456467438\nЦена штучно: 250руб\nЦена оптом: 200руб (упак. 10шт=2000руб)\nЧасы, кожа\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
-      "priceMin": 200,
-      "priceMax": 2000,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/ptg82_146439.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "80c274bbce331906"
-    },
-    {
-      "id": "ptg82/146432",
-      "channel": "ptg82",
-      "postId": "146432",
-      "post": "https://t.me/ptg82/146432",
-      "date": "2026-12-13T01:09:42+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 800руб\nЦена оптом: 750руб (упак. 10шт=7500руб)\nЧасы, металл\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:31мм\nРазмер ширина ремешки:16мм",
-      "priceMin": 750,
-      "priceMax": 7500,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_146432.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "1e80f2f2727169e2"
-    },
-    {
-      "id": "ptg82/146425",
-      "channel": "ptg82",
-      "postId": "146425",
-      "post": "https://t.me/ptg82/146425",
-      "date": "2026-12-13T01:09:26+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 500руб\nЦена оптом: 450руб (упак. 10шт=4500руб)\nЧасы для мужчин, металл\nчасы набор новый\nНабор мужской: 2в 1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:42мм\nРазмер ширина ремешки:22мм",
-      "priceMin": 450,
-      "priceMax": 4500,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_146425.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "e88898d9e8646c70"
     }
   ]
 }
