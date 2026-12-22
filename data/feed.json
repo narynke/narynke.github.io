@@ -1,25 +1,169 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:53:31.623Z",
+  "updated_at": "2026-12-22T01:15:09.353Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5855,
-    "added": 1,
+    "items": 5859,
+    "added": 6,
     "skippedContra": 43,
-    "skippedNoPhoto": 114,
+    "skippedNoPhoto": 113,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 1,
+    "photosOk": 6,
     "photosFail": 0,
-    "pruned": 5,
+    "pruned": 2,
     "groups": 236,
     "grouped": 743,
     "withContact": 624,
     "priceChanges": 22
   },
   "items": [
+    {
+      "id": "ptg82/147508",
+      "channel": "ptg82",
+      "postId": "147508",
+      "post": "https://t.me/ptg82/147508",
+      "date": "2026-12-22T01:08:20+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 250руб\nЦена оптом: 200руб (упак. 10шт=2000руб)\nЧасы, силикон\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:3.2мм\nРазмер ширина ремешки:16мм",
+      "priceMin": 200,
+      "priceMax": 2000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_147508.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "0930624a69b9b0a0"
+    },
+    {
+      "id": "ptg82/147499",
+      "channel": "ptg82",
+      "postId": "147499",
+      "post": "https://t.me/ptg82/147499",
+      "date": "2026-12-22T01:08:05+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_147499.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "9ef8f24d4df5f189"
+    },
+    {
+      "id": "ptg82/147490",
+      "channel": "ptg82",
+      "postId": "147490",
+      "post": "https://t.me/ptg82/147490",
+      "date": "2026-12-22T01:07:50+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1000руб\nЦена оптом: 950руб (упак. 10шт=9500руб)\nЧасы, металл\nчасы набор новый\nНабор женский : 2 в1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:40мм\nРазмер ширина ремешки:20мм",
+      "priceMin": 950,
+      "priceMax": 9500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_147490.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "045c8c8c8696b4e0"
+    },
+    {
+      "id": "optomobuvrr/163182",
+      "channel": "optomobuvrr",
+      "postId": "163182",
+      "post": "https://t.me/optomobuvrr/163182",
+      "date": "2026-12-22T00:58:53+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_163182.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "da19e56f723a8ff3"
+    },
+    {
+      "id": "optomobuvrr/163172",
+      "channel": "optomobuvrr",
+      "postId": "163172",
+      "post": "https://t.me/optomobuvrr/163172",
+      "date": "2026-12-22T00:58:53+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_163172.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "c6e2395b0dc7311c"
+    },
+    {
+      "id": "optomobuvrr/163167",
+      "channel": "optomobuvrr",
+      "postId": "163167",
+      "post": "https://t.me/optomobuvrr/163167",
+      "date": "2026-12-22T00:58:36+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_163167.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "3d7373c3c1e97317"
+    },
     {
       "id": "yamindukhi/9972",
       "channel": "yamindukhi",
@@ -140150,52 +140294,6 @@
       "pavilion": "Линия 27 · пав. 10",
       "placeUnclear": false,
       "dhash": "6c68696060b2f0f0"
-    },
-    {
-      "id": "boryamirzoev/27953",
-      "channel": "boryamirzoev",
-      "postId": "27953",
-      "post": "https://t.me/boryamirzoev/27953",
-      "date": "2026-12-14T00:36:01+00:00",
-      "title": "подушка тесто \"Облачко\" в двух размерах !!",
-      "text": "В наличии подушка тесто \"Облачко\" в двух размерах !!\n\nКачество ткани хлопок\n\nНаполнитель в подушке: микрогель 60% - шёлк  40%\nЧехол: люкс сатин\nПлотность: 100тс\n\nПодушка: 50/70см - пара (2шт) - 2800р\nПодушка: 70/70см - пара (2шт) - 3500р\n\nМы бронируем товар 🤝🫶\nНаш место корпус А линии 2Б-65 павильон!\n\nКому нужно товар через посредника пожалуйста бронируйте заранее !!!\n\nОтправка от 1 штука через всем транспортными компаниями!!\nДля быстрого ответа пишите нам\n+79267373757",
-      "priceMin": 2800,
-      "priceMax": 3500,
-      "category": "Текстиль для дома: постельное белье, покрывала, полотенца, пледы, простыни на резинке, шторы",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/boryamirzoev_27953.webp",
-      "supplierId": "boryamirzoev",
-      "supplierName": "Поставщик текстиля Боря Корпус А, 2Б-65",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 2Б-65",
-      "placeUnclear": false,
-      "dhash": "dce1dc9faf0f6634"
-    },
-    {
-      "id": "toptopobuvv/139442",
-      "channel": "toptopobuvv",
-      "postId": "139442",
-      "post": "https://t.me/toptopobuvv/139442",
-      "date": "2026-12-14T00:05:09+00:00",
-      "title": "НОВАЯ ПОСТУПЛЕНИЕ сапоги в тренде❣️☘️ Люксовое качество ☘️❣️🌹🌹. Высота каблука 5-6 см…",
-      "text": "❣️☘️‼️НОВАЯ ПОСТУПЛЕНИЕ  сапоги в тренде❣️☘️ Люксовое качество  ☘️❣️🌹🌹. Высота каблука 5-6 см ❣️☘️Размер : 36,37,38,39,40❣️☘️      цена ： 2700 ₽      ☘️❣️❣️☘️   РЕАЛЬНОЕ ФОТО   ☘️❣️❣️☘️    Размер В Размер   ☘️❣️✅ орг коробок Бронь можноНаше место 27-10\n\nДля заказа пишите:\nhttp://wa.me/79260135050",
-      "priceMin": 2700,
-      "priceMax": 2700,
-      "category": "Обувь",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/toptopobuvv_139442.webp",
-      "supplierId": "stall-sadovod-l-27-p-10",
-      "supplierName": "Топ-Топ, женская обувь штучно! 27-10 ТК САДОВОД",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 27 · пав. 10",
-      "placeUnclear": false,
-      "dhash": "005e2e2464e4f000"
     }
   ]
 }
