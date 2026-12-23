@@ -1,25 +1,49 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T21:56:24.351Z",
+  "updated_at": "2026-12-23T22:57:24.897Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5881,
-    "added": 12,
+    "items": 5879,
+    "added": 1,
     "skippedContra": 46,
     "skippedNoPhoto": 121,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 12,
+    "photosOk": 1,
     "photosFail": 0,
-    "pruned": 6,
+    "pruned": 3,
     "groups": 232,
     "grouped": 700,
-    "withContact": 633,
+    "withContact": 634,
     "priceChanges": 29
   },
   "items": [
+    {
+      "id": "Azizovsher/66272",
+      "channel": "Azizovsher",
+      "postId": "66272",
+      "post": "https://t.me/Azizovsher/66272",
+      "date": "2026-12-23T21:55:45+00:00",
+      "title": "Длинное пальто - это всегда про шик и люкс!",
+      "text": "Длинное пальто - это всегда про шик и люкс!\nНевероятно красивое пальто-двойка для самых эстетичных образов! В комплекте жилет-безрукавка с высоким воротом для большего тепла!\nРазмер : 42-48 единый\nЦена : 4800₽ за шт; 4*4500₽\n——————————————-\n\nНаша группа в МАХ💬\nПодписаться!\n\nПо заказам/вопросам: ✍🏻@umar_style\n\n🚚 Отправка по всей России! Яндекс Go, СДЭК, Почта",
+      "priceMin": 4500,
+      "priceMax": 4800,
+      "category": "Куртки и пуховики",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/Azizovsher_66272.webp",
+      "supplierId": "azizovsher",
+      "supplierName": "Поставщик женской и мужской одежды ТЦ корпус А, место 2В-07",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "ТЦ корпус А, место 2В-07",
+      "placeUnclear": false,
+      "contact": "umar_style",
+      "dhash": "b6a464f4c8c8e9e9"
+    },
     {
       "id": "husniddin2b08kb/120498",
       "channel": "husniddin2b08kb",
@@ -140813,81 +140837,6 @@
       "pavilion": "Салют: 3-1-21",
       "placeUnclear": false,
       "dhash": "a32df1d0c89838dc"
-    },
-    {
-      "id": "parfum_optom_sodovod/56738",
-      "channel": "parfum_optom_sodovod",
-      "postId": "56738",
-      "post": "https://t.me/parfum_optom_sodovod/56738",
-      "date": "2026-12-15T22:13:34+00:00",
-      "title": "Подарочные наборы для ухода за телом",
-      "text": "🎁 Подарочные наборы для ухода за телом\n\nВ каждой коробке — четыре средства: скраб, баттер, лосьон и ароматное средство для тела. На фото два варианта наполнения. Выбирайте для себя или в подарок 💕\nЦена 800 руб 💵",
-      "priceMin": 800,
-      "priceMax": 800,
-      "category": "Парфюмерия, опт",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/parfum_optom_sodovod_56738.webp",
-      "supplierId": "parfum_optom_sodovod",
-      "supplierName": "Парфюм Оптом (Джасур)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 2Г-10 (по посту официального @sadovodtk)",
-      "placeUnclear": false,
-      "dhash": "8ee86b94b4aeaed7"
-    },
-    {
-      "id": "zara_baby_kids_sadovod/230115",
-      "channel": "zara_baby_kids_sadovod",
-      "postId": "230115",
-      "post": "https://t.me/zara_baby_kids_sadovod/230115",
-      "date": "2026-12-15T21:48:43+00:00",
-      "title": "Детские костюмы",
-      "text": "🔝💥🔝NEW ⚡️🔝⚡️NEW🔝💥🔝\nДетские костюмы\nЦена  штучно : 1399₽\nЦена опт упаковка : 1250₽ х 5 шт\nРазмеры: 98/104; 104/110; 110/116; 122/128; 134/140\nПроизводство Турция\nВ размер\nТкань : трехнитка\nНаше место: КОРПУС Б 2В-03\nКостюм кофта + штаны\nСирень надпись дайтона",
-      "priceMin": 1250,
-      "priceMax": 1399,
-      "category": "Штаны и джоггеры",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/zara_baby_kids_sadovod_230115.webp",
-      "supplierId": "zara_baby_kids_sadovod",
-      "supplierName": "ЗАРА КОРПУС Б 2В-03 ПОСТАВЩИК САДОВОД",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б · пав. 2В-03",
-      "placeUnclear": false,
-      "dhash": "3d998d0d545088cb"
-    },
-    {
-      "id": "zara_baby_kids_sadovod/230105",
-      "channel": "zara_baby_kids_sadovod",
-      "postId": "230105",
-      "post": "https://t.me/zara_baby_kids_sadovod/230105",
-      "date": "2026-12-15T21:48:24+00:00",
-      "title": "Детские костюмы",
-      "text": "🔝💥🔝NEW ⚡️🔝⚡️NEW🔝💥🔝\nДетские костюмы\nЦена  штучно : 1399₽\nЦена опт упаковка : 1250₽ х 4 шт\nРазмеры: 104/110; 110/116; 122/128; 134/140\nПроизводство Турция\nВ размер\nТкань : трехнитка\nНаше место: КОРПУС Б 2В-03\nКостюм кофта + штаны\nЗеленый изумруд  надпись дайтона",
-      "priceMin": 1250,
-      "priceMax": 1399,
-      "category": "Штаны и джоггеры",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/zara_baby_kids_sadovod_230105.webp",
-      "supplierId": "zara_baby_kids_sadovod",
-      "supplierName": "ЗАРА КОРПУС Б 2В-03 ПОСТАВЩИК САДОВОД",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б · пав. 2В-03",
-      "placeUnclear": false,
-      "dhash": "adcdedadb7b33353"
     }
   ]
 }
