@@ -1,25 +1,102 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T02:17:56.993Z",
+  "updated_at": "2026-12-25T03:07:59.257Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5837,
-    "added": 4,
+    "items": 5834,
+    "added": 3,
     "skippedContra": 38,
     "skippedNoPhoto": 118,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 4,
+    "photosOk": 3,
     "photosFail": 0,
-    "pruned": 7,
+    "pruned": 6,
     "groups": 224,
     "grouped": 662,
     "withContact": 622,
     "priceChanges": 29
   },
   "items": [
+    {
+      "id": "ptg82/147944",
+      "channel": "ptg82",
+      "postId": "147944",
+      "post": "https://t.me/ptg82/147944",
+      "date": "2026-12-25T02:34:36+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1600руб\nЦена оптом: 1500руб (упак. 10шт=15000руб)\nЧасы для мужчин, металл\nДоп. опция водостойкость\nЧасы Skmei\nМужские модные часы. Нержавеющая сталь.\nНе выцветают.\nВодонепроницаемые.\nСветящиеся стрелки.\nШесть стрелок",
+      "priceMin": 1500,
+      "priceMax": 15000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_147944.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "fb33310963330e38"
+    },
+    {
+      "id": "ptg82/147935",
+      "channel": "ptg82",
+      "postId": "147935",
+      "post": "https://t.me/ptg82/147935",
+      "date": "2026-12-25T02:34:27+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456466108",
+      "text": "Видеообзор: https://vk.com/video-224338143_456466108\nЦена штучно: 1600руб\nЦена оптом: 1550руб (упак. 10шт=15500руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 1550,
+      "priceMax": 15500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_147935.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "d2f2f2286af4e439"
+    },
+    {
+      "id": "ptg82/147926",
+      "channel": "ptg82",
+      "postId": "147926",
+      "post": "https://t.me/ptg82/147926",
+      "date": "2026-12-25T02:34:13+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456466658",
+      "text": "Видеообзор: https://vk.com/video-224338143_456466658\nЦена штучно: 2500руб\nЦена оптом: 2400руб (упак. 10шт=24000руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!\nSkmei – Надежные, Дешевые, Многофункциональные",
+      "priceMin": 2400,
+      "priceMax": 24000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_147926.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "b2f269496961b2b2"
+    },
     {
       "id": "odezhda_opt_kanal/25158",
       "channel": "odezhda_opt_kanal",
@@ -139533,152 +139610,6 @@
       "pavilion": "Корпус Б, 2Д-68",
       "placeUnclear": false,
       "dhash": "ece1d1c8cd898ad0"
-    },
-    {
-      "id": "opt0men/205727",
-      "channel": "opt0men",
-      "postId": "205727",
-      "post": "https://t.me/opt0men/205727",
-      "date": "2026-12-17T02:43:27+00:00",
-      "title": "Мужская одежда · Поставщик молодежной мужской одежды СТ7-60-61",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Мужская одежда: мужскую одежду, рубашки, жилеты, костюмы спортивные, брюки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/opt0men_205727.webp",
-      "supplierId": "opt0men",
-      "supplierName": "Поставщик молодежной мужской одежды СТ7-60-61",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "СТ7-60-61",
-      "placeUnclear": false,
-      "dhash": "0b4d0e3617533380"
-    },
-    {
-      "id": "opt0men/205724",
-      "channel": "opt0men",
-      "postId": "205724",
-      "post": "https://t.me/opt0men/205724",
-      "date": "2026-12-17T02:42:25+00:00",
-      "title": "Мужская одежда · Поставщик молодежной мужской одежды СТ7-60-61",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Мужская одежда: мужскую одежду, рубашки, жилеты, костюмы спортивные, брюки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/opt0men_205724.webp",
-      "supplierId": "opt0men",
-      "supplierName": "Поставщик молодежной мужской одежды СТ7-60-61",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "СТ7-60-61",
-      "placeUnclear": false,
-      "dhash": "b3cd0e33271b1ff1"
-    },
-    {
-      "id": "opt0men/205721",
-      "channel": "opt0men",
-      "postId": "205721",
-      "post": "https://t.me/opt0men/205721",
-      "date": "2026-12-17T02:41:25+00:00",
-      "title": "Мужская одежда · Поставщик молодежной мужской одежды СТ7-60-61",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Мужская одежда: мужскую одежду, рубашки, жилеты, костюмы спортивные, брюки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/opt0men_205721.webp",
-      "supplierId": "opt0men",
-      "supplierName": "Поставщик молодежной мужской одежды СТ7-60-61",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "СТ7-60-61",
-      "placeUnclear": false,
-      "dhash": "4d8e3733475555aa"
-    },
-    {
-      "id": "ptg82/146945",
-      "channel": "ptg82",
-      "postId": "146945",
-      "post": "https://t.me/ptg82/146945",
-      "date": "2026-12-17T02:24:35+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1600руб\nЦена оптом: 1500руб (упак. 10шт=15000руб)\nЧасы для мужчин, металл\nДоп. опция водостойкость\nЧасы Skmei\nМужские модные часы. Нержавеющая сталь.\nНе выцветают.\nВодонепроницаемые.\nСветящиеся стрелки.\nШесть стрелок",
-      "priceMin": 1500,
-      "priceMax": 15000,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_146945.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "b179e9e8f86979b1"
-    },
-    {
-      "id": "ptg82/146936",
-      "channel": "ptg82",
-      "postId": "146936",
-      "post": "https://t.me/ptg82/146936",
-      "date": "2026-12-17T02:24:26+00:00",
-      "title": "Видеообзор: https://vk.com/video-224338143_456466108",
-      "text": "Видеообзор: https://vk.com/video-224338143_456466108\nЦена штучно: 1600руб\nЦена оптом: 1550руб (упак. 10шт=15500руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
-      "priceMin": 1550,
-      "priceMax": 15500,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/ptg82_146936.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "d6f6f42a6ae4f019"
-    },
-    {
-      "id": "ptg82/146927",
-      "channel": "ptg82",
-      "postId": "146927",
-      "post": "https://t.me/ptg82/146927",
-      "date": "2026-12-17T02:24:13+00:00",
-      "title": "Видеообзор: https://vk.com/video-224338143_456466658",
-      "text": "Видеообзор: https://vk.com/video-224338143_456466658\nЦена штучно: 2500руб\nЦена оптом: 2400руб (упак. 10шт=24000руб)\nЧасы для мужчин, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!\nSkmei – Надежные, Дешевые, Многофункциональные",
-      "priceMin": 2400,
-      "priceMax": 24000,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/ptg82_146927.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "b2f269496961b2b2"
     }
   ]
 }
