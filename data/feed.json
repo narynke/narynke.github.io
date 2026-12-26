@@ -1,25 +1,767 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T08:10:38.933Z",
+  "updated_at": "2026-12-26T09:01:48.133Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5547,
-    "added": 48,
-    "skippedContra": 45,
-    "skippedNoPhoto": 126,
+    "items": 5540,
+    "added": 38,
+    "skippedContra": 43,
+    "skippedNoPhoto": 128,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 48,
+    "photosOk": 38,
     "photosFail": 0,
-    "pruned": 87,
-    "groups": 198,
-    "grouped": 578,
-    "withContact": 531,
-    "priceChanges": 31
+    "pruned": 45,
+    "groups": 194,
+    "grouped": 571,
+    "withContact": 523,
+    "priceChanges": 33
   },
   "items": [
+    {
+      "id": "mejidov1979/152807",
+      "channel": "mejidov1979",
+      "postId": "152807",
+      "post": "https://t.me/mejidov1979/152807",
+      "date": "2026-12-26T08:50:39+00:00",
+      "title": "Обувь · Поставщик женской обуви 27-77",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/mejidov1979_152807.webp",
+      "supplierId": "mejidov1979",
+      "supplierName": "Поставщик женской обуви 27-77",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "27-77",
+      "placeUnclear": false,
+      "dhash": "c0d03b3331339890"
+    },
+    {
+      "id": "lady03shop/3251",
+      "channel": "lady03shop",
+      "postId": "3251",
+      "post": "https://t.me/lady03shop/3251",
+      "date": "2026-12-26T08:47:37+00:00",
+      "title": "Женские куртки · LADY SHOP | ТК Садовод К.А 2д-14",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Женские куртки",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/lady03shop_3251.webp",
+      "supplierId": "lady03shop",
+      "supplierName": "LADY SHOP | ТК Садовод К.А 2д-14",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А · пав. 2Д-14",
+      "placeUnclear": false,
+      "dhash": "915164947470200c"
+    },
+    {
+      "id": "atrium2_3_16/324417",
+      "channel": "atrium2_3_16",
+      "postId": "324417",
+      "post": "https://t.me/atrium2_3_16/324417",
+      "date": "2026-12-26T08:46:44+00:00",
+      "title": "Костюмы · Атриум Женская одежда оптом кор. Б 2-3-16",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Костюмы",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/atrium2_3_16_324417.webp",
+      "supplierId": "atrium2_3_16",
+      "supplierName": "Атриум Женская одежда оптом кор. Б 2-3-16",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б · пав. 2-3-16",
+      "placeUnclear": false,
+      "dhash": "796b9ed84991c943"
+    },
+    {
+      "id": "koreya0101/108167",
+      "channel": "koreya0101",
+      "postId": "108167",
+      "post": "https://t.me/koreya0101/108167",
+      "date": "2026-12-26T08:45:33+00:00",
+      "title": "Рубашка Корея",
+      "text": "Рубашка Корея 🇰🇷\nРазмер 48/54\nЦена 2500₽",
+      "priceMin": 2500,
+      "priceMax": 2500,
+      "category": "Женские кофты",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/koreya0101_108167.webp",
+      "supplierId": "koreya0101",
+      "supplierName": "Корейская женские и Италия место 18 магазин 95",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус М · место 18, магазин 95",
+      "placeUnclear": false,
+      "dhash": "42e6a4e6e5a1ad2d"
+    },
+    {
+      "id": "koreya0101/108158",
+      "channel": "koreya0101",
+      "postId": "108158",
+      "post": "https://t.me/koreya0101/108158",
+      "date": "2026-12-26T08:44:39+00:00",
+      "title": "Женские кофты · Корейская женские и Италия место 18 магазин 95",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Женские кофты",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/koreya0101_108158.webp",
+      "supplierId": "koreya0101",
+      "supplierName": "Корейская женские и Италия место 18 магазин 95",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус М · место 18, магазин 95",
+      "placeUnclear": false,
+      "dhash": "ca8b19191264a6a5"
+    },
+    {
+      "id": "koreya0101/108148",
+      "channel": "koreya0101",
+      "postId": "108148",
+      "post": "https://t.me/koreya0101/108148",
+      "date": "2026-12-26T08:43:59+00:00",
+      "title": "Женские кофты · Корейская женские и Италия место 18 магазин 95",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Женские кофты",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/koreya0101_108148.webp",
+      "supplierId": "koreya0101",
+      "supplierName": "Корейская женские и Италия место 18 магазин 95",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус М · место 18, магазин 95",
+      "placeUnclear": false,
+      "dhash": "d6caa949c8acae86"
+    },
+    {
+      "id": "mejidov1979/152800",
+      "channel": "mejidov1979",
+      "postId": "152800",
+      "post": "https://t.me/mejidov1979/152800",
+      "date": "2026-12-26T08:34:16+00:00",
+      "title": "Обувь · Поставщик женской обуви 27-77",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/mejidov1979_152800.webp",
+      "supplierId": "mejidov1979",
+      "supplierName": "Поставщик женской обуви 27-77",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "27-77",
+      "placeUnclear": false,
+      "dhash": "f05c71b0ccf123f0"
+    },
+    {
+      "id": "husniddin2b08kb/120587",
+      "channel": "husniddin2b08kb",
+      "postId": "120587",
+      "post": "https://t.me/husniddin2b08kb/120587",
+      "date": "2026-12-26T08:32:25+00:00",
+      "title": "Невероятные шубы - роскошные, стильные, дорого смотрятся, а носятся с удовольствием.…",
+      "text": "Невероятные шубы - роскошные, стильные, дорого смотрятся, а носятся с удовольствием. Почувствовать себя королевой и составить шикарный образ, который заметно издалека можно прямо сейчас ❤️\n\nРазмер: S M\nЦена 3000₽ шт\nЦена 2800₽ опт",
+      "priceMin": 2800,
+      "priceMax": 3000,
+      "category": "Женская одежда: женскую одежду, костюмы, брюки, юбки, блузки, толстовки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/husniddin2b08kb_120587.webp",
+      "supplierId": "husniddin2b08kb",
+      "supplierName": "Поставщик женской одежды ТЦ корпус Б, 2В-43",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "ТЦ корпус Б, 2В-43",
+      "placeUnclear": false,
+      "dhash": "cdb6f0b1f0f8f1f1",
+      "grp": "Khojamkulov_G88/143493",
+      "prevPrice": 2900,
+      "priceHist": [
+        [
+          "2026-12-07T15:50",
+          2900
+        ],
+        [
+          "2026-12-26T08:32",
+          2800
+        ]
+      ]
+    },
+    {
+      "id": "drz44/78127",
+      "channel": "drz44",
+      "postId": "78127",
+      "post": "https://t.me/drz44/78127",
+      "date": "2026-12-26T08:32:02+00:00",
+      "title": "Костюм двойка универсальный посадка на любой фигуру",
+      "text": "Распродажа  ❗❗\nКостюм двойка универсальный посадка на любой фигуру\nТкань: Гипюр\n54-56-58-60\nСупер цена: 700  руб без выбора цвета ❗\nУспейте приобрести",
+      "priceMin": 700,
+      "priceMax": 700,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_78127.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "d3d3a8b9b3b3b93d"
+    },
+    {
+      "id": "drz44/78125",
+      "channel": "drz44",
+      "postId": "78125",
+      "post": "https://t.me/drz44/78125",
+      "date": "2026-12-26T08:30:03+00:00",
+      "title": "Кардиган — тёплый флис",
+      "text": "🔥 РАСПРОДАЖА — 700₽ 🔥\n✨ Кардиган — тёплый флис\n📏 Размеры: 48–50, 52–54, 56–58\n⚡ Без выбора цвета!\n💌 Успейте заказать — пишите в сообщения!",
+      "priceMin": 700,
+      "priceMax": 700,
+      "category": "Женская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/drz44_78125.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "939a62eaeee6cab2"
+    },
+    {
+      "id": "husniddin2b08kb/120586",
+      "channel": "husniddin2b08kb",
+      "postId": "120586",
+      "post": "https://t.me/husniddin2b08kb/120586",
+      "date": "2026-12-26T08:30:02+00:00",
+      "title": "Женская одежда · Поставщик женской одежды ТЦ корпус Б, 2В-43",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Женская одежда: женскую одежду, костюмы, брюки, юбки, блузки, толстовки",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/husniddin2b08kb_120586.webp",
+      "supplierId": "husniddin2b08kb",
+      "supplierName": "Поставщик женской одежды ТЦ корпус Б, 2В-43",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "ТЦ корпус Б, 2В-43",
+      "placeUnclear": false,
+      "dhash": "6e29f04c3818e2e2"
+    },
+    {
+      "id": "brendovayaobuv_rashad/101793",
+      "channel": "brendovayaobuv_rashad",
+      "postId": "101793",
+      "post": "https://t.me/brendovayaobuv_rashad/101793",
+      "date": "2026-12-26T08:26:07+00:00",
+      "title": "Обувь · Большой выбор модной женской обуви из натуральной кожи и замши! Корпус Б, ряд А, место 17 (1 этаж)",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/brendovayaobuv_rashad_101793.webp",
+      "supplierId": "brendovayaobuv_rashad",
+      "supplierName": "Большой выбор модной женской обуви из натуральной кожи и замши! Корпус Б, ряд А, место 17 (1 этаж)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, ряд А, место 17 (1 этаж)",
+      "placeUnclear": false,
+      "dhash": "1848561606036161"
+    },
+    {
+      "id": "sadavod0707/18648",
+      "channel": "sadavod0707",
+      "postId": "18648",
+      "post": "https://t.me/sadavod0707/18648",
+      "date": "2026-12-26T08:25:55+00:00",
+      "title": "Брюки",
+      "text": "Брюки\nПр-во Италия 🇮🇹\nР-р оверсайз:42-52\nЦена 3100 оптом\nЦена 3600 штук",
+      "priceMin": 3100,
+      "priceMax": 3600,
+      "category": "Штаны и джоггеры",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/sadavod0707_18648.webp",
+      "supplierId": "sadavod0707",
+      "supplierName": "Поставщик женской одежды 18-115-117",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "18-115-117",
+      "placeUnclear": false,
+      "dhash": "bbcb76763e909230"
+    },
+    {
+      "id": "sadavod0707/18640",
+      "channel": "sadavod0707",
+      "postId": "18640",
+      "post": "https://t.me/sadavod0707/18640",
+      "date": "2026-12-26T08:25:55+00:00",
+      "title": "Джемпер",
+      "text": "Джемпер\nПр-во Италия 🇮🇹\nР-р оверсайз:42-54\nЦена 2100 оптом\nЦена 2600 штук",
+      "priceMin": 2100,
+      "priceMax": 2600,
+      "category": "Женская одежда: блузки, рубашки, платья, костюмы, брюки, топы, юбки, костюмы двойки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/sadavod0707_18640.webp",
+      "supplierId": "sadavod0707",
+      "supplierName": "Поставщик женской одежды 18-115-117",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "18-115-117",
+      "placeUnclear": false,
+      "dhash": "99b43439b1a9e9b4"
+    },
+    {
+      "id": "sadavod0707/18634",
+      "channel": "sadavod0707",
+      "postId": "18634",
+      "post": "https://t.me/sadavod0707/18634",
+      "date": "2026-12-26T08:25:55+00:00",
+      "title": "Джемпер",
+      "text": "Новинка\nДжемпер\nПр-во Италия 🇮🇹\nСостав:80%кид мохер\nР-р оверсайз 42-54\nЦена 3500 оптом\nЦена 4000 штук",
+      "priceMin": 3500,
+      "priceMax": 4000,
+      "category": "Женская одежда: блузки, рубашки, платья, костюмы, брюки, топы, юбки, костюмы двойки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/sadavod0707_18634.webp",
+      "supplierId": "sadavod0707",
+      "supplierName": "Поставщик женской одежды 18-115-117",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "18-115-117",
+      "placeUnclear": false,
+      "dhash": "92919027269cb079"
+    },
+    {
+      "id": "odezhda_sadovod/9701",
+      "channel": "odezhda_sadovod",
+      "postId": "9701",
+      "post": "https://t.me/odezhda_sadovod/9701",
+      "date": "2026-12-26T08:25:18+00:00",
+      "title": "Стильные женские брюки Juicy",
+      "text": "❤️ Стильные женские брюки Juicy\n\n✨ Модные, удобные и стильные брюки свободного кроя.\n\n* Красивый малиновый цвет\n* Широкие штанины\n* Эластичный пояс со шнурком\n* Стильная блестящая надпись Juicy\n* Удобная посадка\n\n💰 Цена: 1200₽\n📏 Размеры: 42-50 (единый)\n\n💕 Отличный вариант для стильных повседневных образов!",
+      "priceMin": 1200,
+      "priceMax": 1200,
+      "category": "Штаны и джоггеры",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/odezhda_sadovod_9701.webp",
+      "supplierId": "odezhda_sadovod",
+      "supplierName": "AnimoStyle Тц Б2д-33",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Д · пав. 2Д-33",
+      "placeUnclear": false,
+      "dhash": "46720a129292b070"
+    },
+    {
+      "id": "tksadavod17_78/45178",
+      "channel": "tksadavod17_78",
+      "postId": "45178",
+      "post": "https://t.me/tksadavod17_78/45178",
+      "date": "2026-12-26T08:17:55+00:00",
+      "title": "MADE IN KOREA",
+      "text": "MADE IN  KOREA🇰🇷🇰🇷🇰🇷\n💫Пальто Тенсулей зима 💫\nВоротник мех барашка натуральный\n🟢Качестве люкс💣💣\n🟢Размер 48 50 52 54 56 58\n🟢Уважаемый оптовики\n🟢Размеры разбиваются какие хотите такие дадим\n✅Цена 7700₽ опт\n✅Цена 8700₽ шт\nТК\" СДЕК,,✈️🚄🚚 📮\n🚀Отправка 📦от 1шт\n✅НЕТ менеджер и помощников\nДорогие клиенты!\n\nОформить заказ по тел. WhatsApp",
+      "priceMin": 7700,
+      "priceMax": 8700,
+      "category": "Куртки и пуховики",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/tksadavod17_78_45178.webp",
+      "supplierId": "tksadavod17_78",
+      "supplierName": "Стильная женская одежда из Италии и Кореи Линия 17, павильон 78",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 17, павильон 78",
+      "placeUnclear": false,
+      "dhash": "74d239d9c084b8f3",
+      "grp": "sadavod0707/18606"
+    },
+    {
+      "id": "tksadavod17_78/45171",
+      "channel": "tksadavod17_78",
+      "postId": "45171",
+      "post": "https://t.me/tksadavod17_78/45171",
+      "date": "2026-12-26T08:17:55+00:00",
+      "title": "Джемпер",
+      "text": "Джемпер\nПр-во Италия 🇮🇹\nСостав:хлопок:100%\nР-р оверсайз:42-52\nЦена 2300 оптом\nЦена 2800 штук",
+      "priceMin": 2300,
+      "priceMax": 2800,
+      "category": "Женская одежда",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/tksadavod17_78_45171.webp",
+      "supplierId": "tksadavod17_78",
+      "supplierName": "Стильная женская одежда из Италии и Кореи Линия 17, павильон 78",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 17, павильон 78",
+      "placeUnclear": false,
+      "dhash": "2964646a64387868"
+    },
+    {
+      "id": "tksadavod17_78/45166",
+      "channel": "tksadavod17_78",
+      "postId": "45166",
+      "post": "https://t.me/tksadavod17_78/45166",
+      "date": "2026-12-26T08:17:55+00:00",
+      "title": "Джемпер",
+      "text": "Джемпер\nПр-во Италия 🇮🇹\nСостав: хлопок 100%\nР-р оверсайз:42-52\nЦена 1900 оптом\nЦена 2400 штук",
+      "priceMin": 1900,
+      "priceMax": 2400,
+      "category": "Женская одежда",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/tksadavod17_78_45166.webp",
+      "supplierId": "tksadavod17_78",
+      "supplierName": "Стильная женская одежда из Италии и Кореи Линия 17, павильон 78",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 17, павильон 78",
+      "placeUnclear": false,
+      "dhash": "2573739f9ddc6ea6"
+    },
+    {
+      "id": "aksa_parfum_russian/287",
+      "channel": "aksa_parfum_russian",
+      "postId": "287",
+      "post": "https://t.me/aksa_parfum_russian/287",
+      "date": "2026-12-26T08:15:40+00:00",
+      "title": "Фото от AKSA",
+      "text": "Фото от AKSA",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Красота и здоровье",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/aksa_parfum_russian_287.webp",
+      "supplierId": "aksa_parfum_russian",
+      "supplierName": "Акса парфюм",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "2-1-8 Корпус Б",
+      "placeUnclear": false,
+      "dhash": "b3f0aca4a4a688cc"
+    },
+    {
+      "id": "baisrshop0093/55334",
+      "channel": "baisrshop0093",
+      "postId": "55334",
+      "post": "https://t.me/baisrshop0093/55334",
+      "date": "2026-12-26T08:14:24+00:00",
+      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/baisrshop0093_55334.webp",
+      "supplierId": "baisrshop0093",
+      "supplierName": "Поставщик сумок Basir shop 23-33",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "23-33",
+      "placeUnclear": false,
+      "dhash": "0c43e0cc14d819d3"
+    },
+    {
+      "id": "baisrshop0093/55332",
+      "channel": "baisrshop0093",
+      "postId": "55332",
+      "post": "https://t.me/baisrshop0093/55332",
+      "date": "2026-12-26T08:14:15+00:00",
+      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/baisrshop0093_55332.webp",
+      "supplierId": "baisrshop0093",
+      "supplierName": "Поставщик сумок Basir shop 23-33",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "23-33",
+      "placeUnclear": false,
+      "dhash": "8f6bd4ccee8ee667"
+    },
+    {
+      "id": "baisrshop0093/55330",
+      "channel": "baisrshop0093",
+      "postId": "55330",
+      "post": "https://t.me/baisrshop0093/55330",
+      "date": "2026-12-26T08:14:05+00:00",
+      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/baisrshop0093_55330.webp",
+      "supplierId": "baisrshop0093",
+      "supplierName": "Поставщик сумок Basir shop 23-33",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "23-33",
+      "placeUnclear": false,
+      "dhash": "13b36951dcccd4f0"
+    },
+    {
+      "id": "baisrshop0093/55328",
+      "channel": "baisrshop0093",
+      "postId": "55328",
+      "post": "https://t.me/baisrshop0093/55328",
+      "date": "2026-12-26T08:13:59+00:00",
+      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/baisrshop0093_55328.webp",
+      "supplierId": "baisrshop0093",
+      "supplierName": "Поставщик сумок Basir shop 23-33",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "23-33",
+      "placeUnclear": false,
+      "dhash": "b36b69d4d4ccd407"
+    },
+    {
+      "id": "baisrshop0093/55326",
+      "channel": "baisrshop0093",
+      "postId": "55326",
+      "post": "https://t.me/baisrshop0093/55326",
+      "date": "2026-12-26T08:13:54+00:00",
+      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/baisrshop0093_55326.webp",
+      "supplierId": "baisrshop0093",
+      "supplierName": "Поставщик сумок Basir shop 23-33",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "23-33",
+      "placeUnclear": false,
+      "dhash": "372b6b49d4cccc33"
+    },
+    {
+      "id": "baisrshop0093/55324",
+      "channel": "baisrshop0093",
+      "postId": "55324",
+      "post": "https://t.me/baisrshop0093/55324",
+      "date": "2026-12-26T08:13:51+00:00",
+      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/baisrshop0093_55324.webp",
+      "supplierId": "baisrshop0093",
+      "supplierName": "Поставщик сумок Basir shop 23-33",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "23-33",
+      "placeUnclear": false,
+      "dhash": "13ab696dd4ccccd0"
+    },
+    {
+      "id": "brendovayaobuv_rashad/101787",
+      "channel": "brendovayaobuv_rashad",
+      "postId": "101787",
+      "post": "https://t.me/brendovayaobuv_rashad/101787",
+      "date": "2026-12-26T08:12:25+00:00",
+      "title": "Обувь · Большой выбор модной женской обуви из натуральной кожи и замши! Корпус Б, ряд А, место 17 (1 этаж)",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/brendovayaobuv_rashad_101787.webp",
+      "supplierId": "brendovayaobuv_rashad",
+      "supplierName": "Большой выбор модной женской обуви из натуральной кожи и замши! Корпус Б, ряд А, место 17 (1 этаж)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, ряд А, место 17 (1 этаж)",
+      "placeUnclear": false,
+      "dhash": "6c686c6868c9b163"
+    },
+    {
+      "id": "mejidov1979/152792",
+      "channel": "mejidov1979",
+      "postId": "152792",
+      "post": "https://t.me/mejidov1979/152792",
+      "date": "2026-12-26T08:09:18+00:00",
+      "title": "Обувь · Поставщик женской обуви 27-77",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/mejidov1979_152792.webp",
+      "supplierId": "mejidov1979",
+      "supplierName": "Поставщик женской обуви 27-77",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "27-77",
+      "placeUnclear": false,
+      "dhash": "c0183176f0903848"
+    },
+    {
+      "id": "baisrshop0093/55320",
+      "channel": "baisrshop0093",
+      "postId": "55320",
+      "post": "https://t.me/baisrshop0093/55320",
+      "date": "2026-12-26T08:08:11+00:00",
+      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/baisrshop0093_55320.webp",
+      "supplierId": "baisrshop0093",
+      "supplierName": "Поставщик сумок Basir shop 23-33",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "23-33",
+      "placeUnclear": false,
+      "dhash": "4df8e878786c68f1"
+    },
+    {
+      "id": "PAA3Rm9QsucwZjI6/18154",
+      "channel": "PAA3Rm9QsucwZjI6",
+      "postId": "18154",
+      "post": "https://t.me/PAA3Rm9QsucwZjI6/18154",
+      "date": "2026-12-26T08:07:40+00:00",
+      "title": "ВНИМАНИЕ",
+      "text": "ВНИМАНИЕ ‼️\nТОЛЬКО КОРИЧНЕВЫЙ ЦВЕТ ЕСТЬ ‼️\n\nКАЧЕСТВО ПРЕМИУМ\n\nНаполнитель БИО ПУХ\n\nЦЕНА: опт 12000 руб\nЦЕНА: штучно 13500 рублей\n\nРазмеры: 42,44,46,48,50\n\nДлина: 75 см\n__\nНомер для заказа:\n☎️+7 910 426-18-13 Соня\n☎️+ 7 926 860-13-15 Эмиль\n\nНаш адрес: СТ9-18",
+      "priceMin": 12000,
+      "priceMax": 13500,
+      "category": "Женская одежда",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/PAA3Rm9QsucwZjI6_18154.webp",
+      "supplierId": "paa3rm9qsucwzji6",
+      "supplierName": "Магазин эксклюзивной верхней женской одежды СТ9-18",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "СТ9-18",
+      "placeUnclear": false,
+      "dhash": "f1f0f0d4e4c4e4f2"
+    },
+    {
+      "id": "aksa_parfum_russian/285",
+      "channel": "aksa_parfum_russian",
+      "postId": "285",
+      "post": "https://t.me/aksa_parfum_russian/285",
+      "date": "2026-12-26T08:07:16+00:00",
+      "title": "Фото от AKSA",
+      "text": "Фото от AKSA",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Красота и здоровье",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/aksa_parfum_russian_285.webp",
+      "supplierId": "aksa_parfum_russian",
+      "supplierName": "Акса парфюм",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "2-1-8 Корпус Б",
+      "placeUnclear": false,
+      "dhash": "0680599694160361"
+    },
     {
       "id": "tel_vetyyver/135168",
       "channel": "tel_vetyyver",
@@ -69,6 +811,56 @@
       "pavilion": "Линия 19 · пав. 27",
       "placeUnclear": false,
       "dhash": "6a429594c4a49664"
+    },
+    {
+      "id": "aksa_parfum_russian/284",
+      "channel": "aksa_parfum_russian",
+      "postId": "284",
+      "post": "https://t.me/aksa_parfum_russian/284",
+      "date": "2026-12-26T08:05:24+00:00",
+      "title": "Закупайте парфюм, стойкие ароматы, 25 мл цена 500 рублей в розницу",
+      "text": "Закупайте парфюм, стойкие ароматы, 25 мл цена 500 рублей в розницу",
+      "priceMin": 500,
+      "priceMax": 500,
+      "category": "Косметика и парфюмерия",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "розница"
+      ],
+      "photo": "assets/feed/aksa_parfum_russian_284.webp",
+      "supplierId": "aksa_parfum_russian",
+      "supplierName": "Акса парфюм",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "2-1-8 Корпус Б",
+      "placeUnclear": false,
+      "dhash": "31558dce5e4f2929"
+    },
+    {
+      "id": "husniddin2b08kb/120577",
+      "channel": "husniddin2b08kb",
+      "postId": "120577",
+      "post": "https://t.me/husniddin2b08kb/120577",
+      "date": "2026-12-26T08:05:18+00:00",
+      "title": "Цена снижена",
+      "text": "Цена снижена 🔥\n\nТеплый спортивный костюм тройка: жилетка, худи с капюшоном, брюки.\n\n✅ Тёплый как объятия: вся подкладка!\n✅ Универсальный образ: комбинируйте вещи между собой и с другой одеждой.\n✅ Доступная цена: отличное качество за свои деньги.\n\nРазмер: 42,44,46,48\nЦена 2800₽ шт\nЦена 2600₽ опт\nУтеплённый с начесом",
+      "priceMin": 2600,
+      "priceMax": 2800,
+      "category": "Штаны и джоггеры",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/husniddin2b08kb_120577.webp",
+      "supplierId": "husniddin2b08kb",
+      "supplierName": "Поставщик женской одежды ТЦ корпус Б, 2В-43",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "ТЦ корпус Б, 2В-43",
+      "placeUnclear": false,
+      "dhash": "1732737130f2b2b0"
     },
     {
       "id": "tel_vetyyver/135166",
@@ -121,6 +913,29 @@
       "dhash": "ea19b9fad2d2c000"
     },
     {
+      "id": "husniddin2b08kb/120573",
+      "channel": "husniddin2b08kb",
+      "postId": "120573",
+      "post": "https://t.me/husniddin2b08kb/120573",
+      "date": "2026-12-26T08:04:16+00:00",
+      "title": "Женская одежда · Поставщик женской одежды ТЦ корпус Б, 2В-43",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Женская одежда: женскую одежду, костюмы, брюки, юбки, блузки, толстовки",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/husniddin2b08kb_120573.webp",
+      "supplierId": "husniddin2b08kb",
+      "supplierName": "Поставщик женской одежды ТЦ корпус Б, 2В-43",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "ТЦ корпус Б, 2В-43",
+      "placeUnclear": false,
+      "dhash": "193b3b696d44f4e4"
+    },
+    {
       "id": "muzammil42/39288",
       "channel": "muzammil42",
       "postId": "39288",
@@ -142,6 +957,66 @@
       "pavilion": "линия 23, магазин 38",
       "placeUnclear": false,
       "dhash": "35b6da18a05ad862"
+    },
+    {
+      "id": "bleskfashionclothes/48000",
+      "channel": "bleskfashionclothes",
+      "postId": "48000",
+      "post": "https://t.me/bleskfashionclothes/48000",
+      "date": "2026-12-26T08:02:05+00:00",
+      "title": "ЛОНГ трикотажный имитация",
+      "text": "💋🛍 ЛОНГ трикотажный имитация 🛍💋\nАрт. 088\n\n⚠️⚠️ ⚠️⚠️ ⚠️⚠️\n\n✨Цена:\nОпт (упаковка от 4 шт.) -950₽ 750₽\nОпт с разбивкой -1100₽ 850₽\n\n🔴Размер: Единый 42-46\n🔴Цвета: Чёрный, Бежевый, Серый;\n\n✅Дополнительная скидка от оптовой цены при покупке крупной партии\n\nМаркировка Честный Знак.\n🩶ОФОРМИТЬ ЗАКАЗ🩶\n\n📱 ТГ 📱 WA 📱 ВК 📱 МАКС\n\nНомер для связи:\n+7 926 150 18 00",
+      "priceMin": 750,
+      "priceMax": 1100,
+      "category": "Костюмы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/bleskfashionclothes_48000.webp",
+      "supplierId": "bleskfashionclothes",
+      "supplierName": "БЛЕСК || ОДЕЖДА ОПТОМ || САДОВОД Б 2-В-77",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б · пав. 2В-77",
+      "placeUnclear": false,
+      "dhash": "a635343e78f4ec4a"
+    },
+    {
+      "id": "odejdatelegram/57014",
+      "channel": "odejdatelegram",
+      "postId": "57014",
+      "post": "https://t.me/odejdatelegram/57014",
+      "date": "2026-12-26T08:01:24+00:00",
+      "title": "Дублёнки Женский",
+      "text": "❌РАСПРОДАЖА ❌\nДублёнки Женский\nШикарный Качества,Зима Сезон\nПроизводство в Китае\nРазмер : 42-44-46-48\nЦена : 999 руб\nДля заказа ❤️‍🔥\n\n- WhatsApp http://wa.me/+79998674936\nГруппа ватсап\nhttps://chat.whatsapp.com/Hey2azIBEuR3Wymq4Iixu0?mode=ems_copy_h_c",
+      "priceMin": 999,
+      "priceMax": 999,
+      "category": "Куртки и пуховики",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/odejdatelegram_57014.webp",
+      "supplierId": "stall-sadovod-k-a-p-2g-02",
+      "supplierName": "Одежда от Илхома | Садовод 2г-02 Корпус А",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А · пав. 2Г-02",
+      "placeUnclear": false,
+      "dhash": "2a9ece9692949414",
+      "prevPrice": 1200,
+      "priceHist": [
+        [
+          "2026-12-04T06:22",
+          1200
+        ],
+        [
+          "2026-12-26T08:01",
+          999
+        ]
+      ]
     },
     {
       "id": "drz44/78123",
@@ -211,6 +1086,29 @@
       "pavilion": "27-77",
       "placeUnclear": false,
       "dhash": "7878f2f2786c0c37"
+    },
+    {
+      "id": "muxamed85/34028",
+      "channel": "muxamed85",
+      "postId": "34028",
+      "post": "https://t.me/muxamed85/34028",
+      "date": "2026-12-26T07:59:05+00:00",
+      "title": "Свитер оверсайз с горлом",
+      "text": "🆕 Свитер оверсайз с горлом\nСвободный вязаный свитер с воротником-стойкой и длинными рукавами на прохладную погоду. ❤️\n\nЦена — 𝟏 𝟎𝟎𝟎 ₽\n\nРазмер: 𝐎𝐍𝐄 𝐒𝐈𝐙𝐄 (𝟒𝟐–𝟒𝟖)\nПроизводство: Китай\n\n📌 Садовод, корпус Б/𝟐Г, пав. 𝟐𝟎-𝟐𝟐\n\nЗаказать 👇\n\n📱 𝐓𝐄𝐋𝐄𝐆𝐑𝐀𝐌\n\n💝 Доставка по всей РФ и СНГ",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Костюмы",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/muxamed85_34028.webp",
+      "supplierId": "muxamed85",
+      "supplierName": "Женская одежда Корпус Б/2Г 20-22 Опт и розница",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б · Линия 20 · пав. 22",
+      "placeUnclear": false,
+      "dhash": "cdcef3cbc989a987"
     },
     {
       "id": "optomtrusinoski/999",
@@ -1659,6 +2557,30 @@
       "dhash": "84c16b36d4e62f69"
     },
     {
+      "id": "Shirma_2A_65/930",
+      "channel": "Shirma_2A_65",
+      "postId": "930",
+      "post": "https://t.me/Shirma_2A_65/930",
+      "date": "2026-12-26T06:50:08+00:00",
+      "title": "Сумка из натуральной замши",
+      "text": "🩵Сумка из натуральной замши\n\nЦвета: слоновая кость, олива,шоколад\n\nотправки от 1шт\n\n💲Цена 6 000 ₽\n\n‼️Находимся в корпусе А,\n2 этаж, ряд А,2А-65\n\nдля заказа⬇️\n\n💬@shirma_sadovod_2A_65\n💬 +7 967 230‑6-230",
+      "priceMin": 6000,
+      "priceMax": 6000,
+      "category": "Аксессуары",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/Shirma_2A_65_930.webp",
+      "supplierId": "shirma_2a_65",
+      "supplierName": "«ШИРМА» - МЫ ОТКРЫЛИСЬ! Корпус А, 2А-65",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 2А-65",
+      "placeUnclear": false,
+      "contact": "shirma_sadovod_2A_65",
+      "dhash": "b09839313169f0b9"
+    },
+    {
       "id": "hz3zLqxzly45MGE6/26328",
       "channel": "hz3zLqxzly45MGE6",
       "postId": "26328",
@@ -2760,7 +3682,8 @@
       ],
       "pavilion": "18-115-117",
       "placeUnclear": false,
-      "dhash": "74d239d9c084b8f3"
+      "dhash": "74d239d9c084b8f3",
+      "grp": "sadavod0707/18606"
     },
     {
       "id": "asiamixxoptom/2459",
@@ -32065,8 +32988,7 @@
       ],
       "pavilion": "Корпус Б, 2Д-28",
       "placeUnclear": false,
-      "dhash": "9c6cb5f070ecccc0",
-      "grp": "Khojamkulov_G88/144053"
+      "dhash": "9c6cb5f070ecccc0"
     },
     {
       "id": "mejidov1979/152638",
@@ -81445,8 +82367,7 @@
       ],
       "pavilion": "Корпус Б, 2а-39",
       "placeUnclear": false,
-      "dhash": "34123261e9d8f4e8",
-      "grp": "ALIJON2B13/9956"
+      "dhash": "34123261e9d8f4e8"
     },
     {
       "id": "parfumsadovod2d05/22583",
@@ -125049,8 +125970,7 @@
       ],
       "pavilion": "Корпус М · место 18, магазин 95",
       "placeUnclear": false,
-      "dhash": "176b6bedcb37534a",
-      "grp": "koreya0101/107468"
+      "dhash": "176b6bedcb37534a"
     },
     {
       "id": "koreya0101/107467",
@@ -125075,8 +125995,7 @@
       ],
       "pavilion": "Корпус М · место 18, магазин 95",
       "placeUnclear": false,
-      "dhash": "174978368e9eb62e",
-      "grp": "koreya0101/107467"
+      "dhash": "174978368e9eb62e"
     },
     {
       "id": "sadovod7111/30603",
@@ -131581,1092 +132500,6 @@
       "pavilion": "Корпус А, этаж 1, линия 1, павильон 17",
       "placeUnclear": false,
       "dhash": "6451d9c8c94879cd"
-    },
-    {
-      "id": "Erkin2021/34779",
-      "channel": "Erkin2021",
-      "postId": "34779",
-      "post": "https://t.me/Erkin2021/34779",
-      "date": "2026-12-18T08:46:33+00:00",
-      "title": "шикарная куртка зимняя водонепроницаемая очень хорошего качества производство Фабричный…",
-      "text": "Новинка шикарная куртка зимняя водонепроницаемая очень хорошего качества производство Фабричный Китай длина куртки 60 см\nЦена 3200р\nРазмер S, M, L\nДля заказа пишите сюда.\nВК,   https://vk.ru/erkin2021e\n\nТелеграм канал https://t.me/Erkin2021\nлс -телеграм @Erkin2019\n\nМакс канал\n\nhttps://max.ru/channel_Erkin\n\nНаше место К.А 2В-22",
-      "priceMin": 3200,
-      "priceMax": 3200,
-      "category": "Куртки и пуховики",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Erkin2021_34779.webp",
-      "supplierId": "erkin2021",
-      "supplierName": "\"Модный Мир\" Т.К Садовод",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А · пав. 2В-22",
-      "placeUnclear": false,
-      "contact": "Erkin2019",
-      "dhash": "d3f1abac8c0e4861"
-    },
-    {
-      "id": "zara_baby_kids_sadovod/230442",
-      "channel": "zara_baby_kids_sadovod",
-      "postId": "230442",
-      "post": "https://t.me/zara_baby_kids_sadovod/230442",
-      "date": "2026-12-18T08:46:23+00:00",
-      "title": "Детские праздничные платья",
-      "text": "🔝💥🔝NEW ⚡️🔝⚡️NEW🔝💥🔝\nДетские праздничные платья\nЦена  штучно : 1499₽\nЦена опт упаковка : 1399₽ х 5 шт\nРазмеры: 80; 90; 100; 110; 120\nПроизводство Китай\nВ размер\nТкань - фатин + хлопок\nНаше место: КОРПУС Б 2В-03\nПлатье нарядное детское на праздник красный цветы бусы плечи воланы",
-      "priceMin": 1399,
-      "priceMax": 1499,
-      "category": "Детская одежда",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/zara_baby_kids_sadovod_230442.webp",
-      "supplierId": "zara_baby_kids_sadovod",
-      "supplierName": "ЗАРА КОРПУС Б 2В-03 ПОСТАВЩИК САДОВОД",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б · пав. 2В-03",
-      "placeUnclear": false,
-      "dhash": "b3b371b17870b3f1"
-    },
-    {
-      "id": "mazur_hall_opt/135920",
-      "channel": "mazur_hall_opt",
-      "postId": "135920",
-      "post": "https://t.me/mazur_hall_opt/135920",
-      "date": "2026-12-18T08:46:12+00:00",
-      "title": "Водолазка ▪️ Арт 88(2) ▪️ Размер единый 42 – 46 ▪️ Цена 530 рублей Кашемир",
-      "text": "Водолазка                                                                                                    ▪️ Арт 88(2)                                                     ▪️ Размер единый 42 – 46                                                     ▪️ Цена 530 рублей                                                    Кашемир\n\nЮбка                                                                                                                                              ▪️ Арт 6817(3)                                                ▪️ Размеры s,m,l,xl                                                 ▪️ Цена 1660₽                                                Костюмка/шерсть",
-      "priceMin": 530,
-      "priceMax": 1660,
-      "category": "Женская одежда: женскую одежду, футболки, майки, туники, платья, брюки, юбки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/mazur_hall_opt_135920.webp",
-      "supplierId": "mazur_hall_opt",
-      "supplierName": "Поставщик женской одежды ТЦ линия 18 место 34",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ линия 18 место 34",
-      "placeUnclear": true,
-      "dhash": "17b3306978783878"
-    },
-    {
-      "id": "parfumsadovod2d05/22481",
-      "channel": "parfumsadovod2d05",
-      "postId": "22481",
-      "post": "https://t.me/parfumsadovod2d05/22481",
-      "date": "2026-12-18T08:45:13+00:00",
-      "title": "Подарочный набор",
-      "text": "Акция\nПодарочный набор\n500 руб",
-      "priceMin": 500,
-      "priceMax": 500,
-      "category": "Женские духи",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/parfumsadovod2d05_22481.webp",
-      "supplierId": "parfumsadovod2d05",
-      "supplierName": "Парфюмерия Духи Оптом Садовод Кор Б 2Д 03-05",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б · Линия 3 · пав. 5",
-      "placeUnclear": true,
-      "dhash": "0c1cc8c8c4c71f47"
-    },
-    {
-      "id": "ALIJON2B13/9956",
-      "channel": "ALIJON2B13",
-      "postId": "9956",
-      "post": "https://t.me/ALIJON2B13/9956",
-      "date": "2026-12-18T08:45:01+00:00",
-      "title": "Шуба из мягкого меха с термообработкой — эффект благородной норки.",
-      "text": "Шуба из мягкого меха с термообработкой — эффект благородной норки.\nСтильная модель с объёмным воротником и поясом, идеально подойдёт для холодной погоды.\n\nРазмеры: 42, 44, 46, 48, 50\nЦена: 5 000 ₽\n\nТовар в наличии на 2В-13КА — Для заказ писать сюда 👇 https://t.me/ALIJON_B_13",
-      "priceMin": 5000,
-      "priceMax": 5000,
-      "category": "Куртки и пуховики",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/ALIJON2B13_9956.webp",
-      "supplierId": "alijon2b13",
-      "supplierName": "Поставщик женской одежды корпус А, 2В-13",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "корпус А, 2В-13",
-      "placeUnclear": false,
-      "contact": "ALIJON_B_13",
-      "dhash": "646656b23373b0b0",
-      "grp": "ALIJON2B13/9956"
-    },
-    {
-      "id": "Erkin2021/34770",
-      "channel": "Erkin2021",
-      "postId": "34770",
-      "post": "https://t.me/Erkin2021/34770",
-      "date": "2026-12-18T08:44:08+00:00",
-      "title": "Шикарные футболки женские Оверсайз гипюром очень хорошего качества производства…",
-      "text": "Шикарные футболки женские Оверсайз гипюром очень хорошего качества производства Фабричный Китай размер единый 42-48\nЦена 1000р\nДля заказа пишите сюда.\nВК,   https://vk.ru/erkin2021e\n\nТелеграм канал https://t.me/Erkin2021\nлс -телеграм @Erkin2019\n\nМакс канал\n\nhttps://max.ru/channel_Erkin\n\nНаше место К.А 2В-22",
-      "priceMin": 1000,
-      "priceMax": 1000,
-      "category": "Футболки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Erkin2021_34770.webp",
-      "supplierId": "erkin2021",
-      "supplierName": "\"Модный Мир\" Т.К Садовод",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А · пав. 2В-22",
-      "placeUnclear": false,
-      "contact": "Erkin2019",
-      "dhash": "50132b2b2f4b5910"
-    },
-    {
-      "id": "munisibrohimov/64808",
-      "channel": "munisibrohimov",
-      "postId": "64808",
-      "post": "https://t.me/munisibrohimov/64808",
-      "date": "2026-12-18T08:43:54+00:00",
-      "title": "ДОРОГИЕ ПОКУПАТЕЛИ",
-      "text": "❗️❗️❗️📒\n\nДОРОГИЕ ПОКУПАТЕЛИ\n\nКак оформить отправление через Яндекс-Доставку 🤩\n\nБыстро и дешево и удобно❕\n\n 1⃣Откройте приложение Яндекс Go.\n 2⃣Нажмите на раздел Доставка.\n 3⃣В блоке Отправитель укажите:\n —ФИО: Иброхимов Мунис\n — Телефон: +7 925 316 59-25\n 4⃣В разделе Откуда выберите пункт приема:\n 14 км МКАД строение 4\n 5⃣Заполните данные получателя и адрес доставки.\n 6⃣Укажите вес и размер посылки (если требуется).\n 7⃣Оформляете посылку и отправьте нам трек-номер.\n\nПо всем вопросам писать ✍️\n\n@MunisMavi",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/munisibrohimov_64808.webp",
-      "supplierId": "munisibrohimov",
-      "supplierName": "Новая коллекция трендовой женской одежды в магазине «МАВИ» по приятным Корпус Б, 2Г-39",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 2Г-39",
-      "placeUnclear": false,
-      "contact": "MunisMavi",
-      "dhash": "9c6cb5f070ecccc0",
-      "grp": "Khojamkulov_G88/144053"
-    },
-    {
-      "id": "Aklidi/8725",
-      "channel": "Aklidi",
-      "postId": "8725",
-      "post": "https://t.me/Aklidi/8725",
-      "date": "2026-12-18T08:43:40+00:00",
-      "title": "Сетевое зарядное устройство Samsung GaN 65W",
-      "text": "Сетевое зарядное устройство Samsung GaN 65W\n\n• Мощность до 65 Вт • Сверхбыстрая зарядка Samsung Super Fast Charging • Поддержка Power Delivery (PD) • Два порта: Type-C 65W и USB-A 25W • Современная технология GaN •\n\nЦена от 10 штук 299 руб",
-      "priceMin": 299,
-      "priceMax": 299,
-      "category": "Электроника: аксессуары для мобильных телефонов, чехлы, зарядные устройства, наушники, лампы, микрофоны, power-банки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Aklidi_8725.webp",
-      "supplierId": "aklidi",
-      "supplierName": "Поставщик электроники Ali - Assess Москва 30 линия 32 контейнер",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 30 · контейнер 32",
-      "placeUnclear": false,
-      "dhash": "64663e18d9cada9a"
-    },
-    {
-      "id": "Erkin2021/34761",
-      "channel": "Erkin2021",
-      "postId": "34761",
-      "post": "https://t.me/Erkin2021/34761",
-      "date": "2026-12-18T08:42:29+00:00",
-      "title": "Получи шикарную кофту с пуговичка пуговицы рабочие очень хороших качество тянется хорошо…",
-      "text": "Получи шикарную кофту с пуговичка пуговицы рабочие очень хороших качество тянется хорошо размер 40-48\nЦена 900р\nДля заказа пишите сюда.\nВК,   https://vk.ru/erkin2021e\n\nТелеграм канал https://t.me/Erkin2021\nлс -телеграм @Erkin2019\n\nМакс канал\n\nhttps://max.ru/channel_Erkin\n\nНаше место К.А 2В-22",
-      "priceMin": 900,
-      "priceMax": 900,
-      "category": "Женские кофты",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Erkin2021_34761.webp",
-      "supplierId": "erkin2021",
-      "supplierName": "\"Модный Мир\" Т.К Садовод",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А · пав. 2В-22",
-      "placeUnclear": false,
-      "contact": "Erkin2019",
-      "dhash": "a8c0e58cdadae973"
-    },
-    {
-      "id": "TelliFashion/70687",
-      "channel": "TelliFashion",
-      "postId": "70687",
-      "post": "https://t.me/TelliFashion/70687",
-      "date": "2026-12-18T08:40:13+00:00",
-      "title": "ДОСТУПНЫ К ЗАКАЗУ",
-      "text": "💐ДОСТУПНЫ К ЗАКАЗУ💐\nКрутые куртки NO NAME😍\nНаполнитель: холлофайбер\nЦена:\nОпт: 3000₽ (S S M M)\nШтучно: 3500₽\nРозница для себя: 4500₽\nРазмер: S M\nЗаказать: @Telli1Fashion",
-      "priceMin": 3000,
-      "priceMax": 4500,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "розница"
-      ],
-      "photo": "assets/feed/TelliFashion_70687.webp",
-      "supplierId": "tellifashion",
-      "supplierName": "TELLI | Женская одежда ТК Садовод | Опт",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус М · Линия 98 · пав. 81",
-      "placeUnclear": true,
-      "contact": "Telli1Fashion",
-      "dhash": "f7b3b37a736bea73"
-    },
-    {
-      "id": "dinhmy93/36845",
-      "channel": "dinhmy93",
-      "postId": "36845",
-      "post": "https://t.me/dinhmy93/36845",
-      "date": "2026-12-18T08:38:13+00:00",
-      "title": "футболка хорошая!",
-      "text": "футболка хорошая!\nРазмер: 44/54  ОВЕРСАЙЗ\nсостав : 90% хлопок 10% лайкра - хорошие .\nЦена уп: 230*5=1150р\nЦена шт: 250 ( рублей)\nлинии 2г-30 места корпус А\nvk.com/dinhmy\nтелеграмм и ватсап :89775198355 и 89096668355",
-      "priceMin": 250,
-      "priceMax": 1150,
-      "category": "Футболки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/dinhmy93_36845.webp",
-      "supplierId": "stall-sadovod-k-a-p-2g-30",
-      "supplierName": "Tkhi Khyong Fam",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А · пав. 2Г-30",
-      "placeUnclear": false,
-      "dhash": "69eccece90c8d0c8"
-    },
-    {
-      "id": "mazur_hall_opt/135913",
-      "channel": "mazur_hall_opt",
-      "postId": "135913",
-      "post": "https://t.me/mazur_hall_opt/135913",
-      "date": "2026-12-18T08:38:08+00:00",
-      "title": "Водолазка",
-      "text": "Водолазка\n▪️ Арт 46(3)\n▪️ Размер единый 42 – 48\n▪️ Цена 650₽\n\nЮбка                                                                                         ▪️Арт 3039-2                                            ▪️Размеры s,m,l,xl                                         ▪️Цена 1610 рублей                                              Спандекс",
-      "priceMin": 650,
-      "priceMax": 1610,
-      "category": "Женская одежда: женскую одежду, футболки, майки, туники, платья, брюки, юбки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/mazur_hall_opt_135913.webp",
-      "supplierId": "mazur_hall_opt",
-      "supplierName": "Поставщик женской одежды ТЦ линия 18 место 34",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ линия 18 место 34",
-      "placeUnclear": true,
-      "dhash": "161c3627a57163c3"
-    },
-    {
-      "id": "P182223/737",
-      "channel": "P182223",
-      "postId": "737",
-      "post": "https://t.me/P182223/737",
-      "date": "2026-12-18T08:36:18+00:00",
-      "title": "На днях ещё получим",
-      "text": "На днях ещё получим 🤩🤩🤩\n\nУспейте бронировать 🧑‍🎓\n\nДля заказа напишите 👨‍💻\n@+79175355907📞",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Инструменты, снегоуборщики, техника, хозтовары",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/P182223_737.webp",
-      "supplierId": "p182223",
-      "supplierName": "Прямые поставщик Р18-22-23",
-      "markets": [
-        "Южные ворота"
-      ],
-      "pavilion": "линия Р18, павильоны 22–23",
-      "placeUnclear": false,
-      "dhash": "d4d4d4e0f1c189e9"
-    },
-    {
-      "id": "Aziz_Azizov_07/212525",
-      "channel": "Aziz_Azizov_07",
-      "postId": "212525",
-      "post": "https://t.me/Aziz_Azizov_07/212525",
-      "date": "2026-12-18T08:35:20+00:00",
-      "title": "Обувь · Поставщик обуви салют: 2-3-04",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Обувь: обувь, кеды, кроссовки, туфли, ботинки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Aziz_Azizov_07_212525.webp",
-      "supplierId": "aziz_azizov_07",
-      "supplierName": "Поставщик обуви салют: 2-3-04",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "салют: 2-3-04",
-      "placeUnclear": false,
-      "dhash": "c9e773686ce49c0a"
-    },
-    {
-      "id": "aksesuar6/6967",
-      "channel": "aksesuar6",
-      "postId": "6967",
-      "post": "https://t.me/aksesuar6/6967",
-      "date": "2026-12-18T08:32:16+00:00",
-      "title": "Увлажнители с ушками!",
-      "text": "⚜️⚜️⚜️⚜️🔥🔥⚜️⚜️⚜️⚜️\n       🔥 🔥🔥🔥🔥🔥🔥🔥\n   Увлажнители с ушками!\n\nЦена: ****₽!\nВ ящике: 24шт!\n\n⚡️Заказать⤵️\n📞 Муса        ✈️  Муса\n📞 Амон        ✈️ Амон\n📞 ✈️  @Cyxpo61 Сухроб\n\n☝️☝️☝️☝️☝️☝️☝️\nОткрывайте медию и смотрите выше, у нас большой ассортимент !",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Электроника: Тв товары",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/aksesuar6_6967.webp",
-      "supplierId": "aksesuar6",
-      "supplierName": "Поставщик товаров из КИТАЯ! 20-25",
-      "markets": [
-        "Южные ворота"
-      ],
-      "pavilion": "20-25",
-      "placeUnclear": true,
-      "contact": "Cyxpo61",
-      "dhash": "460e32d3d951400c"
-    },
-    {
-      "id": "husniddin2b08kb/120182",
-      "channel": "husniddin2b08kb",
-      "postId": "120182",
-      "post": "https://t.me/husniddin2b08kb/120182",
-      "date": "2026-12-18T08:31:48+00:00",
-      "title": "Легенда снова в наличии",
-      "text": "Легенда снова в наличии❤️\nПолучили пушистый шуба -когда одна вещь меняет весь образ\nТот самый образ ради которого хочется выйти из дома\nКофе с подругой прогулка по городу или встреча которую давно ждали - повод найдётся\nКачество люкс\nДлина 60см\nРазмер: 42 44 46 48\nЦена ШТ : 5000₽\nРасцветка: капучино",
-      "priceMin": 5000,
-      "priceMax": 5000,
-      "category": "Куртки и пуховики",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/husniddin2b08kb_120182.webp",
-      "supplierId": "husniddin2b08kb",
-      "supplierName": "Поставщик женской одежды ТЦ корпус Б, 2В-43",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ корпус Б, 2В-43",
-      "placeUnclear": false,
-      "dhash": "7d3b3676a6a69c18",
-      "grp": "husniddin2b08kb/120182"
-    },
-    {
-      "id": "PAA3Rm9QsucwZjI6/18034",
-      "channel": "PAA3Rm9QsucwZjI6",
-      "postId": "18034",
-      "post": "https://t.me/PAA3Rm9QsucwZjI6/18034",
-      "date": "2026-12-18T08:31:19+00:00",
-      "title": "ОСТАЛОСЬ ТОЛЬКО КРАСНОМ ЦВЕТЕ 44-46",
-      "text": "❤️ОСТАЛОСЬ ТОЛЬКО КРАСНОМ ЦВЕТЕ 44-46❤️\n\n🌷ПРЕМИУМ КАЧЕСТВА 🌷\n\nЦена: опт 15500 руб\nЦена: штучно 16500 руб\n\nДлина:  75 см\n\nРазмеры: 44,46,\n\n__\nНомер для заказа:\n☎️+7 910 426-18-13 Соня\n☎️+7 977 101 -18-13 Елена\n☎️+ 7 926 860-13-15 Эмиль\n\nНаш адрес: СТ9-18",
-      "priceMin": 15500,
-      "priceMax": 16500,
-      "category": "Женская одежда",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/PAA3Rm9QsucwZjI6_18034.webp",
-      "supplierId": "paa3rm9qsucwzji6",
-      "supplierName": "Магазин эксклюзивной верхней женской одежды СТ9-18",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "СТ9-18",
-      "placeUnclear": false,
-      "dhash": "70f0f0c8c8b894e4"
-    },
-    {
-      "id": "drz44/74727",
-      "channel": "drz44",
-      "postId": "74727",
-      "post": "https://t.me/drz44/74727",
-      "date": "2026-12-18T08:30:06+00:00",
-      "title": "ТЁПЛЫЙ КОСТЮМ-ТРОЙКА",
-      "text": "🔥 ТЁПЛЫЙ КОСТЮМ-ТРОЙКА 🔥\n\nЖилетка с капюшоном + свитер + штаны — удобный комплект для прохладной погоды! 💜 Носите вместе или сочетайте каждую вещь отдельно.\n\n🧶 Ткань: мягкий флис с начёсом\n📏 Размеры: 44–46, 46–48, 50–52, 54–56\n💰 Цена за тройку — 1400 ₽",
-      "priceMin": 1400,
-      "priceMax": 1400,
-      "category": "Штаны и джоггеры",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_74727.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "d5dd9858d82a319d"
-    },
-    {
-      "id": "detskie_veshi_sadovod/17002",
-      "channel": "detskie_veshi_sadovod",
-      "postId": "17002",
-      "post": "https://t.me/detskie_veshi_sadovod/17002",
-      "date": "2026-12-18T08:29:25+00:00",
-      "title": "Ликвидация 🔸🎀комбинезон 👸",
-      "text": "Ликвидация 🔸🎀комбинезон  👸 🎀\nРост 59.73,90\n\n🎀цена :799₽\n📦 В наличии\n📍 25 линия • 65\n✨ Отличное качество\n📦 Отправка по России\n⚡️telegram: https://t.me/detskie_veshi_sadovod\n\nТелеграмм ✍️ \n\n💙группа детской одежды: https://vk.com/sadovod_detskaya_odejda777\n\n📌 Фото представлено для ознакомления. Реальный товар может незначительно отличаться от изображения по оттенку и отдельным деталям.\n\n🌷 Количество ограничено — успейте заказать свой размер!",
-      "priceMin": 799,
-      "priceMax": 799,
-      "category": "Детская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/detskie_veshi_sadovod_17002.webp",
-      "supplierId": "detskie_veshi_sadovod",
-      "supplierName": "PONY KIDS | Детская одежда",
-      "markets": [
-        "Садовод",
-        "ТЯК"
-      ],
-      "pavilion": "линия 25, павильон 65 (также заявлена точка на ТЯК)",
-      "placeUnclear": false,
-      "dhash": "67cfdf77f65c5347"
-    },
-    {
-      "id": "TelliFashion/70680",
-      "channel": "TelliFashion",
-      "postId": "70680",
-      "post": "https://t.me/TelliFashion/70680",
-      "date": "2026-12-18T08:27:09+00:00",
-      "title": "ДОСТУПНЫ К ЗАКАЗУ",
-      "text": "💐ДОСТУПНЫ К ЗАКАЗУ💐\nКрутые куртки NO NAME😍\nНаполнитель: холлофайбер\nЦена:\nОпт: 3000₽ (S S M M)\nШтучно: 3500₽\nРозница для себя: 4500₽\nРазмер: S M\nЗаказать: @Telli1Fashion",
-      "priceMin": 3000,
-      "priceMax": 4500,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "розница"
-      ],
-      "photo": "assets/feed/TelliFashion_70680.webp",
-      "supplierId": "tellifashion",
-      "supplierName": "TELLI | Женская одежда ТК Садовод | Опт",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус М · Линия 98 · пав. 81",
-      "placeUnclear": true,
-      "contact": "Telli1Fashion",
-      "dhash": "4c12313961606463"
-    },
-    {
-      "id": "Khojamkulov_G88/143488",
-      "channel": "Khojamkulov_G88",
-      "postId": "143488",
-      "post": "https://t.me/Khojamkulov_G88/143488",
-      "date": "2026-12-18T08:20:51+00:00",
-      "title": "Пиджак горох",
-      "text": "Пиджак горох  ✔️\nКачество: Люкс Фабричный\n\n🧵 Материал: ￼ министр с подкладками !!!\n\n📏 Размеры: S идут 42-44-46\n      Размер : М идут  46-48-50-52 !!!\n\n🎨 Цвета: коричневый ￼ ,черный ,белый\n\n💵 Цена: шт 2500₽\nЦена оптом:2300₽",
-      "priceMin": 2300,
-      "priceMax": 2500,
-      "category": "Женская одежда",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/Khojamkulov_G88_143488.webp",
-      "supplierId": "khojamkulov_g88",
-      "supplierName": "ilhom Style | женская одежда",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 2Д-28",
-      "placeUnclear": false,
-      "dhash": "6160cbebe8e0c6e6"
-    },
-    {
-      "id": "amarmirzoev/10576",
-      "channel": "amarmirzoev",
-      "postId": "10576",
-      "post": "https://t.me/amarmirzoev/10576",
-      "date": "2026-12-18T08:19:04+00:00",
-      "title": "Кроссовки женские · Обувь люкс Шутучна линия 27…павильон 38",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Кроссовки женские",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/amarmirzoev_10576.webp",
-      "supplierId": "amarmirzoev",
-      "supplierName": "Обувь люкс Шутучна линия 27…павильон 38",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 27 · пав. 38",
-      "placeUnclear": false,
-      "dhash": "6aeace9294abb1eb"
-    },
-    {
-      "id": "sadovod123/101807",
-      "channel": "sadovod123",
-      "postId": "101807",
-      "post": "https://t.me/sadovod123/101807",
-      "date": "2026-12-18T08:18:25+00:00",
-      "title": "Легенда снова в наличии",
-      "text": "Легенда снова в наличии❤️\nПолучили пушистый шуба -когда одна вещь меняет весь образ\nТот самый образ ради которого хочется выйти из дома\nКофе с подругой прогулка по городу или встреча которую давно ждали - повод найдётся\nКачество люкс\nДлина 60см\nРазмер: 42 44 46 48\nЦена УПК: 4500₽\nЦена ШТ : 4999₽\nРасцветка: капучино",
-      "priceMin": 4500,
-      "priceMax": 4999,
-      "category": "Куртки и пуховики",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/sadovod123_101807.webp",
-      "supplierId": "sadovod123",
-      "supplierName": "Магазин качественной современной женской одежды «МОНРО» Корпус Б, 2а-39",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 2а-39",
-      "placeUnclear": false,
-      "dhash": "7d3b3676a6a69c18",
-      "grp": "husniddin2b08kb/120182"
-    },
-    {
-      "id": "gmrusoptom/10059",
-      "channel": "gmrusoptom",
-      "postId": "10059",
-      "post": "https://t.me/gmrusoptom/10059",
-      "date": "2026-12-18T08:18:03+00:00",
-      "title": "YSABEL MORA — встречайте новинки из Испании!",
-      "text": "🇪🇸 YSABEL MORA — встречайте новинки из Испании!\nБольшое поступление женского и мужского белья! Широкие размерные ряды, востребованные модели и классические цвета.\n🖤 БАЗОВАЯ КОЛЛЕКЦИЯ\nБюстгальтеры — чашки B, C, D, E:\n• 10158 — 1 835 ₽\n• 10159 — 1 835 ₽\n• 10160 — 2 170 ₽\nТрусики — размеры S–XXL:\n• 10187 — бразильяно, 690 ₽\n• 10188 — слипы Midi, 755 ₽\n• 10190 — высокие корректирующие трусики, 1 035 ₽\n🌸 ЖЕНСКОЕ БЕЛЬЁ В УПАКОВКАХ\nНежные оттенки, размеры M–XL.\n• 19556 — трусики Midi, 2 шт. в упаковке — 880 ₽\n🔥 МУЖСКАЯ КОЛЛЕКЦИЯ\n• 20158 — облегающие боксеры, 3 шт. в упаковке — 1 835 ₽\nРазмеры M–XXL.\n📦 Все новинки в наличии! Формируйте размерные ряды и пополняйте ассортимент вашего магазина вместе с GRANDEMARCA!\n#нижнеебелье #бельеGRANDEMARCA #бельеоптом #бельеврозницу #магазинбелья #бельеизналичия",
-      "priceMin": 690,
-      "priceMax": 10160,
-      "category": "Нижнее белье",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "розница",
-        "упаковка"
-      ],
-      "photo": "assets/feed/gmrusoptom_10059.webp",
-      "supplierId": "gmrusoptom",
-      "supplierName": "GRANDEMARCA — Нижнее бельё Оптом | ТК Садовод",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А · пав. 2",
-      "placeUnclear": false,
-      "dhash": "336969e8f6b4b27a"
-    },
-    {
-      "id": "konessStyleSs/1648",
-      "channel": "konessStyleSs",
-      "postId": "1648",
-      "post": "https://t.me/konessStyleSs/1648",
-      "date": "2026-12-18T08:18:01+00:00",
-      "title": "Новое поступление !",
-      "text": "Новое поступление !\n\nПиджак в гусарском стиле\nРазмер S M\n\nЦена штучно 4500₽\n\n___________________\nНомер для заказа:\n+79855124323\nМенеджер в телеграмм @KonessStylES\n\nНаш адрес:\nСадовод, ТЦ корпус Б, 1 этаж, линия В, павильон 06",
-      "priceMin": 4500,
-      "priceMax": 4500,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/konessStyleSs_1648.webp",
-      "supplierId": "konessstyless",
-      "supplierName": "Стильные новинки женской одежды! корпус Б, 1В-06",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "корпус Б, 1В-06",
-      "placeUnclear": false,
-      "contact": "KonessStylES",
-      "dhash": "1b1b316571393131"
-    },
-    {
-      "id": "detskie_veshi_sadovod/16999",
-      "channel": "detskie_veshi_sadovod",
-      "postId": "16999",
-      "post": "https://t.me/detskie_veshi_sadovod/16999",
-      "date": "2026-12-18T08:15:32+00:00",
-      "title": "костюм двойка флис 👸",
-      "text": "🔸🎀костюм двойка  флис 👸 🎀\nРост 80•90•100•110•120•\nУпаковка 6*950\nИнтернет магазин: 1000\n🎀Розница:1050\n📦 В наличии\n📍 25 линия • 65\n✨ Отличное качество\n📦 Отправка по России\n⚡️telegram: https://t.me/detskie_veshi_sadovod\n\nТелеграмм ✍️ \n\n💙группа детской одежды: https://vk.com/sadovod_detskaya_odejda777\n\n📌 Фото представлено для ознакомления. Реальный товар может незначительно отличаться от изображения по оттенку и отдельным деталям.\n\n🌷 Количество ограничено — успейте заказать свой размер!",
-      "priceMin": 1050,
-      "priceMax": 1050,
-      "category": "Детская одежда",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "розница",
-        "упаковка"
-      ],
-      "photo": "assets/feed/detskie_veshi_sadovod_16999.webp",
-      "supplierId": "detskie_veshi_sadovod",
-      "supplierName": "PONY KIDS | Детская одежда",
-      "markets": [
-        "Садовод",
-        "ТЯК"
-      ],
-      "pavilion": "линия 25, павильон 65 (также заявлена точка на ТЯК)",
-      "placeUnclear": false,
-      "dhash": "f2f2766b561633f8"
-    },
-    {
-      "id": "Aklidi/8724",
-      "channel": "Aklidi",
-      "postId": "8724",
-      "post": "https://t.me/Aklidi/8724",
-      "date": "2026-12-18T08:12:15+00:00",
-      "title": "Сетевое зарядное устройство Samsung 65W",
-      "text": "Сетевое зарядное устройство Samsung 65W\n\n• Мощность до 65 Вт • Samsung — Super Fast Charging\n• Xiaomi — Mi Turbo Charge • Поддержка быстрой зарядки •\n1-Выход USB\nИ встреный кабель Type-c\n\n 💰💰💰Цена от 10 штук 449 руб",
-      "priceMin": 449,
-      "priceMax": 449,
-      "category": "Электроника: аксессуары для мобильных телефонов, чехлы, зарядные устройства, наушники, лампы, микрофоны, power-банки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Aklidi_8724.webp",
-      "supplierId": "aklidi",
-      "supplierName": "Поставщик электроники Ali - Assess Москва 30 линия 32 контейнер",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 30 · контейнер 32",
-      "placeUnclear": false,
-      "dhash": "08b0ccc8d8e2f088"
-    },
-    {
-      "id": "mazur_hall_opt/135892",
-      "channel": "mazur_hall_opt",
-      "postId": "135892",
-      "post": "https://t.me/mazur_hall_opt/135892",
-      "date": "2026-12-18T08:11:26+00:00",
-      "title": "Жилет",
-      "text": "Жилет\n▪️ Арт 9757\n▪️ Размер единый 44 – 50\n▪️ Цена 980₽",
-      "priceMin": 980,
-      "priceMax": 980,
-      "category": "Женская одежда: женскую одежду, футболки, майки, туники, платья, брюки, юбки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/mazur_hall_opt_135892.webp",
-      "supplierId": "mazur_hall_opt",
-      "supplierName": "Поставщик женской одежды ТЦ линия 18 место 34",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ линия 18 место 34",
-      "placeUnclear": true,
-      "dhash": "13313979c9c5b191"
-    },
-    {
-      "id": "Khojamkulov_G88/143479",
-      "channel": "Khojamkulov_G88",
-      "postId": "143479",
-      "post": "https://t.me/Khojamkulov_G88/143479",
-      "date": "2026-12-18T08:11:10+00:00",
-      "title": "Трендовый кофта",
-      "text": "New collection😍\nТрендовый кофта 🤍\n🎨Цвета: Коричневый черный белый бежевый голубой серый\nТкань: Фабричный Китай (95% хлопок 5% спандекс )\nКачество премиум 🔥\nРазмеры: 42 44 46 48\n\nЦена: шт 350₽\nЦена: опт 5*300₽\n\nЗаказать 👇        Информация 👇\n Telegram  📱  MAX\nподписывайтесь на наш канал\n📱   MAX   👈",
-      "priceMin": 300,
-      "priceMax": 350,
-      "category": "Женская одежда",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/Khojamkulov_G88_143479.webp",
-      "supplierId": "khojamkulov_g88",
-      "supplierName": "ilhom Style | женская одежда",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 2Д-28",
-      "placeUnclear": false,
-      "dhash": "046887b60e4b4f4e"
-    },
-    {
-      "id": "likebrand_opt/56974",
-      "channel": "likebrand_opt",
-      "postId": "56974",
-      "post": "https://t.me/likebrand_opt/56974",
-      "date": "2026-12-18T08:10:12+00:00",
-      "title": "Одежда, обувь, сумки, очки, украшения · Like Brand (ЛайкБренд)",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Одежда, обувь, сумки, очки, украшения",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/likebrand_opt_56974.webp",
-      "supplierId": "likebrand_opt",
-      "supplierName": "Like Brand (ЛайкБренд)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "линия 12, павильон 80",
-      "placeUnclear": false,
-      "dhash": "84d8dc47cdc58c8c"
-    },
-    {
-      "id": "likebrand_opt/56973",
-      "channel": "likebrand_opt",
-      "postId": "56973",
-      "post": "https://t.me/likebrand_opt/56973",
-      "date": "2026-12-18T08:10:12+00:00",
-      "title": "Одежда, обувь, сумки, очки, украшения · Like Brand (ЛайкБренд)",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Одежда, обувь, сумки, очки, украшения",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/likebrand_opt_56973.webp",
-      "supplierId": "likebrand_opt",
-      "supplierName": "Like Brand (ЛайкБренд)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "линия 12, павильон 80",
-      "placeUnclear": false,
-      "dhash": "70e1c4b6635d4d98"
-    },
-    {
-      "id": "Aklidi/8723",
-      "channel": "Aklidi",
-      "postId": "8723",
-      "post": "https://t.me/Aklidi/8723",
-      "date": "2026-12-18T08:10:11+00:00",
-      "title": "Сетевое зарядное устройство Samsung 65W",
-      "text": "Сетевое зарядное устройство Samsung 65W\n\n• Мощность до 65 Вт • Samsung — Super Fast Charging  • Xiaomi — Mi Turbo Charge • Поддержка быстрой зарядки • Выход USB-A • Кабель Type-C в комплекте •\n\n💰💰💰Цена от 10 штук 399 руб",
-      "priceMin": 399,
-      "priceMax": 399,
-      "category": "Электроника: аксессуары для мобильных телефонов, чехлы, зарядные устройства, наушники, лампы, микрофоны, power-банки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Aklidi_8723.webp",
-      "supplierId": "aklidi",
-      "supplierName": "Поставщик электроники Ali - Assess Москва 30 линия 32 контейнер",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 30 · контейнер 32",
-      "placeUnclear": false,
-      "dhash": "46f0c8d8d97272f4"
-    },
-    {
-      "id": "baisrshop0093/54807",
-      "channel": "baisrshop0093",
-      "postId": "54807",
-      "post": "https://t.me/baisrshop0093/54807",
-      "date": "2026-12-18T08:10:02+00:00",
-      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/baisrshop0093_54807.webp",
-      "supplierId": "baisrshop0093",
-      "supplierName": "Поставщик сумок Basir shop 23-33",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "23-33",
-      "placeUnclear": false,
-      "dhash": "2ce8f8b953e2c011"
-    },
-    {
-      "id": "baisrshop0093/54805",
-      "channel": "baisrshop0093",
-      "postId": "54805",
-      "post": "https://t.me/baisrshop0093/54805",
-      "date": "2026-12-18T08:09:38+00:00",
-      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/baisrshop0093_54805.webp",
-      "supplierId": "baisrshop0093",
-      "supplierName": "Поставщик сумок Basir shop 23-33",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "23-33",
-      "placeUnclear": false,
-      "dhash": "0c29f8cd9990e0e0"
-    },
-    {
-      "id": "baisrshop0093/54803",
-      "channel": "baisrshop0093",
-      "postId": "54803",
-      "post": "https://t.me/baisrshop0093/54803",
-      "date": "2026-12-18T08:09:33+00:00",
-      "title": "Сумки и аксессуары · Поставщик сумок Basir shop 23-33",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Сумки и аксессуары: сумки, женские сумки, брендовые сумки, сумки через плечо",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/baisrshop0093_54803.webp",
-      "supplierId": "baisrshop0093",
-      "supplierName": "Поставщик сумок Basir shop 23-33",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "23-33",
-      "placeUnclear": false,
-      "dhash": "2669f8cc13d3c0f1"
-    },
-    {
-      "id": "detskie_veshi_sadovod/16997",
-      "channel": "detskie_veshi_sadovod",
-      "postId": "16997",
-      "post": "https://t.me/detskie_veshi_sadovod/16997",
-      "date": "2026-12-18T08:09:12+00:00",
-      "title": "Ликвидация",
-      "text": "Ликвидация\nТройка хлопок\nКомплект: рубашка + вязаный кардиган  + брюки.\nУютный и нарядный образ для маленького модника — комфортно, аккуратно и стильно.\n\nБежевый:80•90\n🎀 цена: 1200₽\n📦 В наличии\n📍 25 линия • 65 контейнер\n✨ Отличное качество\n📦 Отправка по России\n⚡️telegram: https://t.me/detskie_veshi_sadovod\n\nТелеграмм ✍️ \n\n💙группа детской одежды: https://vk.com/sadovod_detskaya_odejda777\n\n🌷 Количество ограничено — успейте заказать свой размер!",
-      "priceMin": 1200,
-      "priceMax": 1200,
-      "category": "Штаны и джоггеры",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/detskie_veshi_sadovod_16997.webp",
-      "supplierId": "detskie_veshi_sadovod",
-      "supplierName": "PONY KIDS | Детская одежда",
-      "markets": [
-        "Садовод",
-        "ТЯК"
-      ],
-      "pavilion": "линия 25, павильон 65 (также заявлена точка на ТЯК)",
-      "placeUnclear": false,
-      "dhash": "c3d95c2c8c8a0a3f"
-    },
-    {
-      "id": "mazur_hall_opt/135885",
-      "channel": "mazur_hall_opt",
-      "postId": "135885",
-      "post": "https://t.me/mazur_hall_opt/135885",
-      "date": "2026-12-18T08:09:01+00:00",
-      "title": "Рубашка",
-      "text": "Рубашка\n▪️арт 1B2316\n▪️размеры xs-2xl\n▪️цена 630₽\n\nБрюки бандажные                                              ▪️VIVO                                                  ▪️Арт 2308                                                                                                     ▪️Размер xs,s,m,l,xl,2xl                                         ▪️Цена 850₽                                        ▪️Плотный трикотаж",
-      "priceMin": 630,
-      "priceMax": 850,
-      "category": "Штаны и джоггеры",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/mazur_hall_opt_135885.webp",
-      "supplierId": "mazur_hall_opt",
-      "supplierName": "Поставщик женской одежды ТЦ линия 18 место 34",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ линия 18 место 34",
-      "placeUnclear": true,
-      "dhash": "1713296d938bab23"
-    },
-    {
-      "id": "sadavod0707/18171",
-      "channel": "sadavod0707",
-      "postId": "18171",
-      "post": "https://t.me/sadavod0707/18171",
-      "date": "2026-12-18T08:07:58+00:00",
-      "title": "Корея 🇰🇷",
-      "text": "Корея 🇰🇷 🇰🇷\n Брюки костюмная ткань 🔥🔥🔥.\nРазмер единый 48-52.\n Цена 3100 оптом\nЦена 3600 штук 🔥🔥🔥💣💣💣\n\n Блузка  мокрый шёлк 🔥🔥🔥.  Хит продаж ❗❗❗.\nРазмер единый 50-56.\n  Цена 3400 оптом\nЦена 3900 штук 🔥🔥💣💣\n\n━━",
-      "priceMin": 3100,
-      "priceMax": 3900,
-      "category": "Штаны и джоггеры",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/sadavod0707_18171.webp",
-      "supplierId": "sadavod0707",
-      "supplierName": "Поставщик женской одежды 18-115-117",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "18-115-117",
-      "placeUnclear": false,
-      "dhash": "176b6bedcb37534a",
-      "grp": "koreya0101/107468"
-    },
-    {
-      "id": "sadavod0707/18170",
-      "channel": "sadavod0707",
-      "postId": "18170",
-      "post": "https://t.me/sadavod0707/18170",
-      "date": "2026-12-18T08:07:57+00:00",
-      "title": "% махер",
-      "text": "100% махер\nЦена оптом 2000₽\nЦена штучно 3000₽",
-      "priceMin": 2000,
-      "priceMax": 3000,
-      "category": "Женская одежда: блузки, рубашки, платья, костюмы, брюки, топы, юбки, костюмы двойки",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/sadavod0707_18170.webp",
-      "supplierId": "sadavod0707",
-      "supplierName": "Поставщик женской одежды 18-115-117",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "18-115-117",
-      "placeUnclear": false,
-      "dhash": "174978368e9eb62e",
-      "grp": "koreya0101/107467"
-    },
-    {
-      "id": "detskie_veshi_sadovod/16995",
-      "channel": "detskie_veshi_sadovod",
-      "postId": "16995",
-      "post": "https://t.me/detskie_veshi_sadovod/16995",
-      "date": "2026-12-18T08:06:46+00:00",
-      "title": "Пижама🤎хлопок",
-      "text": "Пижама🤎хлопок\nКрасный :120,130\nЗеленый:•130\nЦена:700₽\n📦 В наличии\n📍 25 линия • 65\n✨ Отличное качество\n📦 Отправка по России\n⚡️telegram: https://t.me/detskie_veshi_sadovod\n\nТелеграмм ✍️ \n\n💙группа детской одежды: https://vk.com/sadovod_detskaya_odejda777\n\n📌 Фото представлено для ознакомления. Реальный товар может незначительно отличаться от изображения по оттенку и отдельным деталям.\n\n🌷 Количество ограничено — успейте заказать свой размер!",
-      "priceMin": 700,
-      "priceMax": 700,
-      "category": "Детская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/detskie_veshi_sadovod_16995.webp",
-      "supplierId": "detskie_veshi_sadovod",
-      "supplierName": "PONY KIDS | Детская одежда",
-      "markets": [
-        "Садовод",
-        "ТЯК"
-      ],
-      "pavilion": "линия 25, павильон 65 (также заявлена точка на ТЯК)",
-      "placeUnclear": false,
-      "dhash": "c5d9983c68e9e468"
-    },
-    {
-      "id": "Khojamkulov_G88/143470",
-      "channel": "Khojamkulov_G88",
-      "postId": "143470",
-      "post": "https://t.me/Khojamkulov_G88/143470",
-      "date": "2026-12-18T08:04:28+00:00",
-      "title": "DVOECA",
-      "text": "New Collection Exclusive DVOECA🍒\nШикарная двойка 2026🔝\n\nТкань: Двухнитка ( Футер )\nЦвета: Белый, Бежевый и Чёрный 😍\nРазмер OVERSIZE (42-48)\n\nЦена: 1100 руб\n\nЗаказать 👇        Информация 👇\n Telegram  📱  MAX\nподписывайтесь на наш канал\n📱   MAX   👈",
-      "priceMin": 1100,
-      "priceMax": 1100,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Khojamkulov_G88_143470.webp",
-      "supplierId": "khojamkulov_g88",
-      "supplierName": "ilhom Style | женская одежда",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 2Д-28",
-      "placeUnclear": false,
-      "dhash": "0e0cb69bd6f4181a"
-    },
-    {
-      "id": "boryamirzoev/28071",
-      "channel": "boryamirzoev",
-      "postId": "28071",
-      "post": "https://t.me/boryamirzoev/28071",
-      "date": "2026-12-18T08:01:45+00:00",
-      "title": "Набор покрывал Esev collection",
-      "text": "Набор покрывал Esev collection\n\nВсесезонные покрывало для вашего дома\n\nПроизводства Турция\n\nКомплектация размера Евро max\n\nПокрывало 1шт. 240*260см\nНаволочки 2шт. 50*70см\n\nСтоимость 7000руб\n\nТип упаковки :  Подарочная 📦\n\nКорпус А 2Б-65\n\nДля оформления заказа строго по этим номерам ⬇️\n\nWhatsApp\n\nhttp://wa.me/+79267373757\n\nМира 🛍\n\nТелеграмм\n\nhttps://t.me/boryamirzoev\n\nМира ✍️\n\nМАХ\n+79267373757\nМира 💅",
-      "priceMin": 7000,
-      "priceMax": 7000,
-      "category": "Аксессуары",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "упаковка"
-      ],
-      "photo": "assets/feed/boryamirzoev_28071.webp",
-      "supplierId": "boryamirzoev",
-      "supplierName": "Поставщик текстиля Боря Корпус А, 2Б-65",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 2Б-65",
-      "placeUnclear": false,
-      "dhash": "7959dd3d2b496839"
-    },
-    {
-      "id": "bleskfashionclothes/47568",
-      "channel": "bleskfashionclothes",
-      "postId": "47568",
-      "post": "https://t.me/bleskfashionclothes/47568",
-      "date": "2026-12-18T08:00:45+00:00",
-      "title": "Шорты эко-кожа",
-      "text": "🔥🔥🔥🔥🔥\nnew collection 26/27\n\n🛍Шорты эко-кожа🛍\nАрт. 2653\n\n🩶Цена:\nОпт (упаковкой от 4 шт) - 1100₽\nОпт с разбивкой  - 1400₽\n\n🔴Цвет: шоколадный;\n🔴Размеры: S, M, L;\n\n✅Дополнительная скидка от оптовой цены при покупке крупной партии\n\nМаркировка Честный Знак.\n🩶ОФОРМИТЬ ЗАКАЗ🩶\n\n📱 ТГ 📱 WA 📱 ВК 📱 МАКС\n\nНомер для связи: +7 926 150 18 00",
-      "priceMin": 1100,
-      "priceMax": 1400,
-      "category": "Костюмы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/bleskfashionclothes_47568.webp",
-      "supplierId": "bleskfashionclothes",
-      "supplierName": "БЛЕСК || ОДЕЖДА ОПТОМ || САДОВОД Б 2-В-77",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б · пав. 2В-77",
-      "placeUnclear": false,
-      "dhash": "8ec36b6a44627848"
-    },
-    {
-      "id": "drz44/74725",
-      "channel": "drz44",
-      "postId": "74725",
-      "post": "https://t.me/drz44/74725",
-      "date": "2026-12-18T08:00:14+00:00",
-      "title": "Уютная двойка — всего 1100₽!",
-      "text": "🔥 Уютная двойка — всего 1100₽! 🔥\n\nМягкий флисовый костюм с начёсом для прохладных дней 🤍\n\n✨ Худи с капюшоном и стильной надписью\n✨ Удобные брюки с карманами и узкими манжетами\n✨ Свободная посадка — комфорт на каждый день\n\n📏 Размеры: 44–46 | 48–50 | 52–54\n🧵 Ткань: флис с начёсом\n💰 Цена: 1100₽",
-      "priceMin": 1100,
-      "priceMax": 1100,
-      "category": "Штаны и джоггеры",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_74725.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "d5d91a30192bb195"
-    },
-    {
-      "id": "Stockorokko_baza_opt/29966",
-      "channel": "Stockorokko_baza_opt",
-      "postId": "29966",
-      "post": "https://t.me/Stockorokko_baza_opt/29966",
-      "date": "2026-12-18T08:00:12+00:00",
-      "title": "Женская Платье из премиальной ткани является базовым элементом женского гардероба!…",
-      "text": "Женская Платье из премиальной ткани является базовым элементом женского гардероба! Эффектное, элегантное,  его можно носить во все сезоны! Отличается лаконичным силуэтом, добавляет шарм в образ!\nЦена 1800₽\nУпаковка по 1500₽\nఌ꧁ Размер единый 42/48\nఌ꧁ Ткань кашемир\nСвободный крой\nДлина-87 см\n📍Мы находимся по адресу:\nСадовод, корпус Б, этаж 2Г-66\n\nНаша группа ВКонтакте←\n\nДля связи и оформления заказа жмите⤵️\nTelegram | ВКонтакте",
-      "priceMin": 1500,
-      "priceMax": 1800,
-      "category": "Женские кофты",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "упаковка"
-      ],
-      "photo": "assets/feed/Stockorokko_baza_opt_29966.webp",
-      "supplierId": "stockorokko_baza_opt",
-      "supplierName": "Женская одежда Садовод Б-2Г-66 | СТОКОРОККО",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б · пав. 2Г-66",
-      "placeUnclear": false,
-      "dhash": "4cce47c796369e98"
     }
   ]
 }
