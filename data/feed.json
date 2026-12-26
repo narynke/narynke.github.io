@@ -1,25 +1,144 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T01:13:55.853Z",
+  "updated_at": "2026-12-26T02:11:52.740Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5609,
-    "added": 3,
-    "skippedContra": 45,
-    "skippedNoPhoto": 127,
+    "items": 5611,
+    "added": 5,
+    "skippedContra": 44,
+    "skippedNoPhoto": 125,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 3,
+    "photosOk": 5,
     "photosFail": 0,
-    "pruned": 2,
+    "pruned": 3,
     "groups": 201,
     "grouped": 587,
     "withContact": 555,
     "priceChanges": 29
   },
   "items": [
+    {
+      "id": "optomobuvrr/163457",
+      "channel": "optomobuvrr",
+      "postId": "163457",
+      "post": "https://t.me/optomobuvrr/163457",
+      "date": "2026-12-26T01:27:34+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_163457.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "9094b1efccd8f0e2"
+    },
+    {
+      "id": "optomobuvrr/163455",
+      "channel": "optomobuvrr",
+      "postId": "163455",
+      "post": "https://t.me/optomobuvrr/163455",
+      "date": "2026-12-26T01:27:34+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_163455.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "203373d1d159078d"
+    },
+    {
+      "id": "optomobuvrr/163445",
+      "channel": "optomobuvrr",
+      "postId": "163445",
+      "post": "https://t.me/optomobuvrr/163445",
+      "date": "2026-12-26T01:27:33+00:00",
+      "title": "Обувь · Поставщик обуви Салют: 3-1-21",
+      "text": "",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Обувь",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/optomobuvrr_163445.webp",
+      "supplierId": "optomobuvrr",
+      "supplierName": "Поставщик обуви Салют: 3-1-21",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Салют: 3-1-21",
+      "placeUnclear": false,
+      "dhash": "8c5859e1f078e4bc"
+    },
+    {
+      "id": "ptg82/148035",
+      "channel": "ptg82",
+      "postId": "148035",
+      "post": "https://t.me/ptg82/148035",
+      "date": "2026-12-26T01:09:22+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 250руб\nЦена оптом: 200руб (упак. 10шт=2000руб)\nЧасы, силикон\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:3.2мм\nРазмер ширина ремешки:16мм",
+      "priceMin": 200,
+      "priceMax": 2000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148035.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "0451ec91d4e2b932"
+    },
+    {
+      "id": "ptg82/148026",
+      "channel": "ptg82",
+      "postId": "148026",
+      "post": "https://t.me/ptg82/148026",
+      "date": "2026-12-26T01:09:06+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148026.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "27b731ccc6c37171"
+    },
     {
       "id": "ptg82/148017",
       "channel": "ptg82",
@@ -134038,81 +134157,6 @@
       "pavilion": "3-91",
       "placeUnclear": false,
       "dhash": "b2b272696970b2b2"
-    },
-    {
-      "id": "ptg82/147036",
-      "channel": "ptg82",
-      "postId": "147036",
-      "post": "https://t.me/ptg82/147036",
-      "date": "2026-12-18T01:14:27+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 250руб\nЦена оптом: 200руб (упак. 10шт=2000руб)\nЧасы, силикон\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:3.2мм\nРазмер ширина ремешки:16мм",
-      "priceMin": 200,
-      "priceMax": 2000,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147036.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "6b69a49299c46231"
-    },
-    {
-      "id": "ptg82/147027",
-      "channel": "ptg82",
-      "postId": "147027",
-      "post": "https://t.me/ptg82/147027",
-      "date": "2026-12-18T01:14:11+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа",
-      "priceMin": 180,
-      "priceMax": 1800,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147027.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "bc9cf0f06a656980"
-    },
-    {
-      "id": "ptg82/147018",
-      "channel": "ptg82",
-      "postId": "147018",
-      "post": "https://t.me/ptg82/147018",
-      "date": "2026-12-18T01:13:56+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1000руб\nЦена оптом: 950руб (упак. 10шт=9500руб)\nЧасы, металл\nчасы набор новый\nНабор женский : 2 в1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:40мм\nРазмер ширина ремешки:20мм",
-      "priceMin": 950,
-      "priceMax": 9500,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147018.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "0e5c968e8e969480"
     }
   ]
 }
