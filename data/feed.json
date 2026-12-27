@@ -1,25 +1,48 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T22:53:14.777Z",
+  "updated_at": "2026-12-27T23:50:04.523Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5333,
-    "added": 0,
+    "items": 5334,
+    "added": 1,
     "skippedContra": 41,
     "skippedNoPhoto": 116,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 0,
+    "photosOk": 1,
     "photosFail": 0,
-    "pruned": 4,
+    "pruned": 0,
     "groups": 175,
     "grouped": 501,
     "withContact": 451,
     "priceChanges": 43
   },
   "items": [
+    {
+      "id": "parfum_optom_sodovod/56815",
+      "channel": "parfum_optom_sodovod",
+      "postId": "56815",
+      "post": "https://t.me/parfum_optom_sodovod/56815",
+      "date": "2026-12-27T23:02:23+00:00",
+      "title": "KILIAN — BAMBOO HARMONY",
+      "text": "🌿 KILIAN — BAMBOO HARMONY\n\nАромат утренней свежести, спокойствия и чистоты.\n\n🍋 Верхние ноты — бергамот, нероли, горький апельсин.\n🍃 Сердце — белый чай, бамбук, мимоза.\n🌱 База — лист инжира, мате, дубовый мох.\n\nВоздушный, изысканный и ненавязчивый аромат для ценителей элегантной свежести.\n\n💎 Парфюмерная вода\n🤍 Унисекс\n📦 Объём — 50 мл\nЦена 1250 рублей\n📩 Для заказа пишите в личные сообщения.",
+      "priceMin": 1250,
+      "priceMax": 1250,
+      "category": "Косметика и парфюмерия",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/parfum_optom_sodovod_56815.webp",
+      "supplierId": "parfum_optom_sodovod",
+      "supplierName": "Парфюм Оптом (Джасур)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Г-10 (по посту официального @sadovodtk)",
+      "placeUnclear": false,
+      "dhash": "0b13d3d1d0d4d054"
+    },
     {
       "id": "ptg82/148244",
       "channel": "ptg82",
