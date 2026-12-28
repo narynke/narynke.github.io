@@ -1,25 +1,113 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T20:58:00.214Z",
+  "updated_at": "2026-12-28T21:56:26.072Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5140,
-    "added": 7,
+    "items": 5134,
+    "added": 3,
     "skippedContra": 47,
     "skippedNoPhoto": 117,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 7,
+    "photosOk": 3,
     "photosFail": 0,
-    "pruned": 10,
-    "groups": 149,
-    "grouped": 419,
+    "pruned": 9,
+    "groups": 143,
+    "grouped": 407,
     "withContact": 459,
     "priceChanges": 38
   },
   "items": [
+    {
+      "id": "ptg82/148362",
+      "channel": "ptg82",
+      "postId": "148362",
+      "post": "https://t.me/ptg82/148362",
+      "date": "2026-12-28T21:36:41+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456467436",
+      "text": "Видеообзор: https://vk.com/video-224338143_456467436\nЦена штучно: 350руб\nЦена оптом: 300руб (упак. 10шт=3000руб)\nЧасы, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 300,
+      "priceMax": 3000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_148362.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "65cfe48313331ef4"
+    },
+    {
+      "id": "ptg82/148355",
+      "channel": "ptg82",
+      "postId": "148355",
+      "post": "https://t.me/ptg82/148355",
+      "date": "2026-12-28T21:36:31+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456467438",
+      "text": "Видеообзор: https://vk.com/video-224338143_456467438\n\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, кожа\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_148355.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "2281c662f3380e63",
+      "prevPrice": 200,
+      "priceHist": [
+        [
+          "2026-12-12T09:45",
+          200
+        ],
+        [
+          "2026-12-20T21:35",
+          180
+        ]
+      ]
+    },
+    {
+      "id": "ptg82/148348",
+      "channel": "ptg82",
+      "postId": "148348",
+      "post": "https://t.me/ptg82/148348",
+      "date": "2026-12-28T21:36:21+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 500руб\nЦена оптом: 450руб (упак. 10шт=4500руб)\nЧасы для мужчин, металл\nчасы набор новый\nНабор мужской: 2в 1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:42мм\nРазмер ширина ремешки:22мм",
+      "priceMin": 450,
+      "priceMax": 4500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148348.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "d818b899c9ccd4e0"
+    },
     {
       "id": "babata00/44190",
       "channel": "babata00",
@@ -122198,8 +122286,7 @@
       ],
       "pavilion": "линия 20, павильон 67",
       "placeUnclear": false,
-      "dhash": "e4e16971f3f371b1",
-      "grp": "ayb0000/18774"
+      "dhash": "e4e16971f3f371b1"
     },
     {
       "id": "ayb0000/18772",
@@ -122224,8 +122311,7 @@
       ],
       "pavilion": "линия 20, павильон 67",
       "placeUnclear": false,
-      "dhash": "33a4d6d468e9b173",
-      "grp": "ayb0000/18772"
+      "dhash": "33a4d6d468e9b173"
     },
     {
       "id": "ayb0000/18770",
@@ -122250,8 +122336,7 @@
       ],
       "pavilion": "линия 20, павильон 67",
       "placeUnclear": false,
-      "dhash": "c1f1f8b2f069b5f5",
-      "grp": "ayb0000/18770"
+      "dhash": "c1f1f8b2f069b5f5"
     },
     {
       "id": "ayb0000/18768",
@@ -122276,8 +122361,7 @@
       ],
       "pavilion": "линия 20, павильон 67",
       "placeUnclear": false,
-      "dhash": "92b0b1327069b434",
-      "grp": "ayb0000/18768"
+      "dhash": "92b0b1327069b434"
     },
     {
       "id": "ayb0000/18766",
@@ -122302,8 +122386,7 @@
       ],
       "pavilion": "линия 20, павильон 67",
       "placeUnclear": false,
-      "dhash": "70c4c2c8ececccec",
-      "grp": "ayb0000/18766"
+      "dhash": "70c4c2c8ececccec"
     },
     {
       "id": "ayb0000/18756",
@@ -122328,8 +122411,7 @@
       ],
       "pavilion": "линия 20, павильон 67",
       "placeUnclear": false,
-      "dhash": "335b0f332f4f61e8",
-      "grp": "ayb0000/18756"
+      "dhash": "335b0f332f4f61e8"
     },
     {
       "id": "Sajad_Mir_Kanstovari/13560",
@@ -122750,250 +122832,6 @@
       "pavilion": "Корпус М · место 18, магазин 95",
       "placeUnclear": false,
       "dhash": "e0cacacacacaeaea"
-    },
-    {
-      "id": "ptg82/147363",
-      "channel": "ptg82",
-      "postId": "147363",
-      "post": "https://t.me/ptg82/147363",
-      "date": "2026-12-20T21:35:42+00:00",
-      "title": "Видеообзор: https://vk.com/video-224338143_456467436",
-      "text": "Видеообзор: https://vk.com/video-224338143_456467436\nЦена штучно: 350руб\nЦена оптом: 300руб (упак. 10шт=3000руб)\nЧасы, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
-      "priceMin": 300,
-      "priceMax": 3000,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/ptg82_147363.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "0343430f3e04c002"
-    },
-    {
-      "id": "ptg82/147356",
-      "channel": "ptg82",
-      "postId": "147356",
-      "post": "https://t.me/ptg82/147356",
-      "date": "2026-12-20T21:35:30+00:00",
-      "title": "Видеообзор: https://vk.com/video-224338143_456467438",
-      "text": "Видеообзор: https://vk.com/video-224338143_456467438\n\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, кожа\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
-      "priceMin": 180,
-      "priceMax": 1800,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/ptg82_147356.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "2281c662f3380e63",
-      "prevPrice": 200,
-      "priceHist": [
-        [
-          "2026-12-12T09:45",
-          200
-        ],
-        [
-          "2026-12-20T21:35",
-          180
-        ]
-      ]
-    },
-    {
-      "id": "ptg82/147349",
-      "channel": "ptg82",
-      "postId": "147349",
-      "post": "https://t.me/ptg82/147349",
-      "date": "2026-12-20T21:35:19+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 500руб\nЦена оптом: 450руб (упак. 10шт=4500руб)\nЧасы для мужчин, металл\nчасы набор новый\nНабор мужской: 2в 1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:42мм\nРазмер ширина ремешки:22мм",
-      "priceMin": 450,
-      "priceMax": 4500,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147349.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "d818b899c9ccd4e0"
-    },
-    {
-      "id": "mujoydin/9260",
-      "channel": "mujoydin",
-      "postId": "9260",
-      "post": "https://t.me/mujoydin/9260",
-      "date": "2026-12-20T20:56:14+00:00",
-      "title": "Корея",
-      "text": "🌹Корея 🇰🇷\n🌹Юбка драп\n🌹размер единый 48/ 54\n🌹цена 2200 оптом\n.    цена 2700 штук 🔥🔥\n🔥🔥\n\n━━",
-      "priceMin": 2200,
-      "priceMax": 2700,
-      "category": "Женская одежда",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/mujoydin_9260.webp",
-      "supplierId": "mujoydin",
-      "supplierName": "Прямой поставщик женской одежды из Италии и Кореи линия 17, павильон 72",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "линия 17, павильон 72",
-      "placeUnclear": false,
-      "dhash": "e4e16971f3f371b1",
-      "grp": "ayb0000/18774"
-    },
-    {
-      "id": "mujoydin/9258",
-      "channel": "mujoydin",
-      "postId": "9258",
-      "post": "https://t.me/mujoydin/9258",
-      "date": "2026-12-20T20:56:14+00:00",
-      "title": "Юбка",
-      "text": "Юбка\nПр-во Италия 🇮🇹\nТкань: эко кожа\nР-р оверсайз:44-54\nЦена 2700 оптом\nЦена 3200 штук\n\n━",
-      "priceMin": 2700,
-      "priceMax": 3200,
-      "category": "Женская одежда",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/mujoydin_9258.webp",
-      "supplierId": "mujoydin",
-      "supplierName": "Прямой поставщик женской одежды из Италии и Кореи линия 17, павильон 72",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "линия 17, павильон 72",
-      "placeUnclear": false,
-      "dhash": "33a4d6d468e9b173",
-      "grp": "ayb0000/18772"
-    },
-    {
-      "id": "mujoydin/9256",
-      "channel": "mujoydin",
-      "postId": "9256",
-      "post": "https://t.me/mujoydin/9256",
-      "date": "2026-12-20T20:56:14+00:00",
-      "title": "Брюки теплые",
-      "text": "Новинка\nБрюки теплые\nВ мелкую полоску\nР-р оверсайз:42-52\nЦена 2900 оптом\nЦена 3400 штук",
-      "priceMin": 2900,
-      "priceMax": 3400,
-      "category": "Штаны и джоггеры",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/mujoydin_9256.webp",
-      "supplierId": "mujoydin",
-      "supplierName": "Прямой поставщик женской одежды из Италии и Кореи линия 17, павильон 72",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "линия 17, павильон 72",
-      "placeUnclear": false,
-      "dhash": "c1f1f8b2f069b5f5",
-      "grp": "ayb0000/18770"
-    },
-    {
-      "id": "mujoydin/9254",
-      "channel": "mujoydin",
-      "postId": "9254",
-      "post": "https://t.me/mujoydin/9254",
-      "date": "2026-12-20T20:56:14+00:00",
-      "title": "Брюки",
-      "text": "Новинка\nБрюки\nТкань: елочка\nР-р оверсайз:42-52\nЦена 3000 оптом\nЦена 3500 штук",
-      "priceMin": 3000,
-      "priceMax": 3500,
-      "category": "Штаны и джоггеры",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/mujoydin_9254.webp",
-      "supplierId": "mujoydin",
-      "supplierName": "Прямой поставщик женской одежды из Италии и Кореи линия 17, павильон 72",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "линия 17, павильон 72",
-      "placeUnclear": false,
-      "dhash": "92b0b1327069b434",
-      "grp": "ayb0000/18768"
-    },
-    {
-      "id": "mujoydin/9252",
-      "channel": "mujoydin",
-      "postId": "9252",
-      "post": "https://t.me/mujoydin/9252",
-      "date": "2026-12-20T20:56:14+00:00",
-      "title": "Юбка",
-      "text": "Юбка\nПр-во Италия 🇮🇹\nР-р оверсайз 42-52\nЦена 2600 оптом\nЦена 3100 штук",
-      "priceMin": 2600,
-      "priceMax": 3100,
-      "category": "Женская одежда",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/mujoydin_9252.webp",
-      "supplierId": "mujoydin",
-      "supplierName": "Прямой поставщик женской одежды из Италии и Кореи линия 17, павильон 72",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "линия 17, павильон 72",
-      "placeUnclear": false,
-      "dhash": "70c4c2c8ececccec",
-      "grp": "ayb0000/18766"
-    },
-    {
-      "id": "mujoydin/9242",
-      "channel": "mujoydin",
-      "postId": "9242",
-      "post": "https://t.me/mujoydin/9242",
-      "date": "2026-12-20T20:56:14+00:00",
-      "title": "Корея 🇰🇷",
-      "text": "Корея 🇰🇷 🇰🇷🇰🇷\nРубашка хлопок 🔥🔥🔥.  Премиум класса ❗❗❗.  Качество люкс 🔥🔥🔥🔥.\n Размер единый 50-56.\n Цена 3100 оптом\nЦена 3600 штук 🔥🔥🔥💣💣\n\nБрюки  неопрен 🔥🔥🔥.  Полная длина ❗❗❗.\nРазмер 34(52-54), 35(54-56), 36(56-60).\nЦена 3500 оптом\nЦена 4000 штук 🔥🔥🔥🔥💣💣💣",
-      "priceMin": 3100,
-      "priceMax": 4000,
-      "category": "Штаны и джоггеры",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/mujoydin_9242.webp",
-      "supplierId": "mujoydin",
-      "supplierName": "Прямой поставщик женской одежды из Италии и Кореи линия 17, павильон 72",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "линия 17, павильон 72",
-      "placeUnclear": false,
-      "dhash": "335b0f332f4f61e8",
-      "grp": "ayb0000/18756"
     }
   ]
 }
