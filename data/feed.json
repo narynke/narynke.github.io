@@ -1,25 +1,198 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T20:05:59.515Z",
+  "updated_at": "2026-12-28T20:58:00.214Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 5143,
-    "added": 24,
+    "items": 5140,
+    "added": 7,
     "skippedContra": 47,
-    "skippedNoPhoto": 115,
+    "skippedNoPhoto": 117,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 24,
+    "photosOk": 7,
     "photosFail": 0,
-    "pruned": 33,
+    "pruned": 10,
     "groups": 149,
-    "grouped": 420,
-    "withContact": 460,
-    "priceChanges": 39
+    "grouped": 419,
+    "withContact": 459,
+    "priceChanges": 38
   },
   "items": [
+    {
+      "id": "babata00/44190",
+      "channel": "babata00",
+      "postId": "44190",
+      "post": "https://t.me/babata00/44190",
+      "date": "2026-12-28T20:46:24+00:00",
+      "title": "Женская и мужская одежда (джинсы, футболки и… · BABATA | женская и мужская одежда",
+      "text": "💕",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Женская и мужская одежда (джинсы, футболки и т.п.)",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/babata00_44190.webp",
+      "supplierId": "babata00",
+      "supplierName": "BABATA | женская и мужская одежда",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Д-68",
+      "placeUnclear": false,
+      "dhash": "2d133169f1cb6337"
+    },
+    {
+      "id": "parfum_optom_sodovod/56868",
+      "channel": "parfum_optom_sodovod",
+      "postId": "56868",
+      "post": "https://t.me/parfum_optom_sodovod/56868",
+      "date": "2026-12-28T20:39:27+00:00",
+      "title": "Good Girl Gone Bad by Kilian",
+      "text": "🌸 Good Girl Gone Bad by Kilian\nНежный, соблазнительный и невероятно женственный аромат. Ноты жасмина, розы и туберозы оставляют за собой роскошный шлейф, который невозможно забыть. ✨\n💎 Объём — 34 мл\n💰 Оптовая цена — 600 ₽\n🛍 Розничная цена — 900 ₽\n🔥 Теперь у нас можно оформить заказ от 1 штуки!\n💌 Для заказа пишите в личные сообщения.\n\nАссортимент 34 мл ВКонтакте 👇",
+      "priceMin": 600,
+      "priceMax": 900,
+      "category": "Парфюмерия, опт",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/parfum_optom_sodovod_56868.webp",
+      "supplierId": "parfum_optom_sodovod",
+      "supplierName": "Парфюм Оптом (Джасур)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Г-10 (по посту официального @sadovodtk)",
+      "placeUnclear": false,
+      "dhash": "48171709189a1803"
+    },
+    {
+      "id": "parfum_optom_sodovod/56860",
+      "channel": "parfum_optom_sodovod",
+      "postId": "56860",
+      "post": "https://t.me/parfum_optom_sodovod/56860",
+      "date": "2026-12-28T20:37:36+00:00",
+      "title": "Good Girl Gone Bad by Kilian",
+      "text": "🌸 Good Girl Gone Bad by Kilian\nНежный, соблазнительный и невероятно женственный аромат. Ноты жасмина, розы и туберозы оставляют за собой роскошный шлейф, который невозможно забыть. ✨\n💎 Объём — 25 мл\n💰 Оптовая цена — 400 ₽\n🛍 Розничная цена — 700 ₽\n🔥 Теперь у нас можно оформить заказ от 1 штуки!\n💌 Для заказа пишите в личные сообщения.\n\nАссортимент 25 мл ВКонтакте 👇\nhttps://vk.ru/album778090412_311225869",
+      "priceMin": 400,
+      "priceMax": 700,
+      "category": "Парфюмерия, опт",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/parfum_optom_sodovod_56860.webp",
+      "supplierId": "parfum_optom_sodovod",
+      "supplierName": "Парфюм Оптом (Джасур)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Г-10 (по посту официального @sadovodtk)",
+      "placeUnclear": false,
+      "dhash": "b6731f2c67a3d344"
+    },
+    {
+      "id": "parfum_optom_sodovod/56853",
+      "channel": "parfum_optom_sodovod",
+      "postId": "56853",
+      "post": "https://t.me/parfum_optom_sodovod/56853",
+      "date": "2026-12-28T20:37:31+00:00",
+      "title": "Good Girl Gone Bad by Kilian",
+      "text": "🌸 Good Girl Gone Bad by Kilian\nНежный, соблазнительный и невероятно женственный аромат. Ноты жасмина, розы и туберозы оставляют за собой роскошный шлейф, который невозможно забыть. ✨\n💎 Объём — 45 мл\n💰 Оптовая цена — 550 ₽\n🛍 Розничная цена — 900 ₽\n🔥 Теперь у нас можно оформить заказ от 1 штуки!\n💌 Для заказа пишите в личные сообщения.\n\nАссортимент 45 мл ВКонтакте 👇\nhttps://vk.ru/album778090412_310785030",
+      "priceMin": 550,
+      "priceMax": 900,
+      "category": "Парфюмерия, опт",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/parfum_optom_sodovod_56853.webp",
+      "supplierId": "parfum_optom_sodovod",
+      "supplierName": "Парфюм Оптом (Джасур)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Г-10 (по посту официального @sadovodtk)",
+      "placeUnclear": false,
+      "dhash": "872f074c4c97052b"
+    },
+    {
+      "id": "igrushkisuper/15968",
+      "channel": "igrushkisuper",
+      "postId": "15968",
+      "post": "https://t.me/igrushkisuper/15968",
+      "date": "2026-12-28T20:18:42+00:00",
+      "title": "Азбука с крупными буквами твердый переплет",
+      "text": "Азбука с крупными буквами твердый переплет\nЦена оптом - 120руб✅\n🛍️Можно оптом и в розницу(штучно)🛍️\n📍ТК Садовод 28-77",
+      "priceMin": 120,
+      "priceMax": 120,
+      "category": "Мягкие игрушки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "розница"
+      ],
+      "photo": "assets/feed/igrushkisuper_15968.webp",
+      "supplierId": "igrushkisuper",
+      "supplierName": "Супер игрушки оптом и не только 28-77",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 28 · пав. 77",
+      "placeUnclear": false,
+      "dhash": "580c042bc3590430"
+    },
+    {
+      "id": "igrushkisuper/15966",
+      "channel": "igrushkisuper",
+      "postId": "15966",
+      "post": "https://t.me/igrushkisuper/15966",
+      "date": "2026-12-28T20:18:41+00:00",
+      "title": "Книжка с игровыми заданиями. Потешки и загадки",
+      "text": "Книжка с игровыми заданиями. Потешки и загадки\nЦена - 190руб✅\n🛍️Можно оптом и в розницу🛍️\n📍ТК Садовод 28-77",
+      "priceMin": 190,
+      "priceMax": 190,
+      "category": "Мягкие игрушки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "розница"
+      ],
+      "photo": "assets/feed/igrushkisuper_15966.webp",
+      "supplierId": "igrushkisuper",
+      "supplierName": "Супер игрушки оптом и не только 28-77",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 28 · пав. 77",
+      "placeUnclear": false,
+      "dhash": "06292b3b333bb280"
+    },
+    {
+      "id": "babata00/44186",
+      "channel": "babata00",
+      "postId": "44186",
+      "post": "https://t.me/babata00/44186",
+      "date": "2026-12-28T20:14:16+00:00",
+      "title": "Дублёнка-пилот — хит этого сезона!",
+      "text": "Дублёнка-пилот — хит этого сезона!\n🤎 Очень тёплая, мех внутри\n🤎 Красивый шоколадный цвет\n🤎 Стильная, удобная, на каждый день\n🤎 Отлично смотрится и с джинсами, и с юбкой\nРазмер 40.42.44.46.48.50\nЦена 1300₽",
+      "priceMin": 1300,
+      "priceMax": 1300,
+      "category": "Куртки и пуховики",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/babata00_44186.webp",
+      "supplierId": "babata00",
+      "supplierName": "BABATA | женская и мужская одежда",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус Б, 2Д-68",
+      "placeUnclear": false,
+      "dhash": "717c786c6cbc9490"
+    },
     {
       "id": "babata00/44185",
       "channel": "babata00",
@@ -122821,253 +122994,6 @@
       "placeUnclear": false,
       "dhash": "335b0f332f4f61e8",
       "grp": "ayb0000/18756"
-    },
-    {
-      "id": "Azizovsher/66158",
-      "channel": "Azizovsher",
-      "postId": "66158",
-      "post": "https://t.me/Azizovsher/66158",
-      "date": "2026-12-20T20:28:47+00:00",
-      "title": "СТИЛЬНАЯ НОВИНКА - КОФТА-",
-      "text": "✨СТИЛЬНАЯ НОВИНКА - КОФТА-\nТрендовая модель 2 в 1 - стильная кофта с сеткой, которая создаёт красивый и современный образ!\nОтличное качество\nСтильная и удобная модель\nИдеально на каждый день и для особых случаев!\nРазмер: 42-48 (единый)\nЦена: 2000 ₽ 4*1800₽\nКоличество ограничено! Успейте заказать!\n\nНаша группа в МАХ💬\nПодписаться!\n\nПо заказам/вопросам: ✍🏻@umar_style\n\n🚚 Отправка по всей России! Яндекс Go, СДЭК, Почта",
-      "priceMin": 1800,
-      "priceMax": 2000,
-      "category": "Мужская одежда: платья, женские костюмы, мужские костюмы, женские кофты, мужские рубашки и т.д",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Azizovsher_66158.webp",
-      "supplierId": "azizovsher",
-      "supplierName": "Поставщик женской и мужской одежды ТЦ корпус А, место 2В-07",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ корпус А, место 2В-07",
-      "placeUnclear": false,
-      "contact": "umar_style",
-      "dhash": "96be2eac9ca3a6e1"
-    },
-    {
-      "id": "husniddin2b08kb/120373",
-      "channel": "husniddin2b08kb",
-      "postId": "120373",
-      "post": "https://t.me/husniddin2b08kb/120373",
-      "date": "2026-12-20T20:27:54+00:00",
-      "title": "Этот однотонная пушистая кофта непременно должна быть у тебя! Базовая модель, которая…",
-      "text": "Этот однотонная пушистая кофта непременно должна быть у тебя! Базовая модель, которая подойдёт для любого образа, а еще в ней ты будешь сиять ярче всех! Кристаллы закреплены на металлической основе!\nЦена 1200р шт\nЦена 1000₽ опт\nРазмер единый 42/48\n\n😶‍🌫️ WhatsApp\n\n😢 Telegram\n\n📱НАШ КАНАЛ В MAX\n\nСадовод корпус Б этаж 2 ряд В место 43",
-      "priceMin": 1000,
-      "priceMax": 1200,
-      "category": "Женская одежда: женскую одежду, костюмы, брюки, юбки, блузки, толстовки",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/husniddin2b08kb_120373.webp",
-      "supplierId": "husniddin2b08kb",
-      "supplierName": "Поставщик женской одежды ТЦ корпус Б, 2В-43",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ корпус Б, 2В-43",
-      "placeUnclear": false,
-      "dhash": "9b3317954d2f1477",
-      "grp": "Khojamkulov_G88/144300",
-      "prevPrice": 1300,
-      "priceHist": [
-        [
-          "2026-12-11T05:01",
-          1300
-        ],
-        [
-          "2026-12-20T20:27",
-          1000
-        ]
-      ]
-    },
-    {
-      "id": "husniddin2b08kb/120370",
-      "channel": "husniddin2b08kb",
-      "postId": "120370",
-      "post": "https://t.me/husniddin2b08kb/120370",
-      "date": "2026-12-20T20:23:40+00:00",
-      "title": "БЛУЗКА",
-      "text": "БЛУЗКА\nЦЕНА:  1800₽ шт\nЦена: 1600₽ опт\nРазмеры: S M\nФабричный Китай 🇨🇳",
-      "priceMin": 1600,
-      "priceMax": 1800,
-      "category": "Женская одежда: женскую одежду, костюмы, брюки, юбки, блузки, толстовки",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/husniddin2b08kb_120370.webp",
-      "supplierId": "husniddin2b08kb",
-      "supplierName": "Поставщик женской одежды ТЦ корпус Б, 2В-43",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ корпус Б, 2В-43",
-      "placeUnclear": false,
-      "dhash": "33333bcc869af960"
-    },
-    {
-      "id": "drz44/75961",
-      "channel": "drz44",
-      "postId": "75961",
-      "post": "https://t.me/drz44/75961",
-      "date": "2026-12-20T20:08:02+00:00",
-      "title": "КОСТЮМ-ДВОЙКА",
-      "text": "✨ НОВИНКА! КОСТЮМ-ДВОЙКА\n\n💗 Тот самый уютный костюм, о котором мечтает каждая модница! 😍\n\n💕 Стильный спортивный комплект, который подарит уют и поможет создать красивый образ на каждый день!\n\nТКАНЬ: КАШЕМИРОВАЯ ЛАПША🌺\n\n🔥 Цена — всего 1100 ₽\n\n📏 Размеры: 46,48,50,52,54,56\n\n Успейте приобрести\nМожно смело бронировать ❤️",
-      "priceMin": 1100,
-      "priceMax": 1100,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_75961.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "6d669e9a9898898c"
-    },
-    {
-      "id": "drz44/75957",
-      "channel": "drz44",
-      "postId": "75957",
-      "post": "https://t.me/drz44/75957",
-      "date": "2026-12-20T20:07:13+00:00",
-      "title": "Новогодние акции",
-      "text": "Новогодние акции\nВсего за 450 руб\nЕсть в наличии\nСвитер\nКачество фабричный Китай\nРазмеры\n46 48 50 52 54\nБез выбора цвета\nПо возможно с выбором\nУспейте приобрести",
-      "priceMin": 450,
-      "priceMax": 450,
-      "category": "Праздник и декор",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_75957.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "226968d4ea6ad0d0"
-    },
-    {
-      "id": "Aziz_Azizov_07/212969",
-      "channel": "Aziz_Azizov_07",
-      "postId": "212969",
-      "post": "https://t.me/Aziz_Azizov_07/212969",
-      "date": "2026-12-20T20:05:42+00:00",
-      "title": "Обувь · Поставщик обуви салют: 2-3-04",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Обувь: обувь, кеды, кроссовки, туфли, ботинки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Aziz_Azizov_07_212969.webp",
-      "supplierId": "aziz_azizov_07",
-      "supplierName": "Поставщик обуви салют: 2-3-04",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "салют: 2-3-04",
-      "placeUnclear": false,
-      "dhash": "62c6acecece4f9f9"
-    },
-    {
-      "id": "drz44/75954",
-      "channel": "drz44",
-      "postId": "75954",
-      "post": "https://t.me/drz44/75954",
-      "date": "2026-12-20T20:05:02+00:00",
-      "title": "Шикарный костюм тройка",
-      "text": "Распродажа\nШикарный костюм тройка\nРазмер    46   48\nТкань барашка + флис\nБез выбора цвета\nЦена по 1000₽\nУспейте приобрести",
-      "priceMin": 1000,
-      "priceMax": 1000,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_75954.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "32f2d1f9716af313"
-    },
-    {
-      "id": "drz44/75951",
-      "channel": "drz44",
-      "postId": "75951",
-      "post": "https://t.me/drz44/75951",
-      "date": "2026-12-20T20:04:10+00:00",
-      "title": "ЦЕНА 350 РУБ",
-      "text": "РАСПРОДАЖА\nЦЕНА 350 РУБ\nЦВЕТ БЕЗ ВЫБОРА\nШикарный Блузка\nТкань лапша\nРазмер  (48.50) (52.54)\nУспейте приобрести 💐",
-      "priceMin": 350,
-      "priceMax": 350,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_75951.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "aa97cccc96d46170"
-    },
-    {
-      "id": "drz44/75946",
-      "channel": "drz44",
-      "postId": "75946",
-      "post": "https://t.me/drz44/75946",
-      "date": "2026-12-20T20:01:03+00:00",
-      "title": "свет без выбор Стильный кофта",
-      "text": "Распродажа свет без выбор Стильный кофта\nТкань Поетка с подкладка\nРазмеры :,62,64,66,68\nЦена 500 рублей 💐\nУспейте приобрести !,,",
-      "priceMin": 500,
-      "priceMax": 500,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_75946.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "537b6a6b6f69f2b3"
-    },
-    {
-      "id": "drz44/75938",
-      "channel": "drz44",
-      "postId": "75938",
-      "post": "https://t.me/drz44/75938",
-      "date": "2026-12-20T20:00:07+00:00",
-      "title": "по 1200 рубль",
-      "text": "Распродажа по 1200 рубль\nЦвета без выбора\n🖤 ЖЕНСКАЯ ЗИМНЯЯ КУРТКА\n\nСтильная и тёплая зимняя куртка с объёмным меховым капюшоном!\n\n✨ Мягкий и пушистый мех\n❄️ Тёплый утеплитель\n🧥 Удобные вместительные карманы\n👌 Комфортный крой\n💎 Стильный дизайн на каждый день\n\nРазмеры: M 44-46. L 46-48.XL 48-50\nКоличество ограничено! Успейте заказать свою куртку ❤️",
-      "priceMin": 1200,
-      "priceMax": 1200,
-      "category": "Куртки и пуховики",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_75938.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "6a4e36374b4b4aad"
     }
   ]
 }
