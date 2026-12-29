@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T22:52:55.921Z",
+  "updated_at": "2026-12-29T23:54:00.864Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 4991,
+    "items": 4990,
     "added": 0,
     "skippedContra": 53,
     "skippedNoPhoto": 114,
@@ -13,7 +13,7 @@
     "errors": 0,
     "photosOk": 0,
     "photosFail": 0,
-    "pruned": 0,
+    "pruned": 1,
     "groups": 127,
     "grouped": 358,
     "withContact": 478,
@@ -119328,29 +119328,6 @@
       "pavilion": "Салют: 3-1-21",
       "placeUnclear": false,
       "dhash": "3d7373c3c1e97317"
-    },
-    {
-      "id": "yamindukhi/9972",
-      "channel": "yamindukhi",
-      "postId": "9972",
-      "post": "https://t.me/yamindukhi/9972",
-      "date": "2026-12-21T23:17:51+00:00",
-      "title": "Кто ждёт Алтаир эксклюзив поставь лайк",
-      "text": "Кто ждёт Алтаир эксклюзив поставь лайк 👍❤️🔥",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Косметика и парфюмерия",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/yamindukhi_9972.webp",
-      "supplierId": "yamindukhi",
-      "supplierName": "Мужской и женский парфюм корпус А, 2Г-54",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "корпус А, 2Г-54",
-      "placeUnclear": false,
-      "dhash": "1c14130b2b69c905"
     }
   ]
 }
