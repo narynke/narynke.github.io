@@ -1,25 +1,102 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T21:00:50.159Z",
+  "updated_at": "2026-12-30T21:57:23.952Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 4659,
-    "added": 0,
+    "items": 4655,
+    "added": 3,
     "skippedContra": 40,
     "skippedNoPhoto": 122,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 0,
+    "photosOk": 3,
     "photosFail": 0,
-    "pruned": 11,
+    "pruned": 7,
     "groups": 117,
-    "grouped": 312,
-    "withContact": 426,
-    "priceChanges": 33
+    "grouped": 311,
+    "withContact": 423,
+    "priceChanges": 32
   },
   "items": [
+    {
+      "id": "ptg82/148598",
+      "channel": "ptg82",
+      "postId": "148598",
+      "post": "https://t.me/ptg82/148598",
+      "date": "2026-12-30T21:35:01+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456467436",
+      "text": "Видеообзор: https://vk.com/video-224338143_456467436\nЦена штучно: 350руб\nЦена оптом: 300руб (упак. 10шт=3000руб)\nЧасы, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 300,
+      "priceMax": 3000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_148598.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "cfc3e6db931f8cde"
+    },
+    {
+      "id": "ptg82/148591",
+      "channel": "ptg82",
+      "postId": "148591",
+      "post": "https://t.me/ptg82/148591",
+      "date": "2026-12-30T21:34:46+00:00",
+      "title": "Видеообзор: https://vk.com/video-224338143_456467438",
+      "text": "Видеообзор: https://vk.com/video-224338143_456467438\n\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, кожа\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт",
+        "упаковка"
+      ],
+      "photo": "assets/feed/ptg82_148591.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "38716c9191981818"
+    },
+    {
+      "id": "ptg82/148584",
+      "channel": "ptg82",
+      "postId": "148584",
+      "post": "https://t.me/ptg82/148584",
+      "date": "2026-12-30T21:34:28+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 500руб\nЦена оптом: 450руб (упак. 10шт=4500руб)\nЧасы для мужчин, металл\nчасы набор новый\nНабор мужской: 2в 1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:42мм\nРазмер ширина ремешки:22мм",
+      "priceMin": 450,
+      "priceMax": 4500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148584.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "e88999d9e96c7460"
+    },
     {
       "id": "muzhodezhdast374/26451",
       "channel": "muzhodezhdast374",
@@ -111166,198 +111243,6 @@
       "pavilion": "Салют: 3-1-21",
       "placeUnclear": false,
       "dhash": "474b26b0c9ca5931"
-    },
-    {
-      "id": "ptg82/147599",
-      "channel": "ptg82",
-      "postId": "147599",
-      "post": "https://t.me/ptg82/147599",
-      "date": "2026-12-22T21:32:07+00:00",
-      "title": "Видеообзор: https://vk.com/video-224338143_456467436",
-      "text": "Видеообзор: https://vk.com/video-224338143_456467436\nЦена штучно: 350руб\nЦена оптом: 300руб (упак. 10шт=3000руб)\nЧасы, нержавеющая сталь\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
-      "priceMin": 300,
-      "priceMax": 3000,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/ptg82_147599.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "e08798d06c68700c"
-    },
-    {
-      "id": "ptg82/147592",
-      "channel": "ptg82",
-      "postId": "147592",
-      "post": "https://t.me/ptg82/147592",
-      "date": "2026-12-22T21:31:57+00:00",
-      "title": "Видеообзор: https://vk.com/video-224338143_456467438",
-      "text": "Видеообзор: https://vk.com/video-224338143_456467438\n\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, кожа\nДоп. опция подарочная упаковка\nТелеграмм: t.me/ptg82\nЗаказ по номеру телефона:\n 7 (999) 663-33-78\n 7 (926) 968-83-83\nПиши в личку для заказа!",
-      "priceMin": 180,
-      "priceMax": 1800,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт",
-        "упаковка"
-      ],
-      "photo": "assets/feed/ptg82_147592.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "431e9dc2703c0f09"
-    },
-    {
-      "id": "ptg82/147585",
-      "channel": "ptg82",
-      "postId": "147585",
-      "post": "https://t.me/ptg82/147585",
-      "date": "2026-12-22T21:31:46+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 500руб\nЦена оптом: 450руб (упак. 10шт=4500руб)\nЧасы для мужчин, металл\nчасы набор новый\nНабор мужской: 2в 1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:42мм\nРазмер ширина ремешки:22мм",
-      "priceMin": 450,
-      "priceMax": 4500,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147585.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "a829b9bbc9ccd4e0"
-    },
-    {
-      "id": "husniddin2b08kb/120452",
-      "channel": "husniddin2b08kb",
-      "postId": "120452",
-      "post": "https://t.me/husniddin2b08kb/120452",
-      "date": "2026-12-22T21:17:59+00:00",
-      "title": "Мы собрали стиль, комфорт, удобство, лёгкость, в одном флаконе и сшили невероятные…",
-      "text": "Мы собрали стиль, комфорт, удобство, лёгкость, в одном флаконе и сшили невероятные джинсы Багги с цветочным принтом  из приятной к телу ткани! Рабочие карманы сзади и спереди, рабочая молния!\n Цена  2400₽ шт\n Цена  2200₽ опт\nРазмеры S M L\n\n😶‍🌫️ WhatsApp\n\n😢 Telegram\n\n📱НАШ КАНАЛ В MAX\n\nСадовод корпус Б этаж 2 ряд В место 43",
-      "priceMin": 2200,
-      "priceMax": 2400,
-      "category": "Джинсы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/husniddin2b08kb_120452.webp",
-      "supplierId": "husniddin2b08kb",
-      "supplierName": "Поставщик женской одежды ТЦ корпус Б, 2В-43",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ корпус Б, 2В-43",
-      "placeUnclear": false,
-      "dhash": "d2d2f2f228386270",
-      "grp": "ALIJON2B13/10183"
-    },
-    {
-      "id": "kingbrosadovod/7413",
-      "channel": "kingbrosadovod",
-      "postId": "7413",
-      "post": "https://t.me/kingbrosadovod/7413",
-      "date": "2026-12-22T21:16:55+00:00",
-      "title": "Спортивный костюм JORDAN",
-      "text": "‼️ SALE SALE SALE ‼️\n\n- Спортивный костюм JORDAN\n- Оригинальное исполнение\n- Премиальный хлопок с начесом   ❄️\n- Супер внимание к деталям\n- лого вышивка\n- Размеры M-2ХЛ\n- ЦЕНА на опт 3200₽ вместо  4200₽\n\nЗаказ тут @kingbrozakaz\n\n 👍",
-      "priceMin": 3200,
-      "priceMax": 4200,
-      "category": "Мужская одежда: мужскую одежду, куртки, брюки, футболки, костюмы, ветровки",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/kingbrosadovod_7413.webp",
-      "supplierId": "kingbrosadovod",
-      "supplierName": "Поставщик мужской одежды KING BRO 22-42-44",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "22-42-44",
-      "placeUnclear": false,
-      "contact": "kingbrozakaz",
-      "dhash": "122c0d1e0d45b7f2"
-    },
-    {
-      "id": "kingbrosadovod/7407",
-      "channel": "kingbrosadovod",
-      "postId": "7407",
-      "post": "https://t.me/kingbrosadovod/7407",
-      "date": "2026-12-22T21:09:35+00:00",
-      "title": "Спортивный костюм JORDAN",
-      "text": "‼️ SALE SALE SALE ‼️\n\n- Спортивный костюм JORDAN\n- Оригинальное исполнение\n- Премиальный хлопок с начесом\n- Супер внимание к деталям\n- Лого вышитое\n- Размеры M-2ХЛ\n- ЦЕНА на опт 3200₽ вместо 4200₽\n\nЗаказ тут @kingbrozakaz\n\n 👍",
-      "priceMin": 3200,
-      "priceMax": 4200,
-      "category": "Мужская одежда: мужскую одежду, куртки, брюки, футболки, костюмы, ветровки",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/kingbrosadovod_7407.webp",
-      "supplierId": "kingbrosadovod",
-      "supplierName": "Поставщик мужской одежды KING BRO 22-42-44",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "22-42-44",
-      "placeUnclear": false,
-      "contact": "kingbrozakaz",
-      "dhash": "6a73181c6d65130c"
-    },
-    {
-      "id": "kingbrosadovod/7403",
-      "channel": "kingbrosadovod",
-      "postId": "7403",
-      "post": "https://t.me/kingbrosadovod/7403",
-      "date": "2026-12-22T21:03:27+00:00",
-      "title": "ПОЛУЧИЛИ ПОВТОР",
-      "text": "‼️ ПОЛУЧИЛИ ПОВТОР ‼️\n\n- Спортивный костюм AX\n- Оригинальное исполнение\n- Премиальный флис\n- Супер внимание к деталям\n- лого принт\n- Размеры M-2ХЛ\n- ЦЕНА на опт 3200₽ ВМЕСТО  4200₽ в наличии\n\nЗаказ тут @kingbrozakaz\n\n 👍",
-      "priceMin": 3200,
-      "priceMax": 4200,
-      "category": "Мужская одежда: мужскую одежду, куртки, брюки, футболки, костюмы, ветровки",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/kingbrosadovod_7403.webp",
-      "supplierId": "kingbrosadovod",
-      "supplierName": "Поставщик мужской одежды KING BRO 22-42-44",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "22-42-44",
-      "placeUnclear": false,
-      "contact": "kingbrozakaz",
-      "dhash": "1966e2dc6c69e1c9",
-      "prevPrice": 3300,
-      "priceHist": [
-        [
-          "2026-12-22T12:40",
-          3300
-        ],
-        [
-          "2026-12-22T21:03",
-          3200
-        ]
-      ]
     }
   ]
 }
