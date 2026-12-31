@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T21:54:09.567Z",
+  "updated_at": "2026-12-31T22:54:26.495Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 4130,
-    "added": 7,
+    "items": 4129,
+    "added": 0,
     "skippedContra": 36,
     "skippedNoPhoto": 130,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 7,
+    "photosOk": 0,
     "photosFail": 1,
-    "pruned": 14,
+    "pruned": 2,
     "groups": 99,
     "grouped": 263,
-    "withContact": 360,
+    "withContact": 359,
     "priceChanges": 32
   },
   "items": [
@@ -98672,30 +98672,6 @@
       "pavilion": "Линия 27 · пав. 10",
       "placeUnclear": false,
       "dhash": "00ccd171d8b4e800"
-    },
-    {
-      "id": "Azizovsher/66272",
-      "channel": "Azizovsher",
-      "postId": "66272",
-      "post": "https://t.me/Azizovsher/66272",
-      "date": "2026-12-23T21:55:45+00:00",
-      "title": "Длинное пальто - это всегда про шик и люкс!",
-      "text": "Длинное пальто - это всегда про шик и люкс!\nНевероятно красивое пальто-двойка для самых эстетичных образов! В комплекте жилет-безрукавка с высоким воротом для большего тепла!\nРазмер : 42-48 единый\nЦена : 4800₽ за шт; 4*4500₽\n——————————————-\n\nНаша группа в МАХ💬\nПодписаться!\n\nПо заказам/вопросам: ✍🏻@umar_style\n\n🚚 Отправка по всей России! Яндекс Go, СДЭК, Почта",
-      "priceMin": 4500,
-      "priceMax": 4800,
-      "category": "Куртки и пуховики",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Azizovsher_66272.webp",
-      "supplierId": "azizovsher",
-      "supplierName": "Поставщик женской и мужской одежды ТЦ корпус А, место 2В-07",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "ТЦ корпус А, место 2В-07",
-      "placeUnclear": false,
-      "contact": "umar_style",
-      "dhash": "b6a464f4c8c8e9e9"
     }
   ]
 }
