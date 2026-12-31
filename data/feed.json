@@ -1,25 +1,173 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T03:07:34.652Z",
+  "updated_at": "2026-12-31T04:08:19.868Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 4649,
-    "added": 3,
+    "items": 4640,
+    "added": 6,
     "skippedContra": 40,
-    "skippedNoPhoto": 123,
+    "skippedNoPhoto": 122,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 3,
+    "photosOk": 6,
     "photosFail": 0,
-    "pruned": 4,
+    "pruned": 15,
     "groups": 117,
-    "grouped": 311,
-    "withContact": 423,
+    "grouped": 308,
+    "withContact": 422,
     "priceChanges": 32
   },
   "items": [
+    {
+      "id": "ptg82/148678",
+      "channel": "ptg82",
+      "postId": "148678",
+      "post": "https://t.me/ptg82/148678",
+      "date": "2026-12-31T03:57:29+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:\nРазмер ширина ремешки:",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148678.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "9e8e969686979698"
+    },
+    {
+      "id": "ptg82/148668",
+      "channel": "ptg82",
+      "postId": "148668",
+      "post": "https://t.me/ptg82/148668",
+      "date": "2026-12-31T03:57:06+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:\nРазмер ширина ремешки:",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148668.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "6f68cb929695f37f"
+    },
+    {
+      "id": "ptg82/148658",
+      "channel": "ptg82",
+      "postId": "148658",
+      "post": "https://t.me/ptg82/148658",
+      "date": "2026-12-31T03:56:35+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148658.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "dcf8717171757149"
+    },
+    {
+      "id": "drz44/78702",
+      "channel": "drz44",
+      "postId": "78702",
+      "post": "https://t.me/drz44/78702",
+      "date": "2026-12-31T03:56:02+00:00",
+      "title": "Цена штучно: 1300руб",
+      "text": "Цена штучно: 1300руб\nЦена оптом: 1300руб (упак. 6шт=7800руб)\nКостюм двойка, флис\nРазмеры 44-46-48-50-52-54",
+      "priceMin": 1300,
+      "priceMax": 7800,
+      "category": "Женская одежда",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/drz44_78702.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "d5c3e2c2c9c3cece"
+    },
+    {
+      "id": "drz44/78700",
+      "channel": "drz44",
+      "postId": "78700",
+      "post": "https://t.me/drz44/78700",
+      "date": "2026-12-31T03:54:03+00:00",
+      "title": "Цена штучно: 2000руб",
+      "text": "Цена штучно: 2000руб\nЦена оптом: 2000руб (упак. 6шт=12000руб)\nКостюм тройка, флис\nРазмеры 44-46-48-50-52-54",
+      "priceMin": 2000,
+      "priceMax": 12000,
+      "category": "Женская одежда",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/drz44_78700.webp",
+      "supplierId": "drz44",
+      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "24-30",
+      "placeUnclear": false,
+      "dhash": "1359e9672d33c5cd"
+    },
+    {
+      "id": "butikmexa/5355",
+      "channel": "butikmexa",
+      "postId": "5355",
+      "post": "https://t.me/butikmexa/5355",
+      "date": "2026-12-31T03:35:12+00:00",
+      "title": "Наши дорогие подписчики, поздравляем Вас с наступающим Новым годом!",
+      "text": "Наши дорогие подписчики, поздравляем Вас с наступающим Новым годом! 🎄❤️\n\nНаш адрес:\n📍ТК «Садовод» 5 павильон «Меха и кожа»\n«БУТИК МЕХА У РОМАНА»\nЛиния Г-17\n\n📲 Телефон для связи +79257195061\n\n🔥 График работы\nБудни с 6:00 до 17:00\nВыходные с 6:00 до 18:00",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Верхняя одежда, меха: шубы, меховые жилеты и кожаные куртки, автоледи, полушубки",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/butikmexa_5355.webp",
+      "supplierId": "butikmexa",
+      "supplierName": "https://vk.ru/away.php?to=tel%3A%2B7%20(925)%20719-50-61 Бутик Меха (Ш 5 павильон, 3 вход, В-18, Г-17",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "5 павильон, 3 вход, В-18, Г-17",
+      "placeUnclear": false,
+      "dhash": "b1d55498761e8ac0"
+    },
     {
       "id": "ptg82/148652",
       "channel": "ptg82",
@@ -110738,373 +110886,6 @@
       "pavilion": "павильон А-138, вход 1, ряд А",
       "placeUnclear": false,
       "dhash": "9adb96165455d49b"
-    },
-    {
-      "id": "asiamixxoptom/2313",
-      "channel": "asiamixxoptom",
-      "postId": "2313",
-      "post": "https://t.me/asiamixxoptom/2313",
-      "date": "2026-12-23T03:55:20+00:00",
-      "title": "ЛИКВИДАЦИЯ",
-      "text": "ЛИКВИДАЦИЯ 🙏🙏🙏🙏🙏\n\nБРЮКИ КАШЕМИР\n🏆🏆🏆😱😱",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Штаны и джоггеры",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/asiamixxoptom_2313.webp",
-      "supplierId": "asiamixxoptom",
-      "supplierName": "ASIAMIXX | мужская одежда оптом",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "павильон А-138, вход 1, ряд А",
-      "placeUnclear": false,
-      "dhash": "33f3f6f6f6f2f8b6"
-    },
-    {
-      "id": "asiamixxoptom/2310",
-      "channel": "asiamixxoptom",
-      "postId": "2310",
-      "post": "https://t.me/asiamixxoptom/2310",
-      "date": "2026-12-23T03:54:59+00:00",
-      "title": "ЛИКВИДАЦИЯ",
-      "text": "ЛИКВИДАЦИЯ 🙏🙏🙏🙏🙏\n\nБРЮКИ КАШЕМИР\n🏆🏆🏆😱😱",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Штаны и джоггеры",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/asiamixxoptom_2310.webp",
-      "supplierId": "asiamixxoptom",
-      "supplierName": "ASIAMIXX | мужская одежда оптом",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "павильон А-138, вход 1, ряд А",
-      "placeUnclear": false,
-      "dhash": "032a6b65cc66e6c6"
-    },
-    {
-      "id": "safar_shop/158020",
-      "channel": "safar_shop",
-      "postId": "158020",
-      "post": "https://t.me/safar_shop/158020",
-      "date": "2026-12-23T03:49:04+00:00",
-      "title": "Мы собрали стиль, комфорт, удобство, лёгкость, в одном флаконе и сшили невероятные…",
-      "text": "Мы собрали стиль, комфорт, удобство, лёгкость, в одном флаконе и сшили невероятные джинсы Багги с цветочным принтом  из приятной к телу ткани! Рабочие карманы сзади и спереди, рабочая молния!\n\n🝮❣︎ Размер ( S 42-44)(M 44-46)(Л 46-48)\n𖦹꧂ Стильная палитра оттенков\n🝮❣︎ Ткань джинс в качестве LuX⚜️\n𖦹꧂ Длина-105 см\n\nЦена 2200₽\nТовар на точке Корпус Б 2Б-42\n💬 Заказ:\n💬Telegram | 💬 WA | 💬MAX",
-      "priceMin": 2200,
-      "priceMax": 2200,
-      "category": "Джинсы",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/safar_shop_158020.webp",
-      "supplierId": "stall-sadovod-k-b-p-2b-42",
-      "supplierName": "Рынок Садовод Safar shop корпус Б 2Б-42",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б · пав. 2Б-42",
-      "placeUnclear": false,
-      "dhash": "a5e3f1b36363f332",
-      "grp": "ALIJON2B13/10183"
-    },
-    {
-      "id": "drz44/76835",
-      "channel": "drz44",
-      "postId": "76835",
-      "post": "https://t.me/drz44/76835",
-      "date": "2026-12-23T03:48:03+00:00",
-      "title": "Куртка фабричная качество",
-      "text": "Новинка\nКуртка фабричная качество\nТканья гусиный пух + холофайбер\nРазмер 50/52/54/56/58/60\nЦена штучно 1500 руб\nЦена оптом 6 штук 1400 руб",
-      "priceMin": 1400,
-      "priceMax": 1500,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/drz44_76835.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "73716969e969e9e9"
-    },
-    {
-      "id": "ptg82/147679",
-      "channel": "ptg82",
-      "postId": "147679",
-      "post": "https://t.me/ptg82/147679",
-      "date": "2026-12-23T03:47:52+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:\nРазмер ширина ремешки:",
-      "priceMin": 180,
-      "priceMax": 1800,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147679.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "4271dce633712928"
-    },
-    {
-      "id": "ptg82/147669",
-      "channel": "ptg82",
-      "postId": "147669",
-      "post": "https://t.me/ptg82/147669",
-      "date": "2026-12-23T03:47:36+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:\nРазмер ширина ремешки:",
-      "priceMin": 180,
-      "priceMax": 1800,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147669.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "67e0ce94a48ef67c"
-    },
-    {
-      "id": "ptg82/147659",
-      "channel": "ptg82",
-      "postId": "147659",
-      "post": "https://t.me/ptg82/147659",
-      "date": "2026-12-23T03:47:20+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа",
-      "priceMin": 180,
-      "priceMax": 1800,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147659.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "b9594944d4d4c6ca"
-    },
-    {
-      "id": "mehroj2000/1544",
-      "channel": "mehroj2000",
-      "postId": "1544",
-      "post": "https://t.me/mehroj2000/1544",
-      "date": "2026-12-23T03:45:41+00:00",
-      "title": "Женская одежда · Поставщик женской одежды Корпус А, 2Г-01",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Женская одежда: женскую одежду, платья, брюки, костюмы, рубашки, толстовки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/mehroj2000_1544.webp",
-      "supplierId": "mehroj2000",
-      "supplierName": "Поставщик женской одежды Корпус А, 2Г-01",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А, 2Г-01",
-      "placeUnclear": false,
-      "dhash": "66d2da9292b67a6c"
-    },
-    {
-      "id": "P182223/744",
-      "channel": "P182223",
-      "postId": "744",
-      "post": "https://t.me/P182223/744",
-      "date": "2026-12-23T03:31:28+00:00",
-      "title": "Гайкаверт без шетечный",
-      "text": "🔥Гайкаверт без шетечный🔥\n\n💥350НМ с набором 💥\n\n📦📦5- штук📦📦\n\nДля заказа⬇️⬇️⬇️\n\n💬+79175355907\n✉️@Jamall1822",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Инструменты, снегоуборщики, техника, хозтовары",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/P182223_744.webp",
-      "supplierId": "p182223",
-      "supplierName": "Прямые поставщик Р18-22-23",
-      "markets": [
-        "Южные ворота"
-      ],
-      "pavilion": "линия Р18, павильоны 22–23",
-      "placeUnclear": false,
-      "contact": "Jamall1822",
-      "dhash": "b2b4acecd4908c8e"
-    },
-    {
-      "id": "babata00/43987",
-      "channel": "babata00",
-      "postId": "43987",
-      "post": "https://t.me/babata00/43987",
-      "date": "2026-12-23T03:24:54+00:00",
-      "title": "Самые нашумевшие джинсы в мире 🔥*",
-      "text": "Самые нашумевшие джинсы в мире 🔥*\n\nИх носят все, их ищут все, их разбирают первыми!\nСтильные, дерзкие, с идеальной посадкой.\n\nСмотрятся дорого и очень эффектно.\n\nРазмеры: 40, 42, 44, 46, 48, 50\nЦена: 2200₽\nОптом 2000₽\nКоличество ограничено - успей забрать свои 💌\n📲 Заказы принимаем только сюда:\n💬 Telegram | 💬 ВКонтакте",
-      "priceMin": 2000,
-      "priceMax": 2200,
-      "category": "Джинсы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/babata00_43987.webp",
-      "supplierId": "babata00",
-      "supplierName": "BABATA | женская и мужская одежда",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 2Д-68",
-      "placeUnclear": false,
-      "dhash": "de0e373707f6d2f4",
-      "grp": "Azizovsher/66348"
-    },
-    {
-      "id": "babata00/43983",
-      "channel": "babata00",
-      "postId": "43983",
-      "post": "https://t.me/babata00/43983",
-      "date": "2026-12-23T03:24:40+00:00",
-      "title": "Самые нашумевшие джинсы в мире 🔥*",
-      "text": "Самые нашумевшие джинсы в мире 🔥*\n\nИх носят все, их ищут все, их разбирают первыми!\nСтильные, дерзкие, с идеальной посадкой.\n\nСмотрятся дорого и очень эффектно.\n\nРазмеры: 40, 42, 44, 46, 48, 50\nЦена: 2200₽\nОптом 2000₽\nКоличество ограничено - успей забрать свои 💌\n📲 Заказы принимаем только сюда:\n💬 Telegram | 💬 ВКонтакте",
-      "priceMin": 2000,
-      "priceMax": 2200,
-      "category": "Джинсы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/babata00_43983.webp",
-      "supplierId": "babata00",
-      "supplierName": "BABATA | женская и мужская одежда",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 2Д-68",
-      "placeUnclear": false,
-      "dhash": "7269f8f0f0f6f3b9",
-      "grp": "Azizovsher/66348"
-    },
-    {
-      "id": "tribrati/2294",
-      "channel": "tribrati",
-      "postId": "2294",
-      "post": "https://t.me/tribrati/2294",
-      "date": "2026-12-23T03:23:22+00:00",
-      "title": "Тактический костюм зима",
-      "text": "Тактический костюм зима  ❄️\nS. ARCHON\n\nМАТЕРИАЛ:\n\nТКАНЬ: 100% ПОЛИЭСТЕР\n\nВНУТРЕННЯЯ ТКАНЬ: 100% ПОЛИЭСТЕР\n\nНАПОЛНИТЕЛЬ: 100% ПОЛИЭСТЕР\nЦвет🎨.\nМультикам\nЦифра\nРазмер. M L XL 2XL 3XL\nЦена💸. 4800р",
-      "priceMin": 4800,
-      "priceMax": 4800,
-      "category": "Обувь: ботинки, рюкзаки, тактическая одежда, подсумки, носки, термобелье",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/tribrati_2294.webp",
-      "supplierId": "tribrati",
-      "supplierName": "Поставщик военторга \"Драгон Сити\": корпус 1, 2-4-10",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "\"Драгон Сити\": корпус 1, 2-4-10",
-      "placeUnclear": false,
-      "dhash": "274f49078ff333f3"
-    },
-    {
-      "id": "tribrati/2290",
-      "channel": "tribrati",
-      "postId": "2290",
-      "post": "https://t.me/tribrati/2290",
-      "date": "2026-12-23T03:23:13+00:00",
-      "title": "Тактическии куртка зимние",
-      "text": "Тактическии куртка зимние\n\n                ✨ Новинка ✨\n\nФабрика; Yinren\n\nМодель: Куртка Polatona Yinren\n\nЦвет: мультикам,олива,кайот,черный,серый,коричневый\n\nЦена оптом 2800₽\n\nРазмеры: м л хл 2хл 3хл.\n\n✈️ Отправка по всей России:\n✔️ПОЧТА✔️ПЭК✔️СДЭК✔️ТК✔️ДЛ  ТК-САЛЮТ ТК-ВИКТОРИЯ",
-      "priceMin": 2800,
-      "priceMax": 2800,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/tribrati_2290.webp",
-      "supplierId": "tribrati",
-      "supplierName": "Поставщик военторга \"Драгон Сити\": корпус 1, 2-4-10",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "\"Драгон Сити\": корпус 1, 2-4-10",
-      "placeUnclear": false,
-      "dhash": "33f4d6968692239c"
-    },
-    {
-      "id": "tribrati/2283",
-      "channel": "tribrati",
-      "postId": "2283",
-      "post": "https://t.me/tribrati/2283",
-      "date": "2026-12-23T03:22:28+00:00",
-      "title": "Тактические зимние куртка. Polatona YINREN YKK",
-      "text": "Тактические зимние куртка.  Polatona YINREN YKK\n\n                ✨Новинка ✨\n\n✅Расцветка.   Олива . Чёрный . Мультикам .✅\n\n✅Размер. S. M. L. XL. 2XL. 3XL.\n\n✅Цена. Оптом. 3000₽\n\n✈️ Отправка по всей России:\n✔️ ПОЧТА✔️ПЭК✔️СДЭК✔️ТК✔️ДЛ",
-      "priceMin": 3000,
-      "priceMax": 3000,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/tribrati_2283.webp",
-      "supplierId": "tribrati",
-      "supplierName": "Поставщик военторга \"Драгон Сити\": корпус 1, 2-4-10",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "\"Драгон Сити\": корпус 1, 2-4-10",
-      "placeUnclear": false,
-      "dhash": "cfd0931b5e525a93"
-    },
-    {
-      "id": "tribrati/2277",
-      "channel": "tribrati",
-      "postId": "2277",
-      "post": "https://t.me/tribrati/2277",
-      "date": "2026-12-23T03:22:08+00:00",
-      "title": "Тактические зимние куртка. YINREN M5",
-      "text": "Тактические зимние куртка.  YINREN M5\n\n                ✨Новинка ✨\nТактический зимние куртка второго поколения из фабрика\nYinren. Изоляционный слой .\nВнутри с микрофлисом . Дышащая и износостойкая боковая панель.\n100% ветрозащитный. Верхний теплоизоляционный материал.\nЛегко открываемый карман с замшевой. Ветрозащитный и водонепроницаемый.\nМодель; куртка зима М5.\nРасцветки; песок, черный.\n\n✅Расцветка.   Олива . Чёрный . Мультикам .\n\n✅Размер. S. M. L. XL. 2XL. 3XL.\n\n✅Цена. Оптом. 3500₽\n\n✈️ Отправка по всей России:\n✔️ ПОЧТА✔️ПЭК✔️СДЭК✔️ТК✔️ДЛ",
-      "priceMin": 3500,
-      "priceMax": 3500,
-      "category": "Куртки и пуховики",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/tribrati_2277.webp",
-      "supplierId": "tribrati",
-      "supplierName": "Поставщик военторга \"Драгон Сити\": корпус 1, 2-4-10",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "\"Драгон Сити\": корпус 1, 2-4-10",
-      "placeUnclear": false,
-      "dhash": "b3733393decfcf4d"
     }
   ]
 }
