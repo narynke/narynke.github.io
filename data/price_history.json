@@ -8898,6 +8898,13 @@
         "id": "beru_sadovod/14043"
       }
     ],
+    "beru_sadovod|h:33f0ccc8c8d4f071|шуба эко": [
+      {
+        "d": "2026-12-31T11:50:30+00:00",
+        "p": 4500,
+        "id": "beru_sadovod/14072"
+      }
+    ],
     "beru_sadovod|h:357953db2a22a2b6|мехом натуральным парка": [
       {
         "d": "2026-12-29T11:39:57+00:00",
@@ -13616,7 +13623,10 @@
       {
         "d": "2026-12-22T13:17:22+00:00",
         "p": 1300,
-        "id": "detskie_veshi_sadovod/17131"
+        "id": "detskie_veshi_sadovod/17131",
+        "ids": [
+          "detskie_veshi_sadovod/17316"
+        ]
       }
     ],
     "detskie_veshi_sadovod|h:607a4c0e132913f3|двойка костюм": [
@@ -13665,7 +13675,10 @@
       {
         "d": "2026-12-13T13:09:15+00:00",
         "p": 600,
-        "id": "detskie_veshi_sadovod/16819"
+        "id": "detskie_veshi_sadovod/16819",
+        "ids": [
+          "detskie_veshi_sadovod/17301"
+        ]
       }
     ],
     "detskie_veshi_sadovod|h:6663c9c9cec3de4c|брюки": [
@@ -13747,6 +13760,13 @@
         "d": "2026-12-24T14:00:33+00:00",
         "p": 1700,
         "id": "detskie_veshi_sadovod/17171"
+      }
+    ],
+    "detskie_veshi_sadovod|h:72f2696972f26b34|двойка": [
+      {
+        "d": "2026-12-31T12:46:41+00:00",
+        "p": 1150,
+        "id": "detskie_veshi_sadovod/17305"
       }
     ],
     "detskie_veshi_sadovod|h:73612f72d13373d3|двойка": [
@@ -14470,7 +14490,10 @@
       {
         "d": "2026-12-13T13:45:23+00:00",
         "p": 1950,
-        "id": "detskie_veshi_sadovod/16835"
+        "id": "detskie_veshi_sadovod/16835",
+        "ids": [
+          "detskie_veshi_sadovod/17309"
+        ]
       }
     ],
     "detskie_veshi_sadovod|h:f37b636b8d1c174c|двойка": [
@@ -42959,7 +42982,8 @@
           "odezhda_opt_kanal/24222",
           "odezhda_opt_kanal/24541",
           "odezhda_opt_kanal/24877",
-          "odezhda_opt_kanal/25243"
+          "odezhda_opt_kanal/25243",
+          "odezhda_opt_kanal/25619"
         ]
       }
     ],
