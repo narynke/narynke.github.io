@@ -1,25 +1,123 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T21:52:59.785Z",
+  "updated_at": "2027-01-01T22:53:55.198Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 3520,
-    "added": 3,
+    "items": 3524,
+    "added": 4,
     "skippedContra": 31,
     "skippedNoPhoto": 123,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 3,
+    "photosOk": 4,
     "photosFail": 1,
-    "pruned": 6,
+    "pruned": 1,
     "groups": 74,
     "grouped": 197,
     "withContact": 315,
     "priceChanges": 31
   },
   "items": [
+    {
+      "id": "Azizshopi/16365",
+      "channel": "Azizshopi",
+      "postId": "16365",
+      "post": "https://t.me/Azizshopi/16365",
+      "date": "2027-01-01T22:40:28+00:00",
+      "title": "Акватубики антистресс переливайка",
+      "text": "✅Новинка Акватубики антистресс переливайка🥰\n✅В упаковке 12-штук‼️\n✅Цена за упаковку 12шт*335₽=4020руб🔥🔥🔥\n👆👆Видеообзор есть👆👆",
+      "priceMin": 335,
+      "priceMax": 4020,
+      "category": "Мягкие игрушки",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/Azizshopi_16365.webp",
+      "supplierId": "azizshopi",
+      "supplierName": "Planeta Igrushek",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус В · Линия 7 · пав. 901",
+      "placeUnclear": true,
+      "dhash": "be36453272dc4867"
+    },
+    {
+      "id": "AHMAD_SHOP19/19209",
+      "channel": "AHMAD_SHOP19",
+      "postId": "19209",
+      "post": "https://t.me/AHMAD_SHOP19/19209",
+      "date": "2027-01-01T22:29:15+00:00",
+      "title": "Завтра работаем с 8:00 до 16:00.",
+      "text": "Завтра  работаем с 8:00 до 16:00.",
+      "priceMin": null,
+      "priceMax": null,
+      "category": "Текстиль для дома: постельное белье",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/AHMAD_SHOP19_19209.webp",
+      "supplierId": "ahmad_shop19",
+      "supplierName": "Поставщик постельного белья Корпус А, 2-5-04",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус А, 2-5-04",
+      "placeUnclear": false,
+      "dhash": "0d4cac3392ce2ed4"
+    },
+    {
+      "id": "Azizshopi/16362",
+      "channel": "Azizshopi",
+      "postId": "16362",
+      "post": "https://t.me/Azizshopi/16362",
+      "date": "2027-01-01T22:24:07+00:00",
+      "title": "Развлекательная настольная игра Звезда \"Azul\", для детей от 8 лет",
+      "text": "✅Развлекательная настольная игра Звезда \"Azul\", для детей от 8 лет🥰\n✅В упаковке 3-штук‼️\n✅Цена за упаковку 3шт*650₽=1950руб🔥🔥🔥",
+      "priceMin": 650,
+      "priceMax": 1950,
+      "category": "Детская одежда",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/Azizshopi_16362.webp",
+      "supplierId": "azizshopi",
+      "supplierName": "Planeta Igrushek",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус В · Линия 7 · пав. 901",
+      "placeUnclear": true,
+      "dhash": "b292b1ae8ae0b692"
+    },
+    {
+      "id": "Azizshopi/16352",
+      "channel": "Azizshopi",
+      "postId": "16352",
+      "post": "https://t.me/Azizshopi/16352",
+      "date": "2027-01-01T22:14:05+00:00",
+      "title": "Реалистичные брелки для ключей на сумку с запахом бутерброд 🥪,круассан, мороженое и…",
+      "text": "✅Реалистичные брелки для ключей на сумку с запахом бутерброд 🥪,круассан, мороженое и булочка в ассорти🥰\n✅В упаковке 12-штук‼️\n✅Цена за упаковку 12шт*180₽=2160руб🔥🔥🔥",
+      "priceMin": 180,
+      "priceMax": 2160,
+      "category": "Аксессуары",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/Azizshopi_16352.webp",
+      "supplierId": "azizshopi",
+      "supplierName": "Planeta Igrushek",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Корпус В · Линия 7 · пав. 901",
+      "placeUnclear": true,
+      "dhash": "c99bedda5a536464"
+    },
     {
       "id": "ptg82/148834",
       "channel": "ptg82",
