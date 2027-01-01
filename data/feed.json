@@ -1,25 +1,121 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:00:53.184Z",
+  "updated_at": "2027-01-01T20:56:31.285Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
-    "items": 3525,
-    "added": 3,
+    "items": 3522,
+    "added": 4,
     "skippedContra": 31,
     "skippedNoPhoto": 123,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 3,
+    "photosOk": 4,
     "photosFail": 1,
-    "pruned": 14,
+    "pruned": 8,
     "groups": 74,
     "grouped": 197,
-    "withContact": 317,
+    "withContact": 316,
     "priceChanges": 31
   },
   "items": [
+    {
+      "id": "sadovod26_46/6721",
+      "channel": "sadovod26_46",
+      "postId": "6721",
+      "post": "https://t.me/sadovod26_46/6721",
+      "date": "2027-01-01T20:14:37+00:00",
+      "title": "комбинезон хлопок",
+      "text": "🎀 комбинезон хлопок\nРазмеры: 56,62,68 швы наружу\nВ упаковке 3 шт один размер\nЗа упаковку :1200₽\nТолько упаковкой продается\n\n🎀Боди хлопок\nРазмеры;57,62,68\nВ упаковке 3 шт один размер\nЗа упаковку :900₽\nПродается только упаковкой",
+      "priceMin": 900,
+      "priceMax": 1200,
+      "category": "Пледы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "упаковка"
+      ],
+      "photo": "assets/feed/sadovod26_46_6721.webp",
+      "supplierId": "sadovod26_46",
+      "supplierName": "Акулёнок | Одежда для новорожденных ТК «Садовод»",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 25 · пав. 6",
+      "placeUnclear": true,
+      "dhash": "ad2c5aacd8c8cccc"
+    },
+    {
+      "id": "sadovod26_46/6716",
+      "channel": "sadovod26_46",
+      "postId": "6716",
+      "post": "https://t.me/sadovod26_46/6716",
+      "date": "2027-01-01T20:14:23+00:00",
+      "title": "Вязаные комбинезоны 3х предметники",
+      "text": "🎊 Вязаные комбинезоны 3х предметники\nНежные и красивые 😍😍\nРазмеры;0-6,6-12 месяцев ,цвета как на фото\n🎊 цена ; 800₽*4х штук = 3200₽\n\nШтучно: 1100₽\nПо заказом пишите ;+7 993 928 72 16",
+      "priceMin": 800,
+      "priceMax": 3200,
+      "category": "Пледы",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/sadovod26_46_6716.webp",
+      "supplierId": "sadovod26_46",
+      "supplierName": "Акулёнок | Одежда для новорожденных ТК «Садовод»",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 25 · пав. 6",
+      "placeUnclear": true,
+      "dhash": "0c46ca8ac47cb89a"
+    },
+    {
+      "id": "sadovod26_46/6707",
+      "channel": "sadovod26_46",
+      "postId": "6707",
+      "post": "https://t.me/sadovod26_46/6707",
+      "date": "2027-01-01T20:08:38+00:00",
+      "title": "¯️Детский плюшевый плед",
+      "text": "_(ツ)_/¯️Детский плюшевый плед\n(◕‿◕✿)️двусторонний\n(~˘▾˘)~️размер 110/125\n｡･:*:･ﾟ’☆расцветки как на фото\n٩(๑･ิᴗ･ิ)۶️Теплый, супер мягкий , приятный к телу\n٩(๑❛ᴗ❛๑)۶️цена опт от 3-х шт по 600₽\nОт 5 шт 550₽\n~(˘▾˘~)️цена штучно 800₽\nРасцветок очень много✅",
+      "priceMin": 550,
+      "priceMax": 800,
+      "category": "Детская одежда",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/sadovod26_46_6707.webp",
+      "supplierId": "sadovod26_46",
+      "supplierName": "Акулёнок | Одежда для новорожденных ТК «Садовод»",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 25 · пав. 6",
+      "placeUnclear": true,
+      "dhash": "111399490b130000"
+    },
+    {
+      "id": "sadovod26_46/6703",
+      "channel": "sadovod26_46",
+      "postId": "6703",
+      "post": "https://t.me/sadovod26_46/6703",
+      "date": "2027-01-01T20:05:55+00:00",
+      "title": "Простыня на резинке для детские кроватки!!",
+      "text": "✅Простыня на резинке для детские кроватки!!\n✔️размер 60/120 спальное место и на овальную кроватку подходит\n✔️цена 350₽ от 5х штук\n✔️состав 100% ПОПЛИН ✅\nШтучно по 450₽",
+      "priceMin": 350,
+      "priceMax": 450,
+      "category": "Детская одежда",
+      "wholesale": false,
+      "wholesaleFlags": [],
+      "photo": "assets/feed/sadovod26_46_6703.webp",
+      "supplierId": "sadovod26_46",
+      "supplierName": "Акулёнок | Одежда для новорожденных ТК «Садовод»",
+      "markets": [
+        "Садовод"
+      ],
+      "pavilion": "Линия 25 · пав. 6",
+      "placeUnclear": true,
+      "dhash": "0e2a188c8733cc80"
+    },
     {
       "id": "bellamoda63/61078",
       "channel": "bellamoda63",
@@ -84186,170 +84282,6 @@
       "pavilion": "Линия 24 · пав. 66",
       "placeUnclear": false,
       "dhash": "a1ccc6e6c8c3c47c"
-    },
-    {
-      "id": "drz44/77673",
-      "channel": "drz44",
-      "postId": "77673",
-      "post": "https://t.me/drz44/77673",
-      "date": "2026-12-24T20:21:02+00:00",
-      "title": "ТРЕНДОВАЯ НОВИНКА",
-      "text": "🔥🔥 ТРЕНДОВАЯ НОВИНКА 🔥🔥\n\n😍 Шикарный женский костюм-тройка — стиль, тепло и комфорт в одном образе!\n\n✨ В комплекте:\n🧸 Мягкая куртка-барашка на пуговицах\n🤍 Тёплое худи с капюшоном\n👖 Удобные брюки с модным принтом\n\n💎 Ткань: флис + барашка\n💎 Размеры: 44-46/48-50/52-54\n💰 Цена всего 2000 ₽ 🔥",
-      "priceMin": 2000,
-      "priceMax": 2000,
-      "category": "Штаны и джоггеры",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_77673.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "93938b81a3aa88e8"
-    },
-    {
-      "id": "drz44/77670",
-      "channel": "drz44",
-      "postId": "77670",
-      "post": "https://t.me/drz44/77670",
-      "date": "2026-12-24T20:19:03+00:00",
-      "title": "ДВОЙКА ИЗ ФЛИСА — ВСЕГО 1300 ₽!",
-      "text": "🔥 ДВОЙКА ИЗ ФЛИСА — ВСЕГО 1300 ₽! 🔥\n✨ Тёплая и уютная двойка на каждый день\n🧸 Мягкая ткань — флис\n👚 Отлично подходит для дома, прогулок и повседневного образа\n💫 Удобная посадка и приятная к телу\n📏 Размеры: 46-48 / 50-52 / 54-56\n💰 Цена: 1300 ₽",
-      "priceMin": 1300,
-      "priceMax": 1300,
-      "category": "Женская одежда",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/drz44_77670.webp",
-      "supplierId": "drz44",
-      "supplierName": "Одежда от производителя / Садовод 24-30 (Яркий стиль)",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "24-30",
-      "placeUnclear": false,
-      "dhash": "dbda929a92d39292"
-    },
-    {
-      "id": "MonoMu_sadovod/280",
-      "channel": "MonoMu_sadovod",
-      "postId": "280",
-      "post": "https://t.me/MonoMu_sadovod/280",
-      "date": "2026-12-24T20:08:17+00:00",
-      "title": "Кардиган приталенный c баской",
-      "text": "SaLe\n\n-Кардиган приталенный c баской\n\n-1500₽",
-      "priceMin": 1500,
-      "priceMax": 1500,
-      "category": "Одежда (общее)",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/MonoMu_sadovod_280.webp",
-      "supplierId": "monomu_sadovod",
-      "supplierName": "Новая коллекция трендовой демисезонной одежды для стильных образов на Корпус Б, 1Д-09",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 1Д-09",
-      "placeUnclear": false,
-      "dhash": "7f2666cab09227c1"
-    },
-    {
-      "id": "MonoMu_sadovod/276",
-      "channel": "MonoMu_sadovod",
-      "postId": "276",
-      "post": "https://t.me/MonoMu_sadovod/276",
-      "date": "2026-12-24T20:01:31+00:00",
-      "title": "Кардиган с кружевом",
-      "text": "SaLe\n\nКардиган с кружевом\n\nРазмер: S.M.L\n\n-1000₽ в наличии",
-      "priceMin": 1000,
-      "priceMax": 1000,
-      "category": "Одежда (общее)",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/MonoMu_sadovod_276.webp",
-      "supplierId": "monomu_sadovod",
-      "supplierName": "Новая коллекция трендовой демисезонной одежды для стильных образов на Корпус Б, 1Д-09",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус Б, 1Д-09",
-      "placeUnclear": false,
-      "dhash": "9a132646c52ea739"
-    },
-    {
-      "id": "Vostorg_Toyz/7250",
-      "channel": "Vostorg_Toyz",
-      "postId": "7250",
-      "post": "https://t.me/Vostorg_Toyz/7250",
-      "date": "2026-12-24T19:50:44+00:00",
-      "title": "Большой набор из 10 предметов",
-      "text": "🔥Большой набор из 10 предметов\n➡️Цена одной 1000 руб\n➡️Уп 5шт х 950р = 4750р\n\n📌Место - Садовод 30-96\n✅  💬 телеграмм:@Ardasher_Rz\n✅  💬 What’sapp +79309176393\n❤️  📞 Тел: +79338886393",
-      "priceMin": 950,
-      "priceMax": 4750,
-      "category": "Детские игрушки",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/Vostorg_Toyz_7250.webp",
-      "supplierId": "vostorg_toyz",
-      "supplierName": "30-96 Игрушки Садовод - VostorgToys",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Линия 30 · пав. 96",
-      "placeUnclear": false,
-      "contact": "Ardasher_Rz",
-      "dhash": "93d9d6d6f0cc8c9c"
-    },
-    {
-      "id": "mirtekstil/28295",
-      "channel": "mirtekstil",
-      "postId": "28295",
-      "post": "https://t.me/mirtekstil/28295",
-      "date": "2026-12-24T19:50:24+00:00",
-      "title": "от BORIS фирма",
-      "text": "★  𝐍𝐄𝐖 𝐃𝐄𝐋𝐔𝐗𝐄 𝐂𝐎𝐋𝐋𝐄𝐂𝐓𝐈𝐎𝐍 ★\nНовинка 🔝от BORIS фирма\nКомплект постельного белья   Макко сатин  с готовым одеялом в продаже 🔥\n\nТкань: Макко Сатин с рюшами\nПростыня на резинка по кругу\nСостав: Хлопок\nКачество: DeLuxe 🔥\nПлотность: 160гр\nУпаковка: подарочная сумка  🛍\n\nРазмер: Евро\nОдеяло: 200×220 см  (1 шт)\nПростыня: 180×200+25см см  (1 шт)\nНаволочка: 50×70 см  (2 шт);\nНаволочка: 70×70 см  (2 шт)\nЦена:2600 руб\n\nМешками дешевле ✔️\n\nОтправка от 1 штука через всем транспортными компания\n\n📌What’sApp\nwa.me/+79232989304\n\n📌Max\nMax.ru/+79232989304\n\n📌Большой выбор у нас в телеграмме\nt.me/mirtekstil\n\nМешками дешевле ✔️\n     Мы бронируем товар 😇\nМесто:Корпус А 2д-05-1у",
-      "priceMin": 2600,
-      "priceMax": 2600,
-      "category": "Аксессуары",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "упаковка"
-      ],
-      "photo": "assets/feed/mirtekstil_28295.webp",
-      "supplierId": "stall-sadovod-k-a-p-2d-05",
-      "supplierName": "\"ТЕКСТИЛЬ САДОВОД\" корпус А .2Д-05/1У",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А · пав. 2Д-05",
-      "placeUnclear": false,
-      "dhash": "e6e6fcb8e6a2e46c"
-    },
-    {
-      "id": "mirtekstil/28285",
-      "channel": "mirtekstil",
-      "postId": "28285",
-      "post": "https://t.me/mirtekstil/28285",
-      "date": "2026-12-24T19:50:24+00:00",
-      "title": "Постельное белье, Одеяла, Женские сумки, Подушк… · \"ТЕКСТИЛЬ САДОВОД\" корпус А .2Д-05/1У",
-      "text": "",
-      "priceMin": null,
-      "priceMax": null,
-      "category": "Постельное белье, Одеяла, Женские сумки, Подушки, Женские тапки, Пледы",
-      "wholesale": false,
-      "wholesaleFlags": [],
-      "photo": "assets/feed/mirtekstil_28285.webp",
-      "supplierId": "stall-sadovod-k-a-p-2d-05",
-      "supplierName": "\"ТЕКСТИЛЬ САДОВОД\" корпус А .2Д-05/1У",
-      "markets": [
-        "Садовод"
-      ],
-      "pavilion": "Корпус А · пав. 2Д-05",
-      "placeUnclear": false,
-      "dhash": "eeeababeb8baec7e"
     }
   ]
 }
