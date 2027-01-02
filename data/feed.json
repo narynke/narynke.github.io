@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T01:12:09.088Z",
+  "updated_at": "2027-01-02T02:10:44.991Z",
   "days_kept": 8,
   "stats": {
     "sources": 253,
     "fetched": 253,
     "items": 3521,
-    "added": 0,
+    "added": 3,
     "skippedContra": 31,
     "skippedNoPhoto": 123,
     "skippedOld": 0,
     "errors": 0,
-    "photosOk": 0,
+    "photosOk": 3,
     "photosFail": 1,
     "pruned": 4,
     "groups": 74,
@@ -20,6 +20,81 @@
     "priceChanges": 31
   },
   "items": [
+    {
+      "id": "ptg82/148861",
+      "channel": "ptg82",
+      "postId": "148861",
+      "post": "https://t.me/ptg82/148861",
+      "date": "2027-01-02T01:10:01+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 250руб\nЦена оптом: 200руб (упак. 10шт=2000руб)\nЧасы, силикон\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:3.2мм\nРазмер ширина ремешки:16мм",
+      "priceMin": 200,
+      "priceMax": 2000,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148861.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "0930724c6db8b0a0"
+    },
+    {
+      "id": "ptg82/148852",
+      "channel": "ptg82",
+      "postId": "148852",
+      "post": "https://t.me/ptg82/148852",
+      "date": "2027-01-02T01:09:45+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа",
+      "priceMin": 180,
+      "priceMax": 1800,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148852.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "beb8717170d07088"
+    },
+    {
+      "id": "ptg82/148843",
+      "channel": "ptg82",
+      "postId": "148843",
+      "post": "https://t.me/ptg82/148843",
+      "date": "2027-01-02T01:09:29+00:00",
+      "title": "Видеообзор: https://vk.com/video",
+      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1000руб\nЦена оптом: 950руб (упак. 10шт=9500руб)\nЧасы, металл\nчасы набор новый\nНабор женский : 2 в1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:40мм\nРазмер ширина ремешки:20мм",
+      "priceMin": 950,
+      "priceMax": 9500,
+      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
+      "wholesale": true,
+      "wholesaleFlags": [
+        "опт"
+      ],
+      "photo": "assets/feed/ptg82_148843.webp",
+      "supplierId": "ptg82",
+      "supplierName": "Поставщик часов Mi Na 3-91",
+      "markets": [
+        "ТЯК"
+      ],
+      "pavilion": "3-91",
+      "placeUnclear": false,
+      "dhash": "0e5c968e8e969480"
+    },
     {
       "id": "Azizshopi/16365",
       "channel": "Azizshopi",
@@ -84189,81 +84264,6 @@
       "pavilion": "Корпус А, 1А-05",
       "placeUnclear": false,
       "dhash": "72e2a92f3f3e3c3c"
-    },
-    {
-      "id": "ptg82/147917",
-      "channel": "ptg82",
-      "postId": "147917",
-      "post": "https://t.me/ptg82/147917",
-      "date": "2026-12-25T01:14:18+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 250руб\nЦена оптом: 200руб (упак. 10шт=2000руб)\nЧасы, силикон\nчасы новый\nЧасы женские\nКачества хорошая\nРазмер корпуса:3.2мм\nРазмер ширина ремешки:16мм",
-      "priceMin": 200,
-      "priceMax": 2000,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147917.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "0451ec91d4e2b932"
-    },
-    {
-      "id": "ptg82/147908",
-      "channel": "ptg82",
-      "postId": "147908",
-      "post": "https://t.me/ptg82/147908",
-      "date": "2026-12-25T01:14:01+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 200руб\nЦена оптом: 180руб (упак. 10шт=1800руб)\nЧасы, эко-кожа",
-      "priceMin": 180,
-      "priceMax": 1800,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147908.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "bc9cf0f06a656980"
-    },
-    {
-      "id": "ptg82/147899",
-      "channel": "ptg82",
-      "postId": "147899",
-      "post": "https://t.me/ptg82/147899",
-      "date": "2026-12-25T01:13:41+00:00",
-      "title": "Видеообзор: https://vk.com/video",
-      "text": "Видеообзор: https://vk.com/video\nЦена штучно: 1000руб\nЦена оптом: 950руб (упак. 10шт=9500руб)\nЧасы, металл\nчасы набор новый\nНабор женский : 2 в1 ( часы и коробка)\nКачества хорошая\nЧасы Размер корпуса:40мм\nРазмер ширина ремешки:20мм",
-      "priceMin": 950,
-      "priceMax": 9500,
-      "category": "Сумки и аксессуары: кошельки, часы, сумки, украшения, ремни, кепки, подарочные наборы",
-      "wholesale": true,
-      "wholesaleFlags": [
-        "опт"
-      ],
-      "photo": "assets/feed/ptg82_147899.webp",
-      "supplierId": "ptg82",
-      "supplierName": "Поставщик часов Mi Na 3-91",
-      "markets": [
-        "ТЯК"
-      ],
-      "pavilion": "3-91",
-      "placeUnclear": false,
-      "dhash": "99d949e960a485e2"
     }
   ]
 }
